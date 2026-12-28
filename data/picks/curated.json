@@ -1,1456 +1,1786 @@
 {
- "checked_at": "2026-12-26T23:58:30Z",
- "note": "Checked for the whole of 26 Dec (UTC), up to 23:58. Averages compare the same hours on both days. The holiday dip is over: a typical game averaged 1.09x the day before, so a game has to beat that to be growing. The numbers, the Fortnite copies and missed games were checked a second time. 145 games were looked at; lines starting \"From\" were not rechecked on that point. Calls go stale within days, so check a game again before acting on it.",
+ "checked_at": "2026-12-27T23:58:27Z",
+ "note": "Checked for the whole of 27 Dec (UTC), up to 23:58. Averages compare the same hours on both days. A typical game averaged 1.02x the day before, so a game has to beat that to be growing. The numbers, the Fortnite copies and missed games were checked a second time. 178 games were looked at; lines starting \"From\" were not rechecked on that point. Calls go stale within days, so check a game again before acting on it.",
  "entries": [
   {
    "game_id": "120936826455871",
    "call": "port",
-   "reason": "First place: still climbing after a week. Daily best 1,691, 2,367, 3,112, 5,016, average 1.80x the day before, 92% likes. A clean tycoon, and the first Fortnite copy has already died. Hotel tycoons there fade too, so keep players busy after the first hour.",
+   "reason": "First place again: its best nearly doubled. Daily best 2,367, 3,112, 5,016, 9,548, average 1.32x the day before, 92% likes. The top was a short peak around 14:00 UTC, but it held above 5,000 until after 22:00. A clean tycoon. Hotel games faded fast on Fortnite, so keep players busy after the first hour.",
    "title_score": 5,
    "fortnite_status": "CONTESTED",
-   "fortnite_best": "BUILD YOUR APARTMENT, the first copy, fell from 90 on day one to 3. Hotel tycoons open high and drop: RESORT TYCOON [NEW] 778, now 40; HOTEL TYCOON [NEW] 562, now 48. BUILD A SKYSCRAPER, a near idea, 212 today.",
+   "fortnite_best": "BUILD YOUR APARTMENT, the first copy, is dead: 90 on day one, 0 today. No rent-out-rooms game with players. Near ideas are mixed: BUILD A HOUSE holds 3,753 and Build Your Island 8,599, but hotel tycoons opened high and dropped (RESORT TYCOON [NEW] 778, now 80; HOTEL TYCOON [NEW] 562, now 83).",
    "title": "Grow an Apartment [BETA]",
-   "checked_players": 3350
+   "checked_players": 4560
   },
   {
    "game_id": "92076784330627",
    "call": "port",
-   "reason": "A new best again, and it held above 4,300 from about 19:30 to 23:30 UTC: daily best 1,789, 3,542, 5,016, average 1.42x the day before, 88% likes. A clean tycoon with no copy.",
-   "title_score": 5,
-   "fortnite_status": "WEAK",
-   "fortnite_best": "No racetrack tycoon with players: RACER TYCOON 69 at best, 7 today. GO KARTING RACE, a race and not a tycoon, 352 on 25 Dec, 26 today.",
-   "title": "Run A Racetrack!",
-   "checked_players": 3778
-  },
-  {
-   "game_id": "84695591591923",
-   "call": "port",
-   "reason": "Tripled, mostly in one jump around 18:00 UTC, and it was still near 16,000 at 23:00: daily best 6,489, 8,422, 26,520, average 2.10x the day before, 87% likes. Must be a taxi game with our own name, since Uber is a real brand. Needs a small city and good driving.",
+   "reason": "A new best every day, and it held above 5,000 from about 17:00 to 23:00 UTC: daily best 3,542, 5,016, 5,736, average 1.29x the day before, 88% likes. A clean tycoon. A bike version is already on Fortnite and holding, so move soon.",
    "title_score": 5,
    "fortnite_status": "CONTESTED",
-   "fortnite_best": "No taxi game with players: TAXI DRIVER SIMULATOR 526 at best, 27 today. Bus Driver RP 2.0, a bus map, 163.",
-   "title": "Drive An Uber",
-   "checked_players": 14105
+   "fortnite_best": "BUILD A BIKE PARK, the same idea with bikes, held its players: 475 on 26 Dec, 473 today. RACER TYCOON 6 today. Build Your RaceCar, near by name, 262 on 26 Dec, 8 today.",
+   "title": "Run A Racetrack!",
+   "checked_players": 4353
   },
   {
-   "game_id": "81184490179594",
+   "game_id": "75607901520618",
    "call": "port",
-   "reason": "Passed the mark we set (5,300) and stayed above it from about 19:00 to 23:30 UTC: daily best 1,634, 4,601, 6,126, average 1.75x the day before, 90% likes. Roll for a random height and grow on the spot. A tiny build.",
-   "title": "Height RNG",
+   "reason": "Passed the mark we set (2,200) and stayed above it from about 11:45 to 20:45 UTC: daily best 868, 1,822, 2,949, average 2.03x the day before, 84% likes. One of the best titles here, nine days old, and still small. Our readings start at 11:13 UTC, and it falls to about 1,200 by midnight.",
+   "title": "Run a Country",
    "title_score": 7,
-   "fortnite_status": "WEAK",
-   "fortnite_best": "No roll-your-height game. +1 TALL TO ESCAPE 346 on 8 Dec, 2 today.",
-   "checked_players": 5077
+   "fortnite_status": "OPEN",
+   "fortnite_best": "No run-a-country game with players.",
+   "checked_players": 1202
   },
   {
    "game_id": "91498095333844",
    "call": "port",
-   "reason": "Moved up from port if cheap: well past its old mark (1,150). Daily best 1,151, 2,051, average 1.88x the day before, 97% likes. Both aquarium games grew today, so the idea is what people want. Set up tanks, breed fish, sell the best, visitors come. Small so far, which is the point.",
+   "reason": "A new best, and steady all day at about 1,900 to 2,300: daily best 1,151, 2,051, 2,369, average 1.38x the day before, 97% likes. Set up tanks, breed fish, sell the best, visitors come. Small so far, which is the point.",
    "title": "Build an Aquarium!",
    "title_score": 6,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "No aquarium tycoon with players: My Aquarium 13 at best, 8 today. Nearest is MY KEEPER ZOO, new, 175 today.",
-   "checked_players": 1790
-  },
-  {
-   "game_id": "103768140718781",
-   "call": "port",
-   "reason": "Moved up from port if cheap: its average more than tripled. Daily best 2,222, 5,528, 9,941, average 3.09x the day before, 97% likes. It eased to about 6,400 by 22:00 UTC. Test the wave riding first, since that is the whole game.",
-   "title": "Surf Giant Wave",
-   "title_score": 6,
    "fortnite_status": "WEAK",
-   "fortnite_best": "The first copy, Surf Giant Wave, opened today at 58. BIG WAVES Surf, a movement map, 41 then 3.",
-   "checked_players": 7118
+   "fortnite_best": "No aquarium tycoon with players: My Aquarium 22 at best, 8 today. MY KEEPER ZOO, a near idea, fell from 175 to 8.",
+   "checked_players": 1986
   },
   {
-   "game_id": "133062995422672",
+   "game_id": "117015157184417",
    "call": "port",
-   "reason": "More than doubled again: daily best 5,714, 13,247, 30,833, average 2.46x the day before, 85% likes. It eased to about 16,000 by 23:00 UTC. Needs a big map and good driving, so build it after the smaller ones, or together with the taxi game.",
-   "title_score": 4,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "No cargo game with players. The truck islands are stunt maps and fading: MONSTER TRUCK DRIVE 6,132 at best, 136 today.",
-   "title": "Truck Driver",
-   "checked_players": 13763
-  },
-  {
-   "game_id": "139630962641651",
-   "call": "port",
-   "reason": "Growth is slowing at the top, but the average still rose: daily best 10,373, 23,106, 24,132, average 1.35x the day before, 83% likes. The smallest build in this list. A two-player party game, not a tycoon.",
-   "title_score": 5,
-   "fortnite_status": "WEAK",
-   "fortnite_best": "One pouring game, POUR A PERFECT GLASS, never passed 3. No water duel game with players.",
-   "title": "Water Minigames!",
-   "checked_players": 15287
-  },
-  {
-   "game_id": "74606984682652",
-   "call": "port",
-   "reason": "A new best: daily best 6,866, 6,882, 8,730, average 1.40x the day before, 96% likes. A copy with the same name is out, so this one is only worth it soon.",
-   "title_score": 5,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "The first copy, RACE AN EGG, opened today at 103. Near loops keep dying: SCOOTER FOR ANIMALS 502 at best, 18 today. BIKE FOR EGG 175, then 3.",
-   "title": "Race An Egg",
-   "checked_players": 6105
-  },
-  {
-   "game_id": "121110271775177",
-   "call": "port",
-   "reason": "Held its jump: daily best 1,419, 4,360, 4,629, average 1.66x the day before, 80% likes. About 3,000 by 22:00 UTC. A clean tycoon: panels, turbines, wires, sell the power.",
-   "title_score": 4,
-   "fortnite_status": "WEAK",
-   "fortnite_best": "NUCLEAR TYCOON 41 at best, 29 today.",
-   "title": "Build a Power Grid",
-   "checked_players": 2500
-  },
-  {
-   "game_id": "102393510184784",
-   "call": "port",
-   "reason": "Up again: daily best 3,587, 5,452, 13,779, average 1.30x the day before, 85% likes. The best was a short spike around 16:00 UTC. About 4,700 after 20:00 UTC, against 2,800 the day before. A cheap loop, and a copy is out.",
-   "title_score": 5,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "The first copy, PULL A SEED, went up late today: 0 players. Throw a Seed 2,111 on 9 Dec, 65 today. PULL A POTATO 199, then under 10.",
-   "title": "Pull a Seed",
-   "checked_players": 4982
-  },
-  {
-   "game_id": "80652040687541",
-   "call": "port_if_cheap",
-   "reason": "Passed the mark we set (2,250) and stayed above it for hours: 2,199 on 25 Dec, 2,845 today, average 1.44x the day before, 91% likes. Not a full port: it still empties after midday (about 1,000 at 21:00 UTC), and two near games on Fortnite have players.",
-   "title": "Drive Through Storms For Eggs",
-   "title_score": 5,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "No storm-and-eggs version. TORNADO CAR CHASE opened today at 223. Fly a Car to Steal an Egg came back to 184.",
-   "checked_players": 1770
-  },
-  {
-   "game_id": "98454842475541",
-   "call": "port_if_cheap",
-   "reason": "Moved down: it did not get near its 25 Dec best again. Daily best 10,853, 21,581, 14,738, average 1.18x the day before, 98% likes. About 14,000 from 18:00 UTC on, a little below the day before. Throw games are crowded on Fortnite, and it needs our own heroes.",
-   "title_score": 5,
-   "fortnite_status": "TAKEN",
-   "fortnite_best": "THROW POWERS FOR SUPERHEROAS, a copy, opened today at 11. Other throw games are crowded: Throw a Spear For Animals 5,386 at best, 821 today. THROW AN AXE FOR ANIMALS 2,732 on 25 Dec, 497 today.",
-   "title": "Throw Powers for Superheroes",
-   "checked_players": 11836
-  },
-  {
-   "game_id": "96958082976264",
-   "call": "port_if_cheap",
-   "reason": "Moved down: a new best, but only slightly better than the typical game. Daily best 1,923, 1,948, 2,551, average 1.26x the day before, 88% likes. It falls to about 500 at night. Small, and probably the quickest tycoon-style build here.",
-   "title_score": 5,
-   "fortnite_status": "WEAK",
-   "fortnite_best": "No lock-opening game with players. Crazy vault cracking 4 at best.",
-   "title": "Open the Locks",
-   "checked_players": 681
+   "reason": "New here, and missed until today: run a fashion boutique, dress each client to a brief, decorate the shop, hire stylists. Daily best 782, 973, 2,354, 3,370, average 1.42x the day before, 95% likes. A new best every day and no spike. A clean shop game, 15 days old. It needs a lot of outfits, so start with a few.",
+   "title": "Style Street",
+   "title_score": 7,
+   "fortnite_status": "OPEN",
+   "fortnite_best": "No boutique or stylist game with players.",
+   "checked_players": 1814
   },
   {
    "game_id": "118491569200856",
-   "call": "port_if_cheap",
-   "reason": "Passed the mark we set (1,950) by a lot: daily best 1,127, 1,670, 6,372, average 2.69x the day before, 95% likes. It doubled around 18:00 UTC and had eased to about 3,300 by 23:00. Friends share one car and each gets one arm. Would be a full port, but two people steering one car must be tested first.",
+   "call": "port",
+   "reason": "Moved up from port if cheap: nearly doubled its best and almost tripled its average. Daily best 1,670, 6,372, 11,835, average 2.85x the day before, 95% likes. It stayed above the old best from about 12:30 to 23:30 UTC. Friends share one car and each gets one arm. Test two people steering one car first, since that is the whole game.",
    "title": "One Armed Drivers [ALPHA]",
    "title_score": 6,
    "fortnite_status": "OPEN",
    "fortnite_best": "No co-op one-arm driving game with players.",
-   "checked_players": 2644
+   "checked_players": 5545
   },
   {
-   "game_id": "78880868395267",
-   "call": "port_if_cheap",
-   "reason": "Passed the mark we set (2,050) and stayed above it from about 16:00 to 22:45 UTC: daily best 649, 1,705, 2,639, average 1.81x the day before, 96% likes. Drop trap cards on your rival's course, then race your own. A two-player party game.",
-   "title": "Obby Battles",
+   "game_id": "103768140718781",
+   "call": "port",
+   "reason": "A new best, and it held above 12,000 from about 13:30 to 20:30 UTC: daily best 5,528, 9,941, 13,823, average 1.37x the day before, 97% likes. Already big, so only worth it soon. Test the wave riding first, since that is the whole game.",
+   "title": "Surf Giant Wave",
    "title_score": 6,
    "fortnite_status": "WEAK",
-   "fortnite_best": "No trap-card race with players. PARKOUR BATTLE 3 at best.",
-   "checked_players": 1887
+   "fortnite_best": "The first copy, Surf Giant Wave, is small: 58 on day one, 90 today.",
+   "checked_players": 12860
+  },
+  {
+   "game_id": "139630962641651",
+   "call": "port",
+   "reason": "Growing again: daily best 23,106, 24,132, 31,782, average 1.26x the day before, 83% likes. Already a hit, but the smallest build in this list. A two-player party game, not a tycoon.",
+   "title_score": 5,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "One pouring game, POUR A PERFECT GLASS, never passed 3. No water duel game with players.",
+   "title": "Water Minigames!",
+   "checked_players": 20846
+  },
+  {
+   "game_id": "84695591591923",
+   "call": "port",
+   "reason": "Still growing, but the best has levelled off: daily best 8,422, 26,520, 29,203, average 1.62x the day before, 87% likes. Must be a taxi game with our own name, since Uber is a real brand. Needs a small city and good driving, so build it after the smaller ones.",
+   "title_score": 5,
+   "fortnite_status": "CONTESTED",
+   "fortnite_best": "No taxi game with players: TAXI DRIVER SIMULATOR 526 at best, 27 today. Bus Driver RP 2.0, a bus map, 146.",
+   "title": "Drive An Uber",
+   "checked_players": 20790
+  },
+  {
+   "game_id": "137507173301352",
+   "call": "port_if_cheap",
+   "reason": "Moved up from watch: more than tripled, far past the 6,000 we asked for, and above it from 04:45 UTC to the end of the day. Daily best 4,991, 5,282, 18,181, average 3.38x the day before, 94% likes. One classroom, so a small build. Already a hit, and not a tycoon. School games have a crowd on Fortnite.",
+   "title": "Be the Worst Student!",
+   "title_score": 6,
+   "fortnite_status": "TAKEN",
+   "fortnite_best": "Be A Teacher, the big school game, is slipping: 8,787 at best, 5,217 today. TEACHERS VS STUDENTS is new, 326 today. EXAM DAY, a small near idea, 68 today.",
+   "checked_players": 11933
+  },
+  {
+   "game_id": "82005819279648",
+   "call": "port_if_cheap",
+   "reason": "Moved up from watch: daily best 692, 1,373, 5,189, average 3.22x the day before, 76% likes. It held above 3,000 from about 04:45 to 15:15 UTC. Not a full port, because of the likes and because it is nearly empty (about 330) at 20:00 UTC. A second game with the same name also tripled today, so the idea is what people want. A clean tycoon and a great title.",
+   "title": "Build a Secret Room",
+   "title_score": 7,
+   "fortnite_status": "OPEN",
+   "fortnite_best": "No build-a-secret-room game with players.",
+   "checked_players": 1667
+  },
+  {
+   "game_id": "127135337719859",
+   "title": "Record Shop Tycoon / Sell Albums!",
+   "call": "port_if_cheap",
+   "title_score": 6,
+   "reason": "Moved up from watch: a new best after a slow week. Daily best 4,004, 3,608, 4,259, 4,671, average 1.18x the day before, 88% likes. Find rare albums, dress up the shop, sell to customers. A clean tycoon. Not a full port, because the best is only a little above 23 Dec. Needs invented bands.",
+   "fortnite_status": "OPEN",
+   "fortnite_best": "No record-shop game with players.",
+   "checked_players": 4148
+  },
+  {
+   "game_id": "109065582988511",
+   "call": "port_if_cheap",
+   "reason": "Passed the mark we set (7,700) and stayed above it from about 18:00 to 20:30 UTC: daily best 4,114, 6,385, 7,970, average 1.39x the day before, 87% likes. Run a football fan group. Not a full port: few players outside football countries know the word \"ultras\", so it needs a clearer title.",
+   "title": "Ultras Tycoon",
+   "title_score": 5,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "Football Stadium Tycoon, a near idea, opened at 468 and fell to 4.",
+   "checked_players": 4607
   },
   {
    "game_id": "99137978827533",
    "call": "port_if_cheap",
-   "reason": "Passed the mark we set (1,150) and rose until 23:00 UTC, then eased to about 1,300: daily best 1,018, 1,310, 2,066, average 1.40x the day before, 89% likes.",
+   "reason": "A new best every day: daily best 1,310, 2,066, 2,496, average 1.37x the day before, 90% likes. It climbed until 23:00 UTC.",
    "title": "Clean A Town",
    "title_score": 5,
-   "fortnite_status": "TAKEN",
-   "fortnite_best": "No town-cleaning game with players, but cleaning games are crowded and fade fast: CLEAN THE ICE 8,185 on 24 Dec, 1,542 today; CLEAN THE BALLPIT 9,497 on 20 Dec, 297 today.",
-   "checked_players": 1334
+   "fortnite_status": "CONTESTED",
+   "fortnite_best": "Wash the World, the same idea, holds 117. Cleaning games are crowded and fade fast: CLEAN THE SEWER opened today at 634; CLEAN THE ICE 8,185 on 24 Dec, 409 today; CLEAN THE BALLPIT 9,497 on 20 Dec, 328 today.",
+   "checked_players": 1771
+  },
+  {
+   "game_id": "78880868395267",
+   "call": "port_if_cheap",
+   "reason": "A new best every day: daily best 1,705, 2,639, 2,985, average 1.16x the day before, 95% likes. Drop trap cards on your rival's course, then race your own. A two-player party game.",
+   "title": "Obby Battles",
+   "title_score": 6,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "No trap-card race with players. PARKOUR BATTLE 3 at best.",
+   "checked_players": 1954
   },
   {
    "game_id": "136640765730665",
    "call": "port_if_cheap",
-   "reason": "Passed the mark we set (2,500): daily best 1,353, 2,472, 3,588, average 1.78x the day before, 96% likes. It held 2,600 to 3,600 from the afternoon on. Live in your shuttle, build rooms, survive aliens: not a full port because it is a big build.",
+   "reason": "A new best: daily best 2,472, 3,588, 3,843, average 1.18x the day before, 95% likes. Live in your shuttle, build rooms, survive aliens: not a full port because it is a big build.",
    "title_score": 5,
    "fortnite_status": "WEAK",
    "fortnite_best": "Space base and shuttle islands: 6 at best.",
    "title": "Space Hideout",
-   "checked_players": 2776
+   "checked_players": 2990
+  },
+  {
+   "game_id": "126847746773315",
+   "call": "port_if_cheap",
+   "reason": "Moved up from watch: a new best, and nearly double on average. Daily best 4,039, 2,871, 6,433, average 1.94x the day before, 80% likes. Above 3,900 from about 05:00 to 15:00 UTC, about 2,800 by 23:00. Pack a lunch box and be judged on it. One table, but not a tycoon.",
+   "title": "Bento Off!",
+   "title_score": 7,
+   "fortnite_status": "OPEN",
+   "fortnite_best": "No food-decorating contest with players.",
+   "checked_players": 2607
+  },
+  {
+   "game_id": "134945532984403",
+   "call": "port_if_cheap",
+   "reason": "Moved up from watch: growing. 1,343, then 2,502, average 1.29x the day before, 90% likes. The best was a short peak, but it held about 1,400 to 1,500 through the afternoon. Paint nails, run the salon. Small.",
+   "title": "Nail Studio Royale",
+   "title_score": 5,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "Petal Row: Nail Salon Simulator 61 on 25 Dec, 4 today.",
+   "checked_players": 1082
+  },
+  {
+   "game_id": "115416364155687",
+   "call": "port_if_cheap",
+   "reason": "New here: place your troops, press start, and watch two wobbly armies fight. Daily best 1,686, 2,724, 3,478, average 1.46x the day before, 96% likes, and steady all day. One arena, but test many troops moving at once first. Not a tycoon.",
+   "title": "Ragdoll Battle Simulator",
+   "title_score": 5,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "Battle simulators here are empty: 6 at best.",
+   "checked_players": 3398
   },
   {
    "game_id": "112846345256020",
    "call": "port_if_cheap",
-   "reason": "Passed the mark we set (1,950): daily best 1,634, 2,712, average 1.67x the day before, 87% likes. A co-op heist, not a tycoon, and Fortnite already has a strong one.",
+   "reason": "A new best, above 3,000 from about 16:00 to 20:15 UTC: daily best 1,634, 2,712, 3,308, average 1.25x the day before, 89% likes. A co-op heist, not a tycoon, and Fortnite gets a new one every day.",
    "title": "Rob a Bank",
    "title_score": 7,
    "fortnite_status": "TAKEN",
-   "fortnite_best": "THE BANK HEIST [ROGUELIKE] is growing too: about 550 to 750 all week, 1,170 today. TRAIN HEIST 304 on day one, 12 today.",
-   "checked_players": 1526
-  },
-  {
-   "game_id": "76107602060937",
-   "call": "port_if_cheap",
-   "reason": "Passed the mark we set (1,600): 1,324 on 25 Dec, 1,863 today, 89% likes. We only have readings from 17:00 UTC on. Mow, wash and repair overgrown gardens with friends. Build only one mowing game from this and Cut Grass on Mars.",
-   "title": "Clean the Backyard",
-   "title_score": 5,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "Grass cutting opens high and drops: CUT THE GRASS 270 then 8, CUT THE GRASS SIMULATOR new, 220 today. Grass Cutting Simulator 116.",
-   "checked_players": 910
-  },
-  {
-   "game_id": "83873209800109",
-   "call": "port_if_cheap",
-   "reason": "New: cut all the grass on Mars, sell it, upgrade from scissors to a flying saucer. Daily best 1,803, 2,621, 2,790, average 1.38x the day before, 96% likes. No spike: it dipped in the morning, then climbed from 10:00 UTC on and stayed high. Six weeks old, so not the youngest.",
-   "title": "Cut Grass on Mars",
-   "title_score": 7,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "CUT GRASS ON MARS, the same name, 86 on 24 Dec, 14 today. CUT THE GRASS SIMULATOR is new, 220 today.",
-   "checked_players": 2380
+   "fortnite_best": "Heists are crowded: GHOST HEIST ESCAPE [ROGUELIKE] 1,121 today, THE BANK HEIST [ROGUELIKE] 931, HEIST ESCAPE 2 611. Risky Heist opened today at 399.",
+   "checked_players": 1711
   },
   {
    "game_id": "134424566920371",
    "call": "port_if_cheap",
-   "reason": "Passed the mark we set (1,550), but only for about an hour: daily best 953, 1,288, 1,648, average 1.71x the day before, 81% likes. It drops to about 500 by 22:00 UTC. Climb a tree one kilometre tall and chop every branch.",
+   "reason": "A new best every day, but its peak lasts only about two hours: daily best 1,288, 1,648, 2,228, average 1.39x the day before, 81% likes. Climb a tree one kilometre tall and chop every branch.",
    "title": "One Kilometer Tree![1-8 PLAYER!]",
    "title_score": 6,
    "fortnite_status": "CONTESTED",
-   "fortnite_best": "No giant-tree climbing game with players. Tree chopping, a different loop, is crowded: CHOP TREES TO GROW EGGS holds 2,676 today.",
-   "checked_players": 417
+   "fortnite_best": "No giant-tree climbing game with players. Tree chopping, a different loop, is crowded: CHOP TREES TO GROW EGGS holds 2,806 today.",
+   "checked_players": 690
   },
   {
    "game_id": "88792577830890",
    "call": "port_if_cheap",
-   "reason": "A new best: daily best 1,672, 2,510, average 1.63x the day before, 87% likes. Use its ideas in Build an Aquarium!, not as a second build.",
+   "reason": "A new best: daily best 1,672, 2,510, 3,005, average 1.21x the day before, 87% likes. Use its ideas in Build an Aquarium!, not as a second build.",
    "title": "Build an Aquarium [FISHMAS ]",
    "title_score": 6,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "No aquarium tycoon with players: My Aquarium 13 at best, 8 today. Nearest is MY KEEPER ZOO, new, 175 today.",
-   "checked_players": 1767
-  },
-  {
-   "game_id": "122758666247525",
-   "call": "port_if_cheap",
-   "reason": "Bigger again: daily best 6,469, 8,676, 15,401, 19,574, average 1.42x the day before, but 70% likes. Already large, so only if the swinging works in a quick test.",
-   "title": "HANG OR FALL",
-   "title_score": 6,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "The first copy, HANG or FALL [HORROR], died: 108 on day one, 6 today.",
-   "checked_players": 17295
-  },
-  {
-   "game_id": "92032458835785",
-   "call": "port_if_cheap",
-   "reason": "Held its jump: daily best 8,521, 15,462, 16,127, average 1.36x the day before, 82% likes. Diggers in an open world, so only as one small dig site. Here because of its size.",
-   "title": "Dirt Fest [Sandbox]",
-   "title_score": 4,
    "fortnite_status": "WEAK",
-   "fortnite_best": "No dirt-moving sandbox with players. Construction Tycoon: 81 then 3.",
-   "checked_players": 11690
+   "fortnite_best": "No aquarium tycoon with players: My Aquarium 22 at best, 8 today. MY KEEPER ZOO fell from 175 to 8.",
+   "checked_players": 1898
   },
   {
-   "game_id": "92531534437147",
+   "game_id": "102393510184784",
    "call": "port_if_cheap",
-   "reason": "A new best: daily best 7,006, 9,953, 11,310, average 1.28x the day before, 84% likes. Click for skill, then play one-on-one. No real players or names.",
-   "title": "+1 Basketball Battle Evolution",
-   "title_score": 4,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "No +1 basketball game. BASKETBALL LONGSHOT 142 on day one, 4 today. Basketball Genesis 95.",
-   "checked_players": 6348
+   "reason": "Moved down from port: it is growing, but the pull games on Fortnite died and the first copy opened empty. Daily best 5,452, 13,779, 8,870, average 1.47x the day before, 86% likes. It stayed around 7,000 or more from about 03:00 to 20:00 UTC. A cheap loop.",
+   "title_score": 5,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "The first copy, PULL A SEED, has 8 players. Throw a Seed 2,111 on 9 Dec, 90 today. PULL A POTATO 199, then under 10.",
+   "title": "Pull a Seed",
+   "checked_players": 7017
   },
   {
-   "game_id": "70812234257318",
+   "game_id": "74606984682652",
    "call": "port_if_cheap",
-   "reason": "Growing fast: daily best 2,060, 3,541, 6,169, average 2.43x the day before, 97% likes. Our readings stop at 15:30 UTC. Would need invented players.",
-   "title": "Reel for Soccer Cards!",
+   "reason": "Moved down from port: egg races have not lasted on Fortnite. The top was a two-hour spike around 18:30 UTC. Daily best 6,882, 8,730, 23,930, average 1.23x the day before, 97% likes. Without the spike the average is about 1.13x.",
+   "title_score": 5,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "The first copy, RACE AN EGG, is dying: 103 on day one, 44 today. Near loops keep dying: SCOOTER FOR ANIMALS 502 at best, 31 today. BIKE FOR EGG 175, then 3.",
+   "title": "Race An Egg",
+   "checked_players": 7573
+  },
+  {
+   "game_id": "80903798759215",
+   "call": "port_if_cheap",
+   "reason": "Growing fast: daily best 4,794, 8,438, 12,427, average 1.53x the day before, 97% likes. Mostly Indonesian players. Use its ideas in Grow an Apartment, not as a second build.",
+   "title": "Juragan Kost Simulator",
+   "title_score": 3,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "BUILD YOUR APARTMENT 90 on day one, 0 today. RESORT TYCOON [NEW] 778 at best, 80 today.",
+   "checked_players": 4623
+  },
+  {
+   "game_id": "91445154893711",
+   "call": "port_if_cheap",
+   "reason": "A new best: daily best 2,743, 3,169, 3,498, average 1.17x the day before, 92% likes. Still small.",
    "title_score": 5,
    "fortnite_status": "CONTESTED",
-   "fortnite_best": "Fishing-for loops fade: Fish for secret Pets 5,123 on 18 Dec, 183 today; FISH FOR CARS 153, then 3. Pack a Soccer Card is holding, 302 today.",
-   "checked_players": 5209
+   "fortnite_best": "PET SHOP TYCOON: 153 today. EVOLVE PETS TYCOON 142 on day one, 5 today.",
+   "title": "[NEW]🐱 Cat Tycoon",
+   "checked_players": 2556
+  },
+  {
+   "game_id": "110001648522881",
+   "call": "port_if_cheap",
+   "reason": "Lower at best, because 26 Dec had a spike, but much higher on average: daily best 1,477, 8,101, 6,461, average 1.54x the day before, 98% likes. Throw games are crowded on Fortnite.",
+   "title": "Spear and Hatch",
+   "title_score": 4,
+   "fortnite_status": "CONTESTED",
+   "fortnite_best": "No spear-to-hatch version. Throw a Spear For Animals 5,386 at best, 387 today; THROW SPEAR FOR ANIMALS is new, 391 today.",
+   "checked_players": 2659
   },
   {
    "game_id": "109542050434375",
    "call": "port_if_cheap",
-   "reason": "A new best: daily best 1,226, 1,541, 2,227, average 1.49x the day before, 76% likes. With likes that low, not a full port.",
+   "reason": "A new best every day: daily best 1,541, 2,227, 2,666, average 1.25x the day before, 76% likes. With likes that low, not a full port.",
    "title": "My Bank Tycoon!",
    "title_score": 5,
    "fortnite_status": "WEAK",
    "fortnite_best": "BANK TYCOON: 11 at best.",
-   "checked_players": 871
+   "checked_players": 866
+  },
+  {
+   "game_id": "70812234257318",
+   "call": "port_if_cheap",
+   "reason": "Higher on average: daily best 3,541, 6,169, 5,913, average 1.27x the day before, 97% likes. Our readings stop at 09:43 UTC. Would need invented players.",
+   "title": "Reel for Soccer Cards!",
+   "title_score": 5,
+   "fortnite_status": "CONTESTED",
+   "fortnite_best": "Fishing-for loops fade: Fish for secret Pets 5,123 on 18 Dec, 167 today; FISH FOR CARS 153, then 0. Pack a Soccer Card is holding, 264 today.",
+   "checked_players": 4778
   },
   {
    "game_id": "111923474147184",
    "title": "Throw Cars at People",
    "call": "port_if_cheap",
    "title_score": 5,
-   "reason": "A new best every day: daily best 3,943, 6,010, 6,888, 9,506, average 1.48x the day before, but 71% likes. One throws, nine dodge: a party game, not a tycoon.",
+   "reason": "A new best every day: daily best 6,010, 6,888, 9,506, 11,113, average 1.24x the day before, but 73% likes. One throws, nine dodge: a party game, not a tycoon.",
    "fortnite_status": "OPEN",
    "fortnite_best": "No one-versus-many car throwing game with players.",
-   "checked_players": 6550
+   "checked_players": 7531
+  },
+  {
+   "game_id": "92032458835785",
+   "call": "port_if_cheap",
+   "reason": "A new best: daily best 15,462, 16,127, 18,128, average 1.12x the day before, 82% likes. Diggers in an open world, so only as one small dig site. Here because of its size.",
+   "title": "Dirt Fest [Sandbox]",
+   "title_score": 4,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "No dirt-moving sandbox with players. Construction Tycoon: 81 then 3.",
+   "checked_players": 12329
+  },
+  {
+   "game_id": "122758666247525",
+   "call": "port_if_cheap",
+   "reason": "A little bigger: daily best 8,676, 15,401, 19,574, 21,284, average 1.13x the day before, but 70% likes. Already large, so only if the swinging works in a quick test.",
+   "title": "HANG OR FALL",
+   "title_score": 6,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "The first copy, HANG or FALL [HORROR], died: 108 on day one, 6 today.",
+   "checked_players": 16898
   },
   {
    "game_id": "101258063161533",
    "call": "port_if_cheap",
-   "reason": "Bigger again: daily best 12,235, 35,594, 46,668, average 1.96x the day before, 93% likes. Already a hit, and not a tycoon, but one small map. Needs our own story.",
+   "reason": "Bigger again: daily best 35,594, 46,668, 55,890, average 1.25x the day before, 93% likes. Already a hit, and not a tycoon, but one small map. Needs our own story.",
    "title": "THATS NOT AUNTIE",
    "title_score": 7,
    "fortnite_status": "CONTESTED",
-   "fortnite_best": "No fake-relative house story. FAKE FRIEND [ SKINWALKER HORROR ] opened today at 504. Also near by name: DON'T TRUST HIM (SKINWALKER) 961 on 23 Dec, 84 today; DONT TRUST YOUR FRIENDS [HORROR] 526 at best, 179 today.",
-   "checked_players": 33944
-  },
-  {
-   "game_id": "100004149878976",
-   "call": "port_if_cheap",
-   "reason": "A new best: daily best 11,504, 11,861, 14,670, average 1.33x the day before, 80% likes.",
-   "title_score": 5,
-   "fortnite_status": "WEAK",
-   "fortnite_best": "FIGHT 100 RAGDOLLS, the same name, 41 on day one, 12 today. Hyperrealistic Ragdoll, a sandbox and not a fight game, 14,202 at best, 3,374 today.",
-   "title": "Fight 100 Ragdolls",
-   "checked_players": 12066
-  },
-  {
-   "game_id": "126076748899817",
-   "call": "port_if_cheap",
-   "reason": "A new best: daily best 31,782, 26,472, 35,593, average 1.35x the day before, 94% likes. Already a hit and a big build, so only as one city block with our own heroes.",
-   "title_score": 5,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "SUPERHERO TYCOON came back from 43 to 219 today. Be A Superhero: 636 at best, 53 today.",
-   "title": "Superhero Sim",
-   "checked_players": 24815
-  },
-  {
-   "game_id": "91379343125946",
-   "call": "port_if_cheap",
-   "reason": "A new best: daily best 19,159, 19,524, 28,192, average 1.63x the day before, 75% likes. Already a hit, and the near copies on Fortnite faded.",
-   "title_score": 7,
-   "fortnite_status": "TAKEN",
-   "fortnite_best": "EVOLVE AN ANIMAL: 3,637 at best, 177 today. Crush An Animal 64.",
-   "title": "+1 Animal Rampage",
-   "checked_players": 17064
-  },
-  {
-   "game_id": "134447305906678",
-   "call": "port_if_cheap",
-   "reason": "Slow and steady: daily best 10,280, 10,803, 12,035, 13,326, average 1.12x the day before, 78% likes. Keep it to a few engine sizes.",
-   "title_score": 5,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "BUILD A DREAM GARAGE came back: 300, 7, then 406 today. No engine-only game.",
-   "title": "Build an engine",
-   "checked_players": 9321
-  },
-  {
-   "game_id": "102572017957768",
-   "call": "port_if_cheap",
-   "reason": "Level at the top: daily best 6,212, 9,569, 9,521, average 1.18x the day before, 72% likes. A co-op shooter, so test the worm swarm first.",
-   "title_score": 5,
-   "fortnite_status": "WEAK",
-   "fortnite_best": "No worm horde game. Sandworm Playground 1,417 on 19 Dec, 41 today.",
-   "title": "Survive Evil Worms",
-   "checked_players": 4887
-  },
-  {
-   "game_id": "105470036115294",
-   "call": "port_if_cheap",
-   "reason": "A new best, though from a short spike around 16:00 UTC: daily best 2,957, 3,218, 7,582, average 1.31x the day before, 96% likes.",
-   "title_score": 6,
-   "fortnite_status": "TAKEN",
-   "fortnite_best": "No rock-smashing for animals. Same loop: KICK AN EGG FOR ANIMALS came back from 123 to 1,349 today.",
-   "title": "Smash Rocks For Animals",
-   "checked_players": 3020
-  },
-  {
-   "game_id": "80903798759215",
-   "call": "port_if_cheap",
-   "reason": "Growing fast: daily best 4,060, 4,794, 8,438, average 1.66x the day before, 97% likes. Mostly Indonesian players. Use its ideas in Grow an Apartment, not as a second build.",
-   "title": "Juragan Kost Simulator",
-   "title_score": 3,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "BUILD YOUR APARTMENT 90 on day one, 3 today. RESORT TYCOON [NEW] 778 at best, 40 today.",
-   "checked_players": 3105
-  },
-  {
-   "game_id": "91445154893711",
-   "call": "port_if_cheap",
-   "reason": "A new best: daily best 2,623, 2,743, 3,169, average 1.19x the day before, 92% likes. Still small.",
-   "title_score": 5,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "PET SHOP TYCOON: 121 today. EVOLVE PETS TYCOON 142 on day one, 3 today.",
-   "title": "[NEW]🐱 Cat Tycoon",
-   "checked_players": 2001
-  },
-  {
-   "game_id": "86308313310741",
-   "call": "port_if_cheap",
-   "reason": "Moved back up: the dip was only the holiday. Daily best 12,992, 13,271, 15,478, average 1.33x the day before, 85% likes. Already large.",
-   "title_score": 4,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "+1 Racing Evolution: 532 on 19 Dec, 2 today.",
-   "title": "Racing Legends",
-   "checked_players": 8260
-  },
-  {
-   "game_id": "110001648522881",
-   "call": "port_if_cheap",
-   "reason": "Moved up from watch: more than doubled and stayed there. Daily best 2,361, 1,477, 8,101, average 2.65x the day before, 99% likes. The best was a spike, and it has held at about 1,900 or more since. Throw games are crowded on Fortnite.",
-   "title": "Spear and Hatch",
-   "title_score": 4,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "No spear-to-hatch version. Throw a Spear For Animals 5,386 at best, 821 today.",
-   "checked_players": 2245
-  },
-  {
-   "game_id": "123343012235169",
-   "call": "port_if_cheap",
-   "reason": "Moved up from watch: it passed the old mark (5,900) at last. Daily best 4,926, 4,535, 8,668, average 1.38x the day before, 90% likes. It is nearly empty around 20:00 to 22:00 UTC (about 500), which is the US afternoon.",
-   "title": "Train Your Pigeons - (skybound Pigeons)",
-   "title_score": 4,
-   "fortnite_status": "OPEN",
-   "fortnite_best": "No pigeon game with players.",
-   "checked_players": 2654
-  },
-  {
-   "game_id": "115968176356639",
-   "call": "port_if_cheap",
-   "reason": "Moved up from watch: growing every day. Daily best 2,926, 7,341, average 2.59x the day before, 94% likes. Run a meatball cart and grow it. Mostly Indonesian players: it falls to about 300 to 500 in the US afternoon. The idea works anywhere with another dish.",
-   "title": "Pentolan [BETA]",
-   "title_score": 4,
-   "fortnite_status": "WEAK",
-   "fortnite_best": "Korean Street Food Tycoon 94 on day one, 2 today.",
-   "checked_players": 2006
+   "fortnite_best": "No fake-relative house story. DON'T TRUST SANTA, a near story, 1,299 on 26 Dec, 395 today. Near by name: DON'T TRUST HIM (SKINWALKER) came back to 692 today; DONT TRUST YOUR FRIENDS [HORROR] 299; FAKE FRIEND [ SKINWALKER HORROR ] opened at 504 and fell to 18.",
+   "checked_players": 46702
   },
   {
    "game_id": "119530292840911",
    "call": "port_if_cheap",
-   "reason": "Moved up from watch: a new best. Daily best 5,656, 4,636, 5,017, 6,016, average 1.25x the day before, 84% likes. Steady and growing, but an oil tycoon is already back on Fortnite.",
+   "reason": "Level at the top, a little better on average: daily best 5,017, 6,016, 6,019, average 1.05x the day before, 85% likes. An oil tycoon is already back on Fortnite.",
    "title_score": 5,
    "fortnite_status": "CONTESTED",
-   "fortnite_best": "STEAL THE OIL TYCOON: 442 at best, back to 377 today.",
+   "fortnite_best": "STEAL THE OIL TYCOON: 442 at best, 379 today.",
    "title": "My Oil Tycoon",
-   "checked_players": 3895
+   "checked_players": 3827
   },
   {
-   "game_id": "109065582988511",
-   "call": "decide",
-   "reason": "Moved up from watch: back to growth. Daily best 4,114, 6,385, average 1.46x the day before, 87% likes. Run a football fan group. Port if cheap if 27 Dec passes about 7,700.",
-   "title": "Ultras Tycoon",
-   "title_score": 5,
+   "game_id": "133062995422672",
+   "call": "port_if_cheap",
+   "reason": "Moved down from port: it has stopped growing. Daily best 13,247, 30,833, 28,921, average 1.06x the day before, 85% likes. Needs a big map and good driving, so only together with the taxi game.",
+   "title_score": 4,
    "fortnite_status": "CONTESTED",
-   "fortnite_best": "Football Stadium Tycoon opened today at 468, a near idea.",
-   "checked_players": 4258
+   "fortnite_best": "No cargo game with players. The truck islands are stunt maps and fading: MONSTER TRUCK DRIVE 6,132 at best, 108 today.",
+   "title": "Truck Driver",
+   "checked_players": 15339
   },
   {
-   "game_id": "75607901520618",
-   "call": "decide",
-   "reason": "Moved up from watch: it passed 1,000, as we asked. Daily best 325, 868, 1,822, average 3.56x the day before, 84% likes. It was about 750 at 23:00 UTC, then dropped under 100 by midnight, so check first that it is back. One of the best titles here. Port if 27 Dec passes about 2,200.",
-   "title": "Run a Country",
+   "game_id": "121110271775177",
+   "call": "port_if_cheap",
+   "reason": "Moved down from port: level on average. It goes to watch if it does not grow on 28 Dec. Daily best 4,360, 4,629, 4,666, average 1.00x the day before, 79% likes. A clean tycoon: panels, turbines, wires, sell the power.",
+   "title_score": 4,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "Backyard Power Tycoon, a near idea, opened today at 63. NUCLEAR TYCOON 41 at best, 32 today.",
+   "title": "Build a Power Grid",
+   "checked_players": 2121
+  },
+  {
+   "game_id": "81184490179594",
+   "call": "port_if_cheap",
+   "reason": "Moved down from port: it lost ground after two strong days. Daily best 4,601, 6,126, 4,756, average 0.88x the day before, 91% likes. Roll for a random height and grow on the spot. Still a tiny build. It goes to watch if it does not grow on 28 Dec.",
+   "title": "Height RNG",
    "title_score": 7,
-   "fortnite_status": "OPEN",
-   "fortnite_best": "No run-a-country game with players.",
-   "checked_players": 94
+   "fortnite_status": "WEAK",
+   "fortnite_best": "No roll-your-height game. +1 TALL TO ESCAPE 346 on 8 Dec, 2 today.",
+   "checked_players": 4290
+  },
+  {
+   "game_id": "101765469309530",
+   "call": "decide",
+   "reason": "New, first seen at 18:58 UTC today: 2,932 at best, 90% likes. Fell a giant tree, saw and dry the wood, sell it, grow the mill. A clean tycoon and the best new find today. Its page is in French, it is 50 days old, and the race on Fortnite has started. Port if 28 Dec passes about 3,500.",
+   "title": "Run a Giant Sawmill",
+   "title_score": 8,
+   "fortnite_status": "CONTESTED",
+   "fortnite_best": "A copy with the same name, Run a Giant Sawmill, already has 294 today. BUILD A LUMBER YARD WITH FRIENDS opened today at 139. Lumber Truck Tycoon 45, then 4.",
+   "checked_players": 2249
+  },
+  {
+   "game_id": "113850587804208",
+   "call": "decide",
+   "reason": "Moved up from watch: 1,342, then 5,773, average 3.43x the day before, 79% likes. Above 4,000 from about 11:00 to 21:00 UTC, then about 2,100 at midnight. Heat a sand pile until it turns to glass, sell the heat. One room. Port if cheap if 28 Dec passes about 6,900.",
+   "title": "Turn Sand Into GLASS!",
+   "title_score": 6,
+   "fortnite_status": "CONTESTED",
+   "fortnite_best": "No sand-to-glass game with players. MELT THE ICE, a near idea with torches and heaters, opened today at 396.",
+   "checked_players": 2136
+  },
+  {
+   "game_id": "97455446780089",
+   "call": "decide",
+   "reason": "Moved up from watch: it passed the 1,000 we asked for, but in one reading only, after holding above 900 from about 21:00 UTC. Nearly doubling every day: daily best 286, 558, 1,014, average 1.96x the day before, 75% likes. Treat patients, add rooms, hire staff. A clean tycoon, caught small. Port if cheap if 28 Dec passes about 1,200.",
+   "title": "Own A Hospital! [1-4 Players]",
+   "title_score": 6,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "HOSPITAL TYCOON 82 at best, 23 today. SILLY SURGERY TYCOON 106 on 20 Dec, 0 today. The other hospital islands are horror.",
+   "checked_players": 829
+  },
+  {
+   "game_id": "84789327760734",
+   "call": "decide",
+   "reason": "New: you watch a meadow from a tower, find the deer that is not a deer, and shoot it. Daily best 937, 2,007, 2,542, average 1.60x the day before, 84% likes. It was still climbing at 23:45 UTC. One small map and a sniper rifle, so a quick build. Not a tycoon. The dead anomaly games here are walk-and-look, not shooting, so they do not count as copies. Port if cheap if 28 Dec passes about 3,050.",
+   "title": "Shoot the Anomaly",
+   "title_score": 7,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "BOT OR NOT: Deer Hunt, a player-against-player version, holds 56. Other anomaly horrors open and die: ANOMALY OR PRANK? 253 on 26 Dec, 5 today; MOTEL ANOMALY 422 at best, 6 today.",
+   "checked_players": 2240
+  },
+  {
+   "game_id": "83334370098133",
+   "call": "decide",
+   "reason": "New, first seen just after midnight UTC on 27 Dec: 2,493 at best, 95% likes. Groom, feed and ride horses, build a stable and a riding school. Horse University, a second horse-care game, tripled today, so the idea is growing. Riding is the hard part, so test it first. Port if cheap if 28 Dec passes about 3,000.",
+   "title": "Horse Stable Life",
+   "title_score": 6,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "No horse-care game with players. RANCH TYCOON 104 on 24 Dec, 0 today.",
+   "checked_players": 949
+  },
+  {
+   "game_id": "98698462070160",
+   "call": "decide",
+   "reason": "New: hide your powers from the teacher, then fly out and save the city. Daily best 516, 850, 3,622, average 4.81x the day before, 81% likes. Above 3,000 from about 15:00 to 20:45 UTC. Our own heroes only. The flying city makes it a bigger build. Port if cheap if 28 Dec passes about 4,300.",
+   "title": "Superhero School",
+   "title_score": 7,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "Hero Academy Roleplay 61 today. SUPERHERO SCHOOL - SUPER POWERS FFA, a fighting map, 15.",
+   "checked_players": 2257
+  },
+  {
+   "game_id": "123977685808949",
+   "call": "decide",
+   "reason": "New: eat a giant dessert bite by bite, burn it off on a treadmill, come back with a bigger spoon. Daily best 422, 987, 2,476, average 3.19x the day before, 89% likes. Above 2,100 from about 13:30 to 20:45 UTC, about 1,100 at midnight. One small map. Port if cheap if 28 Dec passes about 2,950.",
+   "title": "Eat Tiramisu!",
+   "title_score": 6,
+   "fortnite_status": "CONTESTED",
+   "fortnite_best": "Drink the Sea, the same loop with a straw, opened today at 145. DRINK THE LAVA 258 on 26 Dec, 44 today. Eat The Spaghetti 112 on 19 Dec, 15 today.",
+   "checked_players": 1071
+  },
+  {
+   "game_id": "117954458043621",
+   "call": "decide",
+   "reason": "Moved up from watch: 1,179 on its first day, 5,729 today, 95% likes, and above 4,000 from about 16:30 to 23:00 UTC. Cause trouble in class without being caught. The same idea as Be the Worst Student!, so build only one. Port if cheap if 28 Dec passes about 6,900.",
+   "title": "Don't Get Kicked!",
+   "title_score": 6,
+   "fortnite_status": "TAKEN",
+   "fortnite_best": "Be A Teacher, the big school game, is slipping: 8,787 at best, 5,217 today. TEACHERS VS STUDENTS is new, 326 today. EXAM DAY, a small near idea, 68 today.",
+   "checked_players": 3833
+  },
+  {
+   "game_id": "140226089009279",
+   "call": "decide",
+   "reason": "Moved up from watch: it passed the 1,000 we asked for, but only for short stretches. 820, then 1,107, average 1.81x the day before, 91% likes. Build a robot from parts and wreck a city with it. Buildings that break apart are hard to build. Port if cheap if 28 Dec passes about 1,350.",
+   "title": "Build an AI Robot to Destroy",
+   "title_score": 7,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "Robot Battle Arena: Build & Fight opened today at 52. MY AI TYCOON, near by name, opened today at 509.",
+   "checked_players": 690
+  },
+  {
+   "game_id": "102294415245992",
+   "call": "decide",
+   "reason": "New, first seen at 15:43 UTC today: 4,168 at best, about 2,300 by 23:00, 92% likes. Clear a forest with friends using harvesters and timber trucks. The machines are the draw, so a big build. Port if cheap if 28 Dec passes about 5,000.",
+   "title": "Lumber Crew",
+   "title_score": 6,
+   "fortnite_status": "CONTESTED",
+   "fortnite_best": "BUILD A LUMBER YARD WITH FRIENDS opened today at 139. Lumberjack Heroes 64.",
+   "checked_players": 2265
+  },
+  {
+   "game_id": "76107602060937",
+   "call": "watch",
+   "reason": "Moved down: still growing, but three mowing games on Fortnite are now dead, and two dead copies means watch. Daily best 1,324, 1,863, 3,275, 87% likes. We only have readings from 15:43 UTC on. Mow, wash and repair overgrown gardens with friends. Look again if one of those copies comes back.",
+   "title": "Clean the Backyard",
+   "title_score": 5,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "Grass cutting opens high and drops: CUT THE GRASS 270 then 4, CUT THE GRASS SIMULATOR 220 then 3, Grass Cutting Simulator 116 then 2.",
+   "checked_players": 1638
+  },
+  {
+   "game_id": "100004149878976",
+   "call": "watch",
+   "reason": "Moved down: Fortnite got its own big crowd-fight game today. Still growing: daily best 11,861, 14,670, 18,411, average 1.18x the day before, 80% likes.",
+   "title_score": 5,
+   "fortnite_status": "TAKEN",
+   "fortnite_best": "FIGHT 999999 NOOBS, the same crowd fight, took off today: 5,468. RAGDOLL ARENA 6,568 today. Same-name copies are tiny: FIGHT 100 RAGDOLLS 12, FIGHT 100 RAGDOLL 21.",
+   "title": "Fight 100 Ragdolls",
+   "checked_players": 16434
+  },
+  {
+   "game_id": "91379343125946",
+   "call": "watch",
+   "reason": "Moved down: level with the typical game, and a near idea is already big on Fortnite. Daily best 19,524, 28,192, 28,763, average 1.03x the day before, 76% likes. Already a hit.",
+   "title_score": 7,
+   "fortnite_status": "TAKEN",
+   "fortnite_best": "Become the Strongest Cat, a near idea, jumped to 4,532 today. EVOLVE AN ANIMAL 3,637 at best, 140 today. +1 ANIMAL RAMPAGE, the same name, opened today at 24.",
+   "title": "+1 Animal Rampage",
+   "checked_players": 16672
   },
   {
    "game_id": "104370151533815",
-   "call": "decide",
-   "reason": "New: sneak past your parents to get to a party, with friends. Daily best 4,578, 5,343, 9,770, average 2.42x the day before, 82% likes. Busiest from 20:00 to 23:30 UTC, the US afternoon. One house, but not a tycoon. Port if cheap if 27 Dec passes about 11,700.",
+   "call": "watch",
+   "reason": "Just missed the mark we set (11,700): daily best 5,343, 9,770, 11,306, average 1.24x the day before, 84% likes. The best came at 23:43 UTC. It is still growing, so look again if it passes 11,700. One house, but not a tycoon.",
    "title": "SNEAK OUT WITH FRIENDS!",
    "title_score": 7,
    "fortnite_status": "WEAK",
    "fortnite_best": "No sneak-out-of-the-house game with players: Deathrun Escape the house 16 at best.",
-   "checked_players": 8485
+   "checked_players": 9760
   },
   {
    "game_id": "109198498098714",
-   "call": "decide",
-   "reason": "New, first seen today: 3,273, 95% likes. You get a colour, nine paints and a palette knife, and mix until it matches. A tiny build with duels. Port if 27 Dec passes about 3,900.",
+   "call": "watch",
+   "reason": "Missed the mark we set (3,900) by a lot: 3,273 on its first day, 2,844 today, 95% likes. Two other paint-mixing games are growing, but both are still small.",
    "title": "Color Mix",
    "title_score": 6,
    "fortnite_status": "WEAK",
-   "fortnite_best": "Color Match! 6 at best. ColorMIX, almost the same name, 92 on 17 Dec, 0 today.",
-   "checked_players": 1852
-  },
-  {
-   "game_id": "134020678361900",
-   "call": "decide",
-   "reason": "New: bring an old waterpark back to life, build slides, hire staff. Daily best 189, 264, 1,216, average 4.41x the day before, 84% likes. A clean tycoon, but the race on Fortnite has started. Port if 27 Dec passes about 1,450.",
-   "title": "Build a Waterpark",
-   "title_score": 7,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "Build Your Waterpark opened today at 406. Build a Water Park Tycoon 345 on 23 Dec, then 4.",
-   "checked_players": 724
+   "fortnite_best": "Color Match! 6 at best. ColorMIX, almost the same name, 92 on 17 Dec, 3 today.",
+   "checked_players": 2455
   },
   {
    "game_id": "119574272971260",
-   "call": "decide",
-   "reason": "New: tap for your first penny, open businesses that pay every second, buy homes. Daily best 1,577, 1,618, 2,812, average 1.52x the day before, 75% likes. Port if cheap if 27 Dec passes about 3,350, without the stocks and cars.",
+   "call": "watch",
+   "reason": "Missed the mark we set (3,350): daily best 1,618, 2,812, 2,702, average 1.19x the day before, 77% likes. Look again if it passes 3,350.",
    "title": "Penny to Billionaire",
    "title_score": 7,
    "fortnite_status": "WEAK",
-   "fortnite_best": "Business and billionaire tycoons are empty: BILLIONAIRE TYCOON 2 [NEW] 13 at best, 5 today. CEO TYCOON 6 at best.",
-   "checked_players": 1796
+   "fortnite_best": "Business and billionaire tycoons are empty: BILLIONAIRE TYCOON 2 [NEW] 13 at best, 4 today. Billionaire Yacht Tycoon 31.",
+   "checked_players": 2212
   },
   {
-   "game_id": "130559541480355",
+   "game_id": "134020678361900",
    "call": "watch",
-   "reason": "Passed the mark we set (3,800), but only in one short spike to 7,233. The average was 0.98x the day before, while a typical game grew, and 96% likes. A spike is not growth, so it goes to watch.",
+   "reason": "Passed the mark we set (1,450) from about 14:45 to 20:15 UTC: daily best 264, 1,216, 1,632, average 1.35x the day before, 80% likes. But both copies on Fortnite have now died within a day, and two dead copies means watch. Look again if one of them comes back.",
+   "title": "Build a Waterpark",
+   "title_score": 7,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "Two waterpark tycoons came and died: Build Your Waterpark 406 on day one, 6 today; Build a Water Park Tycoon 345 on 23 Dec, 4 today.",
+   "checked_players": 914
+  },
+  {
+   "game_id": "80652040687541",
+   "call": "watch",
+   "reason": "Moved down: it lost a little ground. Daily best 2,199, 2,845, 2,717, average 0.99x the day before, 92% likes. Both near games on Fortnite lost their players.",
+   "title": "Drive Through Storms For Eggs",
    "title_score": 5,
-   "fortnite_status": "OPEN",
-   "fortnite_best": "No absorb game with players.",
-   "title": "Absorb An Animals",
-   "checked_players": 1538
+   "fortnite_status": "WEAK",
+   "fortnite_best": "No storm-and-eggs version, but the near ones died: TORNADO CAR CHASE 223 on day one, 6 today; Fly a Car to Steal an Egg 184 on 26 Dec, 21 today.",
+   "checked_players": 1758
   },
   {
-   "game_id": "76311659764672",
+   "game_id": "98454842475541",
    "call": "watch",
-   "reason": "Moved down: missed the mark we set (8,600) on a day when most games grew. Daily best 9,309, 10,106, 7,130, 7,711, average 0.97x the day before. Still 98% likes, so look again if it passes 8,600.",
+   "reason": "Moved down: it lost a little ground. Daily best 21,581, 14,738, 14,133, average 0.96x the day before, 98% likes. Throw games are crowded on Fortnite, and it needs our own heroes.",
    "title_score": 5,
    "fortnite_status": "CONTESTED",
-   "fortnite_best": "Mall tycoons are small and fading: Mega Mall Shopping Tycoon 120 at best, 13 today. BUILD A SUPERMARKET 260 at best, 160 today.",
-   "title": "[🛍️] My Mall Empire",
-   "checked_players": 5066
+   "fortnite_best": "THROW POWERS FOR SUPERHEROAS, a copy, 22 today. Throw games are crowded: Throw a Spear For Animals 5,386 at best, 387 today; THROW SPEAR FOR ANIMALS is new, 391 today. THROW KNIFE FOR DUMPLING opened today at 623.",
+   "title": "Throw Powers for Superheroes",
+   "checked_players": 12791
   },
   {
-   "game_id": "137507173301352",
+   "game_id": "96958082976264",
    "call": "watch",
-   "reason": "Missed the mark we set (6,000), but still a new best: 4,991, 5,282, average 1.23x the day before, 94% likes. Look again if it passes 6,000.",
-   "title": "Be the Worst Student!",
+   "reason": "Moved down: it lost a third of its best. Daily best 1,948, 2,551, 1,704, average 0.85x the day before, 87% likes. Still probably the quickest tycoon-style build here, so look again if it passes 2,550.",
+   "title_score": 5,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "No lock-opening game with players. Crazy vault cracking 4 at best.",
+   "title": "Open the Locks",
+   "checked_players": 579
+  },
+  {
+   "game_id": "83873209800109",
+   "call": "watch",
+   "reason": "Moved down: level at the top, lower on average. Daily best 2,621, 2,790, 2,809, average 0.93x the day before, 96% likes. For three days it has peaked at about the same height, between 21:00 and 23:15 UTC.",
+   "title": "Cut Grass on Mars",
+   "title_score": 7,
+   "fortnite_status": "CONTESTED",
+   "fortnite_best": "CUT GRASS ON MARS, the same name, came back to 137 today. Plain mowing dies: CUT THE GRASS 270 then 4, CUT THE GRASS SIMULATOR 220 then 3.",
+   "checked_players": 2543
+  },
+  {
+   "game_id": "92531534437147",
+   "call": "watch",
+   "reason": "Moved down: it stopped growing. Daily best 9,953, 11,310, 9,629, average 0.90x the day before, 82% likes. And a basketball game has just opened big on Fortnite.",
+   "title": "+1 Basketball Battle Evolution",
+   "title_score": 4,
+   "fortnite_status": "TAKEN",
+   "fortnite_best": "Bullseye Basketball opened today at 2,001, a shooting game. No +1 basketball game. Basketball Genesis 119.",
+   "checked_players": 6388
+  },
+  {
+   "game_id": "126076748899817",
+   "call": "watch",
+   "reason": "Moved down: it lost a little ground. Daily best 26,472, 35,593, 30,724, average 0.98x the day before, 94% likes. Already a hit and a big build.",
+   "title_score": 5,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "SUPERHERO TYCOON fell back from 219 to 52. Be A Superhero: 636 at best, 54 today.",
+   "title": "Superhero Sim",
+   "checked_players": 21837
+  },
+  {
+   "game_id": "134447305906678",
+   "call": "watch",
+   "reason": "Moved down: it lost a little ground. Daily best 10,803, 12,035, 13,326, 12,608, average 0.97x the day before, 79% likes.",
+   "title_score": 5,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "BUILD A DREAM GARAGE spiked again and died: 300, 7, 406, then 10. No engine-only game.",
+   "title": "Build an engine",
+   "checked_players": 9212
+  },
+  {
+   "game_id": "102572017957768",
+   "call": "watch",
+   "reason": "Moved down: falling. Daily best 9,569, 9,521, 7,530, average 0.84x the day before, 73% likes.",
+   "title_score": 5,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "No worm horde game. Sandworm Playground 1,417 on 19 Dec, 46 today.",
+   "title": "Survive Evil Worms",
+   "checked_players": 3881
+  },
+  {
+   "game_id": "105470036115294",
+   "call": "watch",
+   "reason": "Moved down: the spike on 26 Dec did not come back. Daily best 3,218, 7,582, 2,811, average 0.80x the day before, 96% likes. Some morning readings are missing, but the drop is clear.",
    "title_score": 6,
    "fortnite_status": "TAKEN",
-   "fortnite_best": "No prank-the-teacher game. Be A Teacher, the big school game, is holding: 7,143 today, 8,787 at best.",
-   "checked_players": 3227
+   "fortnite_best": "No rock-smashing for animals. Same loop: KICK AN EGG FOR ANIMALS is growing, 2,310 today.",
+   "title": "Smash Rocks For Animals",
+   "checked_players": 2518
   },
   {
-   "game_id": "115613318691380",
+   "game_id": "86308313310741",
    "call": "watch",
-   "reason": "Missed the mark (2,000) for the second time: daily best 1,513, 1,654, 1,892, 1,701, average 0.98x the day before, 90% likes.",
-   "title_score": 6,
+   "reason": "Moved down: slipping. Daily best 13,271, 15,478, 14,373, average 0.93x the day before, 84% likes. Already large.",
+   "title_score": 4,
+   "fortnite_status": "CONTESTED",
+   "fortnite_best": "+1 KEYBOARD RACE, a near idea, opened today at 450. +1 Racing Evolution 532 on 19 Dec, 3 today.",
+   "title": "Racing Legends",
+   "checked_players": 9200
+  },
+  {
+   "game_id": "123343012235169",
+   "call": "watch",
+   "reason": "Moved down: its best fell by almost a third. Daily best 4,535, 8,668, 6,063, average 0.97x the day before, 91% likes. Look again if it passes 8,700.",
+   "title": "Train Your Pigeons - (skybound Pigeons)",
+   "title_score": 4,
    "fortnite_status": "OPEN",
-   "fortnite_best": "No feed-your-head game with players.",
-   "title": "Feed Your Head",
-   "checked_players": 1231
+   "fortnite_best": "No pigeon game with players.",
+   "checked_players": 2231
   },
   {
-   "game_id": "116748232145102",
+   "game_id": "115968176356639",
    "call": "watch",
-   "reason": "Missed the mark (1,450), then collapsed: from about 1,200 at 17:00 UTC to under 200 by 22:00. Daily best 1,196, 1,255, 1,294, 84% likes.",
-   "title": "+1 Neck Jump",
-   "title_score": 5,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "+1 NECK ADVENTURE: 215 at best, 148 today.",
-   "checked_players": 151
-  },
-  {
-   "game_id": "102829504052364",
-   "call": "watch",
-   "reason": "Missed the mark we set (1,650) by a lot: daily best 560, 1,381, 994, average 0.98x the day before, 80% likes.",
-   "title": "Paint a Town",
-   "title_score": 5,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "COLOR THE WORLD 403 on 24 Dec, 3 today. PAINT THE WORLD! 202 at best, 27 today.",
-   "checked_players": 460
+   "reason": "Moved down: it grew less than the typical game. Daily best 2,926, 7,341, 6,607, average 1.01x the day before, 94% likes. Run a meatball cart and grow it. Mostly Indonesian players. Look again if it passes 7,350.",
+   "title": "Pentolan [BETA]",
+   "title_score": 4,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "Korean Street Food Tycoon 94 on day one, 2 today.",
+   "checked_players": 2555
   },
   {
    "game_id": "94630599769845",
    "call": "watch",
-   "reason": "Moved down: it lost half of its jump. Daily best 2,839, 10,537, 6,011, average 0.62x the day before, 84% likes. It was climbing again after 20:00 UTC. A copy is out, and washing games have not lasted on Fortnite.",
+   "reason": "Growing again, almost back to its Christmas best: daily best 10,537, 6,011, 10,246, average 1.81x the day before, 83% likes. On watch only because both copies here died.",
    "title": "Clean the Driveway!",
    "title_score": 5,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "Two driveway copies died: Clean a Driveway 322 on day one, 13 today; Perfect Driveway 501, then 0.",
+   "checked_players": 8192
+  },
+  {
+   "game_id": "88320496644501",
+   "call": "watch",
+   "reason": "Passed the 1,000 we asked for, from about 10:45 to 21:20 UTC: 792, then 1,496, average 1.58x the day before. Held back by 66% likes and by two dead copies. See whether the new one on Fortnite lasts.",
+   "title": "Run an Airport!",
+   "title_score": 7,
    "fortnite_status": "CONTESTED",
-   "fortnite_best": "The first copy, Clean a Driveway, opened today at 322. Perfect Driveway 501, then 0.",
-   "checked_players": 5136
+   "fortnite_best": "Airport tycoons keep opening and dying: 35 then 6, 56 then 2, and a new one today at 259. AIRPORT: 7 NIGHTS, a horror map, opened today at 666.",
+   "checked_players": 992
+  },
+  {
+   "game_id": "130559541480355",
+   "call": "watch",
+   "reason": "The spike on 26 Dec did not come back: daily best 3,427, 7,233, 2,835, average 1.01x the day before, 97% likes.",
+   "title_score": 5,
+   "fortnite_status": "OPEN",
+   "fortnite_best": "No absorb game with players.",
+   "title": "Absorb An Animals",
+   "checked_players": 2155
+  },
+  {
+   "game_id": "76311659764672",
+   "call": "watch",
+   "reason": "Slipping: daily best 7,130, 7,711, 7,047, average 0.96x the day before, 98% likes. Look again if it passes 8,600.",
+   "title_score": 5,
+   "fortnite_status": "CONTESTED",
+   "fortnite_best": "Mall tycoons are small: Mega Mall Shopping Tycoon 120 at best, 18 today. BUILD A SUPERMARKET 168 today.",
+   "title": "[🛍️] My Mall Empire",
+   "checked_players": 5426
+  },
+  {
+   "game_id": "115613318691380",
+   "call": "watch",
+   "reason": "Slipping: daily best 1,892, 1,701, 1,601, average 0.95x the day before, 91% likes.",
+   "title_score": 6,
+   "fortnite_status": "OPEN",
+   "fortnite_best": "No feed-your-head game with players.",
+   "title": "Feed Your Head",
+   "checked_players": 1148
+  },
+  {
+   "game_id": "116748232145102",
+   "call": "watch",
+   "reason": "Still collapsed: daily best 1,255, 1,294, 350, average 0.28x the day before, 84% likes.",
+   "title": "+1 Neck Jump",
+   "title_score": 5,
+   "fortnite_status": "CONTESTED",
+   "fortnite_best": "+1 NECK ADVENTURE: 215 at best, 119 today.",
+   "checked_players": 184
+  },
+  {
+   "game_id": "102829504052364",
+   "call": "watch",
+   "reason": "Slipping: daily best 1,381, 994, 975, average 0.95x the day before, 80% likes.",
+   "title": "Paint a Town",
+   "title_score": 5,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "COLOR THE WORLD 403 on 24 Dec, 4 today. PAINT THE WORLD! 17 today.",
+   "checked_players": 531
   },
   {
    "game_id": "89889305927587",
    "call": "watch",
-   "reason": "Falling: daily best 5,009, 3,124, 2,565, average 0.91x the day before, 79% likes.",
+   "reason": "Falling: daily best 3,124, 2,565, 2,035, average 0.77x the day before, 79% likes.",
    "title": "BONECRACK Ragdoll Fall",
    "title_score": 6,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "Break Your Ragdoll 137 at best, 49 today. Bone Breaker Simulator 166 on 25 Dec, then 4.",
-   "checked_players": 1680
+   "fortnite_status": "WEAK",
+   "fortnite_best": "Break Your Ragdoll 137 at best, 46 today.",
+   "checked_players": 1624
   },
   {
    "game_id": "103269875269991",
    "call": "watch",
-   "reason": "Falling: daily best 5,200, 4,464, 2,972, average 0.74x the day before, 96% likes.",
+   "reason": "Recovering: daily best 4,464, 2,972, 4,011, average 1.26x the day before, 97% likes.",
    "title_score": 7,
    "fortnite_status": "WEAK",
    "fortnite_best": "From 24 Dec: The camera idea failed twice here: Snap An Animal 81 on day one, then 3. PHOTO FOR ANIMALS 5.",
    "title": "[🎄] Snap A Monster! 📸",
-   "checked_players": 1555
+   "checked_players": 2124
   },
   {
    "game_id": "121061562832549",
    "title": "Jump Down a Hole",
    "call": "watch",
    "title_score": 6,
-   "reason": "Stopped falling: daily best 6,266, 5,711, 6,267, average 1.16x the day before, 94% likes.",
+   "reason": "Recovering, almost back to its best (7,736 on 23 Dec): daily best 5,711, 6,267, 7,636, average 1.28x the day before, 94% likes.",
    "fortnite_status": "WEAK",
    "fortnite_best": "From early 23 Dec: Fall Down: 6. No hole-fall island with players.",
-   "checked_players": 5406
+   "checked_players": 6895
   },
   {
    "game_id": "82116014037463",
    "call": "watch",
-   "reason": "Still slipping: daily best 3,162, 2,687, 1,980, 1,924, average 0.94x the day before, 91% likes. Still no copy.",
+   "reason": "Level: daily best 2,687, 1,980, 1,924, 2,009, average 1.01x the day before, 91% likes.",
    "title_score": 6,
    "fortnite_status": "OPEN",
    "fortnite_best": "From early 23 Dec: No book nook or miniature-building game with players.",
    "title": "Build a Book Nook",
-   "checked_players": 1301
-  },
-  {
-   "game_id": "127135337719859",
-   "title": "Record Shop Tycoon / Sell Albums!",
-   "call": "watch",
-   "title_score": 6,
-   "reason": "Recovering a little: daily best 4,540, 4,004, 3,608, 4,259, average 1.22x the day before, 88% likes.",
-   "fortnite_status": "OPEN",
-   "fortnite_best": "From 21 Dec: No record-shop island. Music tycoons: 4 at best.",
-   "checked_players": 3736
+   "checked_players": 1369
   },
   {
    "game_id": "83591035318004",
    "call": "watch",
-   "reason": "Higher on average, lower at best: daily best 5,071, 8,426, 7,324, average 1.18x the day before, 95% likes. On watch only because two copies here died.",
+   "reason": "Slipping: daily best 8,426, 7,324, 6,525, average 0.91x the day before, 96% likes.",
    "title_score": 5,
    "fortnite_status": "CONTESTED",
-   "fortnite_best": "Two islands with the same name died: 266 then 0, and 243 then 4.",
+   "fortnite_best": "Ice-fishing tycoons are alive: ALASKA TYCOON opened today at 183, HOOK MONSTERS UNDER ICE 120. Two older ones died: 266 then 0, 243 then 2.",
    "title": "Deep Ice Fishing",
-   "checked_players": 3799
+   "checked_players": 3237
   },
   {
    "game_id": "77232387362321",
    "call": "watch",
-   "reason": "A new best every day: daily best 9,659, 12,140, 16,681, average 1.41x the day before, 81% likes. Already big, and not a tycoon.",
+   "reason": "A new best every day: daily best 12,140, 16,681, 20,143, average 1.32x the day before, 80% likes. Already big, and not a tycoon.",
    "title_score": 5,
    "fortnite_status": "WEAK",
    "fortnite_best": "Pimple Pop Tycoon: 3 at best.",
    "title": "PorePop! Removes Blackheads ASMR",
-   "checked_players": 13911
+   "checked_players": 16515
   },
   {
    "game_id": "136322701805478",
    "call": "watch",
-   "reason": "Doubled in one jump around 18:00 UTC: daily best 1,611, 2,182, 3,499, 7,865, average 1.66x the day before, 82% likes. Funny, but no goal to play for.",
+   "reason": "A new best every day: daily best 2,182, 3,499, 7,865, 10,281, average 1.83x the day before, 82% likes. Funny, but no goal to play for.",
    "title": "Realistic Cheese Pull Playground",
    "title_score": 4,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "No cheese-pull ragdoll. THROW CHEESE FOR RATS 192 on 19 Dec, 3 today. ROLL A CHEESE WHEEL 105 on 23 Dec, 0 today.",
-   "checked_players": 4797
+   "fortnite_status": "WEAK",
+   "fortnite_best": "No cheese-pull ragdoll. THROW CHEESE FOR RATS 192 on 19 Dec, 3 on 26 Dec.",
+   "checked_players": 7647
   },
   {
    "game_id": "74624711084135",
    "call": "watch",
-   "reason": "About level: daily best 6,834, 5,340, 5,881, average 1.08x the day before, 85% likes.",
+   "reason": "About level: daily best 5,340, 5,881, 5,433, average 0.98x the day before, 85% likes.",
    "title_score": 5,
    "fortnite_status": "WEAK",
    "fortnite_best": "From 24 Dec: ASMR TYCOON 21 at best. +1 Press ASMR: 548 on its first day, then under 50.",
    "title": "My ASMR Shop",
-   "checked_players": 3907
+   "checked_players": 4004
   },
   {
    "game_id": "90521635565061",
    "call": "watch",
-   "reason": "Level: daily best 1,917, 1,745, 1,837, average 1.09x the day before, 93% likes. Build a Power Grid is the same idea and is growing.",
+   "reason": "Slipping: daily best 1,745, 1,837, 1,528, average 0.88x the day before, 93% likes. Build a Power Grid is the same idea and is bigger.",
    "title_score": 5,
    "fortnite_status": "WEAK",
-   "fortnite_best": "From the evening of 23 Dec: NUCLEAR TYCOON 41 at best. POWER CITY 6.",
+   "fortnite_best": "Backyard Power Tycoon opened today at 63.",
    "title": "City Power Tycoon",
-   "checked_players": 661
+   "checked_players": 538
   },
   {
    "game_id": "72964611217138",
    "call": "watch",
-   "reason": "Small: daily best 1,427, 935, 1,067, average 1.16x the day before, 88% likes. Our readings stop at 18:45 UTC.",
+   "reason": "Small: daily best 935, 1,067, 1,213, average 1.02x the day before, 88% likes. Our readings stop at 14:13 UTC.",
    "title_score": 6,
    "fortnite_status": "TAKEN",
-   "fortnite_best": "Be A Teacher, the big school game, is holding: 7,143 today, 8,787 at best. No snack-sneaking game.",
+   "fortnite_best": "Be A Teacher, the big school game, is slipping: 8,787 at best, 5,217 today. TEACHERS VS STUDENTS is new, 326 today. No snack-sneaking game.",
    "title": "Sneaky Snack Class",
-   "checked_players": 865
+   "checked_players": 695
   },
   {
    "game_id": "90014679579497",
    "title": "+1 Train Per Step",
    "call": "watch",
    "title_score": 6,
-   "reason": "Level: daily best 4,272, 4,487, 4,783, average 1.13x the day before, 98% likes.",
+   "reason": "Falling fast: daily best 4,487, 4,783, 2,777, average 0.66x the day before, 98% likes.",
    "fortnite_status": "WEAK",
    "fortnite_best": "From 24 Dec: No +1 train island. +1 SUSHI PER STEP: 369 on day one, 5 the next.",
-   "checked_players": 1774
+   "checked_players": 1442
   },
   {
    "game_id": "91535204466440",
    "call": "watch",
-   "reason": "A new best, but small: daily best 533, 736, 1,041, average 1.67x the day before, 96% likes.",
+   "reason": "A new best, but small: daily best 736, 1,041, 1,125, average 1.04x the day before, 96% likes.",
    "title_score": 5,
    "fortnite_status": "TAKEN",
-   "fortnite_best": "Grow a PC, the big computer game, is fading: 9,369 at best, 2,288 today. Phone tycoons died in a day.",
+   "fortnite_best": "Grow a PC, the big computer game, is fading: 9,369 at best, 1,993 today. Grow a Phone 329 on day one, 119 today.",
    "title": "My Tech Factory",
-   "checked_players": 651
+   "checked_players": 733
   },
   {
    "game_id": "120711098325141",
    "call": "watch",
-   "reason": "A little better: daily best 1,382, 1,121, 1,430, average 1.20x the day before, 89% likes.",
+   "reason": "Level: daily best 1,121, 1,430, 1,375, average 1.03x the day before, 88% likes.",
    "title_score": 6,
    "fortnite_status": "OPEN",
    "fortnite_best": "From the evening of 23 Dec: No dodge-the-bull game. Bull Rush maps are PvP: 100 at best.",
    "title": "Dodge the Bull",
-   "checked_players": 970
+   "checked_players": 832
   },
   {
    "game_id": "132815317461239",
    "call": "watch",
-   "reason": "Still broken: 167 at best today, against 2,145 on 24 Dec.",
+   "reason": "Still broken: 144 at best today, against 2,145 on 24 Dec.",
    "title_score": 5,
    "fortnite_status": "WEAK",
    "fortnite_best": "From the evening of 23 Dec: No save-the-cats game with players. Rope Swing Race: 70 on its first day, 23 Dec.",
    "title": "Swing to Save Cats!",
-   "checked_players": 95
+   "checked_players": 69
   },
   {
    "game_id": "104120341425457",
    "call": "watch",
-   "reason": "A new best, just: daily best 3,842, 3,150, 2,627, 3,882, average 1.32x the day before, 96% likes.",
+   "reason": "Slipping: daily best 3,150, 2,627, 3,882, 3,083, average 0.88x the day before, 96% likes.",
    "title_score": 5,
    "fortnite_status": "CONTESTED",
    "fortnite_best": "From 24 Dec: DIVE FOR ANIMALS 221 and SUBMARINE FOR EGGS 352, both dead within two days.",
    "title": "Dive and Sell Fish",
-   "checked_players": 2106
+   "checked_players": 2162
   },
   {
    "game_id": "112117564809961",
    "title": "Ruin a Wedding",
    "call": "watch",
    "title_score": 6,
-   "reason": "Falling: daily best 3,630, 2,922, 2,535, average 0.94x the day before, 68% likes.",
+   "reason": "Falling: daily best 2,922, 2,535, 1,775, average 0.73x the day before, 66% likes.",
    "fortnite_status": "WEAK",
    "fortnite_best": "From 24 Dec: No ruin-a-wedding island.",
-   "checked_players": 1667
+   "checked_players": 1511
   },
   {
    "game_id": "95652543123597",
    "call": "watch",
-   "reason": "Slipping: daily best 3,911, 3,580, 3,306, average 0.95x the day before, 98% likes.",
+   "reason": "Falling: daily best 3,580, 3,306, 2,398, average 0.79x the day before, 98% likes.",
    "title_score": 6,
    "fortnite_status": "WEAK",
    "fortnite_best": "From early 23 Dec: No dive-and-cook seafood game. Sushi shops peak at about 15.",
    "title": "Catch Seafood Sim",
-   "checked_players": 1628
+   "checked_players": 1435
   },
   {
    "game_id": "100138471013683",
    "title": "My Chocolate Factory",
    "call": "watch",
    "title_score": 6,
-   "reason": "A new best from a short spike, but level on average: daily best 4,499, 5,337, 6,998, average 1.04x the day before, 98% likes.",
+   "reason": "Falling: daily best 5,337, 6,998, 3,148, average 0.74x the day before, 97% likes.",
    "fortnite_status": "CONTESTED",
-   "fortnite_best": "The same-name copy died: 991 on day one, 19 today.",
-   "checked_players": 1953
+   "fortnite_best": "YOUR CHOCOLATE FACTORY, a copy, opened today at 492. An earlier same-name copy: 991 on day one, 27 today.",
+   "checked_players": 1589
   },
   {
    "game_id": "123467409844694",
    "title": "Grow a Planet",
    "call": "watch",
    "title_score": 7,
-   "reason": "Falling: daily best 4,802, 4,614, 3,659, average 0.90x the day before, 84% likes.",
+   "reason": "About level: daily best 4,614, 3,659, 4,149, average 1.04x the day before, 84% likes.",
    "fortnite_status": "CONTESTED",
    "fortnite_best": "From 24 Dec: WATER THE PLANET 345 then 13. The destroy version is a different idea: +1 DESTROY PLANET 1,211 then 153.",
-   "checked_players": 2369
+   "checked_players": 2678
   },
   {
    "game_id": "126736795799098",
    "title": "Drop An Egg To The Core",
    "call": "watch",
    "title_score": 7,
-   "reason": "Falling: daily best 17,211, 10,845, 8,769, average 0.79x the day before, 89% likes.",
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "DROP AN EGG TO THE CORE, a same-name copy, opened today at 153. An earlier copy: 306 on day one, 2 today.",
-   "checked_players": 2478
+   "reason": "Collapsed at the top: daily best 10,845, 8,769, 2,848, average 0.74x the day before, 89% likes.",
+   "fortnite_status": "WEAK",
+   "fortnite_best": "Two copies died: DROP AN EGG TO THE CORE 153 on day one, 7 today; an earlier one 306, then 5.",
+   "checked_players": 2807
   },
   {
    "game_id": "125208899573310",
    "title": "Mall Cop Sim",
    "call": "watch",
    "title_score": 5,
-   "reason": "About level: daily best 7,556, 5,703, 5,938, average 1.08x the day before, 82% likes.",
+   "reason": "About level: daily best 5,703, 5,938, 6,065, average 1.05x the day before, 82% likes.",
    "fortnite_status": "CONTESTED",
    "fortnite_best": "From early 23 Dec: No mall cop game. Airport security roleplay: 103 at best, 69 on 22 Dec.",
-   "checked_players": 3249
+   "checked_players": 3551
   },
   {
    "game_id": "133221836754472",
    "title": "Jump to Destroy Earth!",
    "call": "watch",
    "title_score": 6,
-   "reason": "Falling: daily best 8,979, 6,192, 4,758, average 0.77x the day before, 84% likes.",
+   "reason": "Falling: daily best 6,192, 4,758, 3,784, average 0.76x the day before, 84% likes.",
    "fortnite_status": "CONTESTED",
-   "fortnite_best": "A same-name copy has 6. +1 DESTROY PLANET 1,211 on day one, 259 today.",
-   "checked_players": 3582
+   "fortnite_best": "A same-name copy has 0. +1 DESTROY PLANET 1,211 on day one, 274 today.",
+   "checked_players": 2876
   },
   {
    "game_id": "94623367378226",
    "call": "watch",
-   "reason": "Slipping: daily best 1,278, 1,078, 1,016, average 0.96x the day before, 92% likes.",
+   "reason": "Slipping: daily best 1,078, 1,016, 881, average 0.96x the day before, 93% likes.",
    "title_score": 5,
    "fortnite_status": "WEAK",
    "fortnite_best": "From early 23 Dec: Cat Cafe 8.",
    "title": "My Cat Cafe Studio BETA",
-   "checked_players": 579
+   "checked_players": 710
   },
   {
    "game_id": "105834510957345",
    "call": "watch",
-   "reason": "Slipping: daily best 1,717, 2,467, 1,745, average 0.92x the day before, 93% likes.",
+   "reason": "Slipping: daily best 2,467, 1,745, 1,613, average 0.94x the day before, 94% likes.",
    "title_score": 5,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "CLEAN THE BOBA: 707 at best, 44 today.",
+   "fortnite_status": "WEAK",
+   "fortnite_best": "CLEAN THE BOBA: 707 at best, 39 today.",
    "title": "My Matcha Cafe",
-   "checked_players": 609
+   "checked_players": 611
   },
   {
    "game_id": "124722876362347",
    "call": "watch",
-   "reason": "Level: daily best 1,225, 1,489, 1,427, average 0.99x the day before, 96% likes.",
+   "reason": "Falling: daily best 1,489, 1,427, 1,093, average 0.85x the day before, 96% likes.",
    "title_score": 5,
    "fortnite_status": "CONTESTED",
-   "fortnite_best": "SUPERCAR GARAGE TYCOON 411 at best, 157 today.",
+   "fortnite_best": "SUPERCAR GARAGE TYCOON 411 at best, 188 today.",
    "title": "Build a Mechanic Shop",
-   "checked_players": 642
+   "checked_players": 740
   },
   {
    "game_id": "73256492406450",
    "call": "watch",
-   "reason": "About level on average: daily best 4,661, 5,139, 7,243, average 1.12x the day before, 94% likes. Our readings stop at 19:00 UTC.",
+   "reason": "Lower by the same time of day: daily best 5,139, 7,243, 2,662, average 0.73x the day before, 94% likes. Our readings stop at 15:28 UTC.",
    "title_score": 5,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "Copies are out: RAKE AND ROLL ANIMALS 266 on 25 Dec, 36 today; Rake For Eggs opened today at 188.",
+   "fortnite_status": "WEAK",
+   "fortnite_best": "Copies came and died: RAKE AND ROLL ANIMALS 266 on 25 Dec, 13 today; Rake For Eggs 188 on day one, 6 today.",
    "title": "Rake And Roll Eggs",
-   "checked_players": 5089
+   "checked_players": 2662
   },
   {
    "game_id": "110885498747096",
    "call": "watch",
-   "reason": "Small: daily best 1,136, 783, 998, average 1.18x the day before, 79% likes.",
+   "reason": "Small: daily best 783, 998, 875, average 0.86x the day before, 80% likes.",
    "title_score": 5,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "No sports centre tycoon. Football Stadium Tycoon opened today at 468.",
+   "fortnite_status": "WEAK",
+   "fortnite_best": "No sports centre tycoon. Football Stadium Tycoon opened at 468 and fell to 4.",
    "title": "Build A Sports Center!",
-   "checked_players": 590
+   "checked_players": 570
   },
   {
    "game_id": "139374973434611",
    "call": "watch",
-   "reason": "Edging up: daily best 1,992, 2,354, 2,522, average 1.16x the day before, 85% likes. Tidy-up games are everywhere on Fortnite.",
+   "reason": "Edging up: daily best 2,354, 2,522, 2,697, average 1.08x the day before, 85% likes. Tidy-up games are everywhere on Fortnite.",
    "title_score": 5,
    "fortnite_status": "CONTESTED",
    "fortnite_best": "From the evening of 23 Dec: No military version, but tidy and clean islands are everywhere.",
    "title": "Tidy A Military Base!",
-   "checked_players": 2082
+   "checked_players": 2347
   },
   {
    "game_id": "82966392757943",
    "call": "watch",
-   "reason": "About level: daily best 9,693, 4,656, 5,500, average 1.08x the day before, 92% likes.",
+   "reason": "Growing on average, but far below its best (9,693 on 24 Dec): daily best 4,656, 5,500, 5,773, average 1.15x the day before, 91% likes.",
    "title_score": 3,
    "fortnite_status": "WEAK",
    "fortnite_best": "From the evening of 23 Dec: HUNTING SIMULATOR 5 at best, BOT OR NOT: Deer Hunt 72.",
    "title": "BuckSight",
-   "checked_players": 4136
+   "checked_players": 4648
   },
   {
    "game_id": "136567751476300",
    "call": "watch",
-   "reason": "Recovering: daily best 8,400, 2,651, 6,030, average 1.33x the day before, 85% likes.",
+   "reason": "Slipping: daily best 2,651, 6,030, 3,215, average 0.94x the day before, 85% likes.",
    "title_score": 4,
    "fortnite_status": "CONTESTED",
-   "fortnite_best": "The first copy, Drop Musical Eggs For Animals, 68 on 24 Dec, 2 today. MUSICAL CHAIRS came back: 903 at best, 889 today.",
+   "fortnite_best": "The first copy, Drop Musical Eggs For Animals, 68 on 24 Dec, 0 today. MUSICAL CHAIRS 889 on 26 Dec, 208 today.",
    "title": "Drop Musical Eggs For Animals",
-   "checked_players": 2462
+   "checked_players": 2614
   },
   {
    "game_id": "98345711540353",
    "call": "watch",
-   "reason": "About level: daily best 3,932, 2,842, 3,117, average 1.15x the day before, 76% likes.",
+   "reason": "Level: daily best 2,842, 3,117, 3,096, average 1.00x the day before, 75% likes.",
    "title_score": 5,
    "fortnite_status": "WEAK",
    "fortnite_best": "From 21 Dec: TATTOO TO BECOME RICH 4, TATTOO TYCOON 2.",
    "title": "My Tattoo Shop!",
-   "checked_players": 1675
+   "checked_players": 1904
   },
   {
    "game_id": "138105410520271",
    "call": "watch",
-   "reason": "Growing fast: daily best 7,587, 9,119, 13,621, average 2.76x the day before, 78% likes. On watch only because games like it have opened and died on Fortnite more than once.",
+   "reason": "Falling after its best day: daily best 9,119, 13,621, 9,597, average 0.72x the day before, 78% likes.",
    "title_score": 5,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "The first copy, FREEZE THE WATER, has 22 today. PUT OUT THE SUN 744 on 19 Dec, then 18.",
+   "fortnite_status": "WEAK",
+   "fortnite_best": "The first copy, FREEZE THE WATER, died: 22 then 0. FREEZE THE VOLCANO 39, then 0. PUT OUT THE SUN 744 on 19 Dec, then 18.",
    "title": "Freeze The Water",
-   "checked_players": 6319
+   "checked_players": 4618
   },
   {
    "game_id": "127982013565235",
    "call": "watch",
-   "reason": "Falling: daily best 1,213, 608, 523, average 0.86x the day before, 80% likes.",
+   "reason": "Growing, but still small: daily best 608, 523, 647, average 1.27x the day before, 80% likes.",
    "title": "Build an Animatronic",
    "title_score": 5,
    "fortnite_status": "OPEN",
    "fortnite_best": "From 24 Dec: No build-an-animatronic game with players.",
-   "checked_players": 469
+   "checked_players": 463
   },
   {
    "game_id": "92401274388677",
    "call": "watch",
-   "reason": "Growing slowly: daily best 1,442, 1,822, average 1.35x the day before, 73% likes.",
+   "reason": "Slipping: daily best 1,442, 1,822, 1,745, average 0.96x the day before, 73% likes.",
    "title": "PC Simulator",
    "title_score": 5,
    "fortnite_status": "TAKEN",
-   "fortnite_best": "Grow a PC, the big computer game, is fading: 9,369 at best, 2,288 today.",
-   "checked_players": 926
+   "fortnite_best": "Grow a PC, the big computer game, is fading: 9,369 at best, 1,993 today.",
+   "checked_players": 831
   },
   {
    "game_id": "79872117740193",
    "call": "watch",
-   "reason": "Back after breaking on 25 Dec: daily best 4,477, 3,587, 6,150, 91% likes.",
+   "reason": "Broke again from about 14:00 to 20:00 UTC, and it was broken until about 18:00 the day before, so the average is no guide: daily best 3,587, 6,150, 4,162, 90% likes. Lower at best.",
    "title": "Throw Food For Insane Luck!",
    "title_score": 4,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "THROW FOOD FOR ANIMALS 384 today. Throw a Spear For Animals 5,386 at best, 821 today.",
-   "checked_players": 2095
+   "fortnite_status": "TAKEN",
+   "fortnite_best": "THROW FOOD FOR ANIMALS jumped to 1,711 today.",
+   "checked_players": 1819
   },
   {
    "game_id": "83051034561570",
    "call": "watch",
-   "reason": "Up again: daily best 2,109, 2,779, 3,266, average 1.42x the day before, 96% likes. Covered by Throw Powers for Superheroes.",
+   "reason": "Falling: daily best 2,779, 3,266, 2,093, average 0.72x the day before, 96% likes.",
    "title": "Throw Dice for SuperHeros",
    "title_score": 5,
    "fortnite_status": "WEAK",
    "fortnite_best": "From 24 Dec: No dice-for-heroes game. Steal A Superhero Egg: 257 then 18.",
-   "checked_players": 1406
-  },
-  {
-   "game_id": "82005819279648",
-   "call": "watch",
-   "reason": "A new best: daily best 692, 1,373, average 1.76x the day before, 73% likes. It drops to about 300 around 20:00 to 22:00 UTC, then climbs again. Kept for its title.",
-   "title": "Build a Secret Room",
-   "title_score": 7,
-   "fortnite_status": "OPEN",
-   "fortnite_best": "No build-a-secret-room game with players.",
-   "checked_players": 1148
+   "checked_players": 1122
   },
   {
    "game_id": "118571358170976",
    "call": "watch",
-   "reason": "Falling: daily best 3,494, 4,599, 2,603, average 0.91x the day before, 70% likes. Cars that crumple are the whole draw, and that is hard to build.",
+   "reason": "Recovering: daily best 4,599, 2,603, 4,017, average 1.49x the day before, 71% likes. Cars that crumple are the whole draw, and that is hard to build.",
    "title": "Realistic Truck Crashes",
    "title_score": 5,
    "fortnite_status": "TAKEN",
-   "fortnite_best": "FORTNG ENGINE, the big car-crash game, 8,953 on 22 Dec, 1,295 today. FORT NG (CRASH CARS) 606 at best, 46 today.",
-   "checked_players": 1916
-  },
-  {
-   "game_id": "88320496644501",
-   "call": "watch",
-   "reason": "Did not pass 1,000: 870, then 792, average 1.51x the day before, 64% likes. Kept for its title.",
-   "title": "Run an Airport!",
-   "title_score": 7,
-   "fortnite_status": "WEAK",
-   "fortnite_best": "ANOMALY AIRLINES opened today at 92. AIRPORT TYCOON came twice: 35 then 3, and a new one at 56.",
-   "checked_players": 559
+   "fortnite_best": "FORTNG ENGINE, the big car-crash game, 8,953 on 22 Dec, 1,123 today.",
+   "checked_players": 2628
   },
   {
    "game_id": "89993049852695",
    "call": "watch",
-   "reason": "The spike around 19:00 UTC came again: 6,559, then 8,436, but average 1.20x the day before. 93% likes. Between spikes it has about 750 to 1,700.",
+   "reason": "No spike today: 8,436, then 1,889, average 0.89x the day before, 93% likes.",
    "title": "Plants Vs Pets [RELEASE]",
    "title_score": 5,
    "fortnite_status": "WEAK",
    "fortnite_best": "From 25 Dec: Plants-versus games are nearly empty: Plants vs Animals 7 at best.",
-   "checked_players": 1753
+   "checked_players": 1363
   },
   {
    "game_id": "123398464384571",
    "call": "watch",
-   "reason": "Lower at best, much higher on average: daily best 1,035, 4,148, 3,291, average 1.69x the day before, 97% likes. Buildings that break apart are hard to build.",
+   "reason": "Falling: daily best 4,148, 3,291, 2,374, average 0.76x the day before, 97% likes. Buildings that break apart are hard to build.",
    "title": "Storm Ragdoll",
    "title_score": 5,
    "fortnite_status": "TAKEN",
-   "fortnite_best": "No storm sandbox, but Natural Disaster Survival is holding: 9,987 at best, 8,751 today.",
-   "checked_players": 2352
+   "fortnite_best": "No storm sandbox, but Natural Disaster Survival is holding: 9,987 at best, 9,014 today.",
+   "checked_players": 1939
   },
   {
    "game_id": "127346345946842",
    "call": "watch",
-   "reason": "A new best: daily best 964, 2,199, 2,913, average 1.46x the day before, 69% likes. Held back by the likes.",
+   "reason": "More than doubled: daily best 2,199, 2,913, 7,039, average 2.39x the day before, 65% likes. Held back by the likes.",
    "title": "Fruit Maternity [Anomaly]",
    "title_score": 6,
-   "fortnite_status": "OPEN",
-   "fortnite_best": "No baby-ward game with players.",
-   "checked_players": 2121
+   "fortnite_status": "CONTESTED",
+   "fortnite_best": "No baby-ward game with players. Hospital horrors are the near idea: ESCAPE FROM HOSPITAL [ROGUELIKE] 173 today, Hospital Horror opened today at 119.",
+   "checked_players": 4915
   },
   {
    "game_id": "93612137023220",
    "call": "watch",
-   "reason": "Level: 1,410, then 1,359, 70% likes.",
+   "reason": "A new best, about level on average: 1,359, then 1,927, average 1.08x the day before, 68% likes.",
    "title": "Do Not Drop!",
    "title_score": 6,
    "fortnite_status": "WEAK",
-   "fortnite_best": "No haunted-movers game. MOVING OUT 76 at best, 11 today.",
-   "checked_players": 714
-  },
-  {
-   "game_id": "134945532984403",
-   "call": "watch",
-   "reason": "Level: 1,279, then 1,343, average 0.92x the day before, 90% likes.",
-   "title": "Nail Studio Royale",
-   "title_score": 5,
-   "fortnite_status": "WEAK",
-   "fortnite_best": "Petal Row: Nail Salon Simulator 61 on 25 Dec, 3 today.",
-   "checked_players": 744
+   "fortnite_best": "No haunted-movers game. MOVING OUT 76 at best, 15 today.",
+   "checked_players": 600
   },
   {
    "game_id": "92618367210145",
    "call": "watch",
-   "reason": "About level: daily best 917, 2,083, 1,866, average 1.11x the day before, 80% likes.",
+   "reason": "A new best, still small: daily best 2,083, 1,866, 2,300, average 1.23x the day before, 79% likes.",
    "title": "Build A Mega Mansion",
    "title_score": 4,
-   "fortnite_status": "TAKEN",
-   "fortnite_best": "Mansion tycoons open huge and die: LUXURY VILLA TYCOON 8,239 on 23 Dec, 34 today; MANSION TYCOON 1,344 on 20 Dec, 38 today.",
-   "checked_players": 889
+   "fortnite_status": "CONTESTED",
+   "fortnite_best": "Mansion tycoons open huge and die: LUXURY VILLA TYCOON 8,239 on 23 Dec, 323 today.",
+   "checked_players": 1031
   },
   {
    "game_id": "97459448408025",
    "call": "watch",
-   "reason": "Doubled in one jump around 18:00 UTC: daily best 2,517, 4,013, 8,590, average 1.53x the day before, 74% likes. Needs crash damage, so hard to build.",
+   "reason": "Lower at best, higher on average: daily best 4,013, 8,590, 6,432, average 1.26x the day before, 72% likes. Needs crash damage, so hard to build.",
    "title": "Realistic Subway Crashing [NEW]",
    "title_score": 4,
    "fortnite_status": "WEAK",
-   "fortnite_best": "Train Simulator [XMAS] 77 at best, 25 today.",
-   "checked_players": 4186
+   "fortnite_best": "Train Simulator [XMAS] 77 at best, 22 today.",
+   "checked_players": 3653
   },
   {
    "game_id": "79262237891138",
    "call": "watch",
-   "reason": "A new best: daily best 12,296, 9,555, 14,546, average 1.46x the day before, 74% likes. On watch because both copies here died within two days.",
+   "reason": "A new best: daily best 9,555, 14,546, 16,687, average 1.14x the day before, 74% likes. On watch because two copies here died within two days.",
    "title": "+1 Penalty Kick Evolution",
    "title_score": 4,
    "fortnite_status": "CONTESTED",
-   "fortnite_best": "+1 Kick Power to Break Walls 272 on day one, 3 today. +1 Kick a Ball 779 at best, 6 today.",
-   "checked_players": 7596
+   "fortnite_best": "+1 Football Battle Evolution is new, 182 today. +1 Kick Power to Break Walls 272 on day one, 2 today. +1 Kick a Ball 779 at best, 7 today.",
+   "checked_players": 8397
   },
   {
    "game_id": "82236686635291",
    "call": "watch",
-   "reason": "About level: daily best 6,665, 5,499, 6,360, average 1.16x the day before, 96% likes. A story and hand-made coffee steps, so a bigger build.",
+   "reason": "A new best, just: daily best 5,499, 6,360, 6,696, average 1.05x the day before, 96% likes. A story and hand-made coffee steps, so a bigger build.",
    "title_score": 6,
    "fortnite_status": "CONTESTED",
-   "fortnite_best": "No cafe with players. FastFood [TYCOON]: 4,096 at best, 284 on 24 Dec. Build The Bakery 33 today.",
+   "fortnite_best": "No cafe with players. DOUGH TOWN - BAKERY TYCOON opened today at 174. Build The Bakery 27 today.",
    "title": "☕ Run a Paris Café!",
-   "checked_players": 4622
-  },
-  {
-   "game_id": "126847746773315",
-   "call": "watch",
-   "reason": "Lower at best, higher on average: daily best 978, 4,039, 2,871, average 1.46x the day before, 79% likes. About 1,000 by 21:00 UTC.",
-   "title": "Bento Off!",
-   "title_score": 7,
-   "fortnite_status": "OPEN",
-   "fortnite_best": "No food-decorating contest with players.",
-   "checked_players": 1167
+   "checked_players": 5333
   },
   {
    "game_id": "86979472650313",
    "call": "watch",
-   "reason": "A new best: daily best 2,556, 3,337, 3,631, average 1.28x the day before, 78% likes. Every animal needs its own movement, so a bigger build.",
+   "reason": "Falling: daily best 3,337, 3,631, 2,957, average 0.80x the day before, 78% likes.",
    "title": "Become an Animal",
    "title_score": 7,
    "fortnite_status": "WEAK",
-   "fortnite_best": "Be An Animal 24 at best, 15 today.",
-   "checked_players": 2078
+   "fortnite_best": "Be An Animal 24 at best, 19 today.",
+   "checked_players": 1534
   },
   {
    "game_id": "92582613796594",
    "call": "watch",
-   "reason": "Did not pass 1,000: daily best 534, 674, 738, average 1.01x the day before, 79% likes.",
+   "reason": "Did not pass 1,000: daily best 674, 738, 812, average 1.69x the day before, 79% likes.",
    "title": "Grow a tail",
    "title_score": 7,
    "fortnite_status": "OPEN",
    "fortnite_best": "No tail-growing game with players.",
-   "checked_players": 738
+   "checked_players": 556
   },
   {
    "game_id": "132638777097541",
    "call": "watch",
-   "reason": "Level: daily best 3,153, 4,041, 3,850, average 1.03x the day before, 85% likes.",
+   "reason": "Slipping: daily best 4,041, 3,850, 3,094, average 0.93x the day before, 85% likes.",
    "title": "Clean The Stadium",
    "title_score": 7,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "Three copies tried and faded: CLEAN THE STADIUM 309 on 19 Dec, 2 today.",
-   "checked_players": 857
+   "fortnite_status": "WEAK",
+   "fortnite_best": "Three copies tried and faded: CLEAN THE STADIUM 309 on 19 Dec, 4 today.",
+   "checked_players": 1018
   },
   {
    "game_id": "80970385278500",
    "call": "watch",
-   "reason": "A new best: daily best 1,744, 2,143, 2,658, average 1.29x the day before, 89% likes. A full simulator, so too big as it is, and six times smaller than Dirt Fest.",
+   "reason": "A new best: daily best 2,143, 2,658, 2,877, average 1.09x the day before, 88% likes. A full simulator, so too big as it is.",
    "title": "Groundworks Crew [ALPHA]",
    "title_score": 4,
    "fortnite_status": "WEAK",
    "fortnite_best": "No road-repair game with players. Construction Tycoon: 81 then 3.",
-   "checked_players": 1036
+   "checked_players": 1165
   },
   {
    "game_id": "121800170776265",
    "call": "watch",
-   "reason": "New, first seen at 19:00 UTC today: only 467 at best, 88% likes. A night job cleaning pools while something swims under you. A great title and one pool. Move it up if it passes 1,000.",
+   "reason": "Still tiny: 467 in its first reading on 26 Dec, 364 at best today, 90% likes, though a little higher over the same hours. A great title. Move it up if it passes 1,000.",
    "title": "Clean a Pool With a Shark",
    "title_score": 8,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "No pool-with-a-shark game. Plain pool cleaning came and went: CLEAN A POOL 9,220 on 13 Dec, 44 today; CLEAN A POOL (CHRISTMAS) 403 on 25 Dec, 13 today.",
-   "checked_players": 178
+   "fortnite_status": "WEAK",
+   "fortnite_best": "No pool-with-a-shark game. Plain pool cleaning came and went: CLEAN A POOL 9,220 on 13 Dec, 49 today; CLEAN A POOL (CHRISTMAS) 403 on 25 Dec, 24 today.",
+   "checked_players": 219
   },
   {
    "game_id": "108724793388518",
    "call": "watch",
-   "reason": "New, first seen at 18:00 UTC today: only 353 at best, 95% likes. Build a cruise terminal and send ships out. A clean tycoon. Move it up if it passes 1,000.",
+   "reason": "Did not grow: 353, then 342, 96% likes. A clean tycoon. Move it up if it passes 1,000.",
    "title": "Cruise Port Tycoon",
    "title_score": 7,
    "fortnite_status": "OPEN",
    "fortnite_best": "No cruise or port tycoon with players.",
-   "checked_players": 144
-  },
-  {
-   "game_id": "97455446780089",
-   "call": "watch",
-   "reason": "New: treat patients, add rooms, hire staff. Daily best 286, 558, average 2.39x the day before, 76% likes. Small but doubling. Move it up if it passes 1,000.",
-   "title": "Own A Hospital! [1-4 Players]",
-   "title_score": 6,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "HOSPITAL TYCOON 82 at best, 36 today. SILLY SURGERY TYCOON 106 on 20 Dec, 1 today.",
-   "checked_players": 517
-  },
-  {
-   "game_id": "140226089009279",
-   "call": "watch",
-   "reason": "New: build a robot from parts and wreck a city with it. 183, then 820, 92% likes. Buildings that break apart are hard to build. Move it up if it passes 1,000.",
-   "title": "Build an AI Robot to Destroy",
-   "title_score": 7,
-   "fortnite_status": "WEAK",
-   "fortnite_best": "BRICK ROBOT TYCOON 10 at best. Build a Robot & Fight 5.",
-   "checked_players": 820
-  },
-  {
-   "game_id": "113850587804208",
-   "call": "watch",
-   "reason": "New: heat a sand pile until it turns to glass, sell the heat. 1,524 in its first hours, 1,342 today, 75% likes.",
-   "title": "Turn Sand Into GLASS!",
-   "title_score": 6,
-   "fortnite_status": "OPEN",
-   "fortnite_best": "No sand-to-glass game with players.",
-   "checked_players": 665
+   "checked_players": 175
   },
   {
    "game_id": "105027029758350",
    "call": "watch",
-   "reason": "New here, but a month old: it slid from 7,888 on 19 Dec to 4,077 and is now almost back. Daily best 4,077, 4,942, 7,700, average 1.33x the day before, 84% likes. A same-name copy is already out.",
+   "reason": "Level: daily best 4,942, 7,700, 5,836, average 1.02x the day before, 84% likes. The same-name copy is dying.",
    "title": "My Sushi Factory",
    "title_score": 5,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "MY SUSHI FACTORY, the same name, 289 on 25 Dec, 160 today.",
-   "checked_players": 4623
+   "fortnite_status": "WEAK",
+   "fortnite_best": "MY SUSHI FACTORY, the same name, 289 on 25 Dec, 27 today.",
+   "checked_players": 4720
   },
   {
    "game_id": "90275904863581",
    "call": "watch",
-   "reason": "New: two players build a mansion together. Daily best 2,826, 3,523, average 1.95x the day before, 92% likes. It has more than 2,700 buttons, so a big build for a common idea.",
+   "reason": "A new best: daily best 2,826, 3,523, 4,522, average 1.26x the day before, 93% likes. It has more than 2,700 buttons, so a big build for a common idea.",
    "title": "2 Player Mansion Tycoon",
    "title_score": 4,
-   "fortnite_status": "TAKEN",
-   "fortnite_best": "Mansion tycoons open huge and die: LUXURY VILLA TYCOON 8,239 on 23 Dec, 34 today; MANSION TYCOON 1,344 on 20 Dec, 38 today.",
-   "checked_players": 2385
+   "fortnite_status": "CONTESTED",
+   "fortnite_best": "Mansion tycoons open huge and die: LUXURY VILLA TYCOON 8,239 on 23 Dec, 323 today.",
+   "checked_players": 3137
   },
   {
    "game_id": "118444069304070",
    "call": "watch",
-   "reason": "New: pour soda into mud and pull out fish. Daily best 473, 1,118, 1,822, average 2.94x the day before, 95% likes. It drops to about 400 by 21:00 UTC.",
+   "reason": "More than doubled at best, in a short peak around 14:00 UTC: daily best 1,118, 1,822, 4,704, average 1.93x the day before, 98% likes. It drops to about 600 by 20:00. Pour soda into mud and pull out fish.",
    "title": "Mud Fishing",
    "title_score": 5,
    "fortnite_status": "CONTESTED",
-   "fortnite_best": "No mud fishing. MAGNET FISHING opened today at 369. Fish for secret Pets 5,123 on 18 Dec, 183 today.",
-   "checked_players": 1087
+   "fortnite_best": "No mud fishing. MAGNET FISHING opened at 369 and fell to 14. Fish for secret Pets 5,123 on 18 Dec, 167 today.",
+   "checked_players": 1358
   },
   {
    "game_id": "104103812754149",
    "call": "watch",
-   "reason": "New: take calls and tow cars with a crew. 453, then 1,183, 76% likes. A driving simulator, so a big build.",
+   "reason": "A new best: 1,183, then 1,474, average 1.40x the day before, 88% likes. A driving simulator, so a big build.",
    "title": "Tow Truck Sim",
    "title_score": 6,
    "fortnite_status": "WEAK",
    "fortnite_best": "Tow the Boats ! 47 on 20 Dec, then 3. No tow truck game with players.",
-   "checked_players": 1115
+   "checked_players": 1057
   },
   {
    "game_id": "131016481068601",
    "call": "watch",
-   "reason": "New: make a character, stream, grow your views. Daily best 879, 813, 1,999, average 1.70x the day before, 72% likes. It is built on hand-drawn art, which is slow to make.",
+   "reason": "Lower at best: daily best 813, 1,999, 1,364, average 1.11x the day before, 73% likes. It is built on hand-drawn art, which is slow to make.",
    "title": "Become a VTuber",
    "title_score": 5,
    "fortnite_status": "CONTESTED",
-   "fortnite_best": "No VTuber game. YouTuber tycoons are the near loop: YOUTUBER 3 TYCOON 229 today, 334 at best; YOUTUBER LIFE 461 on 19 Dec, 10 today.",
-   "checked_players": 1255
-  },
-  {
-   "game_id": "117954458043621",
-   "call": "watch",
-   "reason": "New, first seen today: cause trouble in class without being caught. One spike to 1,179, about 550 after 22:00 UTC, 95% likes. The same idea as Be the Worst Student!.",
-   "title": "Don't Get Kicked!",
-   "title_score": 6,
-   "fortnite_status": "TAKEN",
-   "fortnite_best": "Be A Teacher, the big school game, is holding: 7,143 today, 8,787 at best.",
-   "checked_players": 478
+   "fortnite_best": "No VTuber game. STREAMER TYCOON opened today at 343. YOUTUBER 3 TYCOON 249 today.",
+   "checked_players": 883
   },
   {
    "game_id": "115400475578592",
    "call": "watch",
-   "reason": "New: smash up the house as a pet and be back in bed before the owner looks. Daily best 750, 822, 1,258, average 1.54x the day before, 87% likes. One house and a great title. A recovery more than a breakout: move it up if it passes 1,500.",
+   "reason": "Level: daily best 822, 1,258, 1,171, average 1.01x the day before, 88% likes. One house and a great title. Move it up if it passes 1,500.",
    "title": "Be a Bad Pet",
    "title_score": 8,
    "fortnite_status": "WEAK",
-   "fortnite_best": "BE A BAD CAT is new, 4 today.",
-   "checked_players": 794
+   "fortnite_best": "BE A BAD CAT is small, 30 today.",
+   "checked_players": 656
   },
   {
    "game_id": "82819495894752",
    "call": "watch",
-   "reason": "New: raid kingdoms, rescue heroes, and they earn gold in your castle. Daily best 110, 214, 485, average 2.71x the day before, 96% likes. Small but doubling. Move it up if it passes 1,000.",
+   "reason": "Growing, still small: daily best 214, 485, 663, average 1.49x the day before, 96% likes. Raid kingdoms, rescue heroes, and they earn gold in your castle. Move it up if it passes 1,000.",
    "title": "Conquer a Kingdom!",
    "title_score": 7,
    "fortnite_status": "CONTESTED",
-   "fortnite_best": "CONQUER THE WORLD 2,212 on 22 Dec, 166 today, near by name only. BUILD YOUR KINGDOM TYCOON 3 at best.",
-   "checked_players": 316
+   "fortnite_best": "CONQUER THE WORLD 2,212 on 22 Dec, 142 today, near by name only. BUILD YOUR KINGDOM TYCOON 3 at best.",
+   "checked_players": 528
   },
   {
    "game_id": "108249169420025",
    "call": "watch",
-   "reason": "New: roll for giant plants, harvest and sell them. Daily best 1,585, 3,027, 2,460, average 1.39x the day before, 98% likes. The best on 25 Dec was a one-hour spike. Move it up if it passes 3,000 and stays there.",
+   "reason": "Slipping: daily best 3,027, 2,460, 1,918, average 0.89x the day before, 98% likes. Move it up if it passes 3,000 and stays there.",
    "title": "Grow A GIANT Farm",
    "title_score": 6,
    "fortnite_status": "WEAK",
    "fortnite_best": "No giant-crop farm with players. Roll a Plant 3 at best.",
-   "checked_players": 1377
+   "checked_players": 1070
   },
   {
    "game_id": "117568801665756",
    "call": "watch",
-   "reason": "New: overtake cars, dodge oncoming traffic, upgrade, reach the finish. Daily best 558, 507, 1,083, average 2.30x the day before, 96% likes. Not a tycoon, but a small driving game. Move it up if it passes 1,300.",
+   "reason": "A new best: daily best 507, 1,083, 1,205, average 1.14x the day before, 96% likes. Not a tycoon, but a small driving game. Move it up if it passes 1,300.",
    "title": "Pass the Traffic",
    "title_score": 6,
    "fortnite_status": "WEAK",
    "fortnite_best": "No overtaking game with players: No Hesi: Traffic Racer 5 at best.",
-   "checked_players": 668
+   "checked_players": 1022
   },
   {
    "game_id": "83695823411255",
    "call": "watch",
-   "reason": "New: start with an empty town, open shops, collect taxes. Daily best 512, 590, 1,987, average 2.93x the day before, 90% likes. Only about 150 to 250 after 20:00 UTC. Move it up if it passes 2,000.",
+   "reason": "Lower at best: daily best 590, 1,987, 1,396, average 1.09x the day before, 90% likes. Move it up if it passes 2,000.",
    "title": "Build Your Own Barangay!",
    "title_score": 5,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "BUILD YOUR CITY [TYCOON] 191 on 25 Dec, 12 today.",
-   "checked_players": 269
+   "fortnite_status": "WEAK",
+   "fortnite_best": "BUILD YOUR CITY [TYCOON] 191 on 25 Dec, 11 today.",
+   "checked_players": 410
   },
   {
    "game_id": "92085623846738",
    "call": "watch",
-   "reason": "New: a fishball cart that grows into a street food empire. 802 at best, 92% likes, nearly empty after 18:00 UTC. Same idea as Pentolan, with fewer players.",
+   "reason": "Level: daily best 802, 829, average 1.00x the day before, 94% likes. Same idea as Pentolan, with fewer players.",
    "title": "Sell A Million Fishball",
    "title_score": 5,
    "fortnite_status": "WEAK",
    "fortnite_best": "Korean Street Food Tycoon 94 on day one, 2 today.",
-   "checked_players": 291
+   "checked_players": 338
   },
   {
    "game_id": "119437569154683",
    "call": "watch",
-   "reason": "New: cut dough until the pot holds a million noodles. Daily best 1,489, 1,925, average 1.28x the day before, 88% likes.",
+   "reason": "Lower at best, level on average: daily best 1,489, 1,925, 1,610, average 1.01x the day before, 88% likes.",
    "title": "Make 1 million Noodles",
    "title_score": 5,
    "fortnite_status": "WEAK",
    "fortnite_best": "No noodle-making game with players. RAMEN ANOMALIES is horror, 56 at best.",
-   "checked_players": 1172
+   "checked_players": 1096
   },
   {
    "game_id": "118806259653756",
    "call": "watch",
-   "reason": "New: first-person parkour over a city. Daily best 883, 2,539, 5,849, average 2.13x the day before, 70% likes. The movement is the whole game, and that is hard to build.",
+   "reason": "Nearly doubled its best: daily best 2,539, 5,849, 11,033, average 2.27x the day before, 72% likes. The movement is the whole game, and that is hard to build.",
    "title": "Realistic Parkour",
    "title_score": 4,
    "fortnite_status": "TAKEN",
-   "fortnite_best": "Hyperrealistic Ragdoll is fading: 14,202 at best, 3,374 today. No realistic parkour game.",
-   "checked_players": 2269
+   "fortnite_best": "Hyperrealistic Ragdoll came back: 14,202 at best, 9,555 today. No realistic parkour game.",
+   "checked_players": 5859
   },
   {
    "game_id": "99192841321676",
    "title": "!Build a pool!💦",
    "call": "watch",
    "title_score": 5,
-   "reason": "Moved up from rejected: we were wrong to drop it. Daily best 3,420, 2,494, 3,387, 6,217, average 1.87x the day before. It held above 5,000 all afternoon. Held back by 64% likes: look again if they reach 70%.",
+   "reason": "Lower at best, level on average: daily best 3,387, 6,217, 5,534, average 0.99x the day before, 61% likes. Held back by its likes: look again if they reach 70%.",
    "fortnite_status": "OPEN",
    "fortnite_best": "From 20 Dec: No build-a-pool island. Pool-themed neighbours: CLEAN A POOL had 9,220 on 13 Dec and 184 today; Fill Pools With Orbeez 241 on launch then 5; POOL MAKEOVER 66 for one day.",
-   "checked_players": 2315
+   "checked_players": 2915
+  },
+  {
+   "game_id": "133967258170017",
+   "call": "watch",
+   "reason": "New: ride a lift with friends, check who is waiting outside, and shut the doors on the ones that are not human. Daily best 751, 1,811, 4,596, average 3.37x the day before, 84% likes. One small map and growing fast. On watch because the same game opened on Fortnite today. See whether it lasts.",
+   "title": "Anomaly Elevator",
+   "title_score": 6,
+   "fortnite_status": "CONTESTED",
+   "fortnite_best": "Don't Let Them In, the same game, opened today at 158. SCARY ELEVATOR 2 fell from 2,540 but holds 215. THE FINAL ELEVATOR 154 on 24 Dec, 4 today; THE LAST ELEVATOR : ENDLESS 42 on 25 Dec, 3 today.",
+   "checked_players": 4596
+  },
+  {
+   "game_id": "111070696426947",
+   "call": "watch",
+   "reason": "New: mess about in a supermarket with ragdolls, carts and forklifts. 3,210 at best on its first full day in our readings, 86% likes. Physics toys are the whole draw, and there is little goal to play for.",
+   "title": "Ragdoll Supermart",
+   "title_score": 5,
+   "fortnite_status": "CONTESTED",
+   "fortnite_best": "Ragebait in a Store, a near idea, is growing: 183 today. SILENT SUPERMARKET [HORROR] 576 on day one, 13 today.",
+   "checked_players": 2318
+  },
+  {
+   "game_id": "108135871122210",
+   "call": "watch",
+   "reason": "New, first seen at 04:43 UTC today: 2,419 at best, 97% likes. Fish through the ice, keep the fish, earn from them, go deeper.",
+   "title": "Fishing Deeper!",
+   "title_score": 5,
+   "fortnite_status": "CONTESTED",
+   "fortnite_best": "Ice-fishing tycoons are alive: ALASKA TYCOON opened today at 183, HOOK MONSTERS UNDER ICE 120. Two older ones died: 266 then 0, 243 then 2.",
+   "checked_players": 1573
+  },
+  {
+   "game_id": "96837773284928",
+   "call": "watch",
+   "reason": "New, one day old: 2,211 at best, 89% likes, and it climbed until 23:00 UTC. Clean a pizza place by day, hide from its robots at night. A clever mix, but it uses characters from a famous horror game, and cleaning games fade on Fortnite. Move it up if it passes 3,000.",
+   "title": "Clean the Pizzeria!",
+   "title_score": 6,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "Clean the Kitchen 419 on 20 Dec, 13 today. PIZZERIA TYCOON 268 on 25 Dec, 10 today.",
+   "checked_players": 1979
+  },
+  {
+   "game_id": "74881901433804",
+   "call": "watch",
+   "reason": "New, first seen at 12:43 UTC today: 2,046 at best, 97% likes. Lasso a wild animal and pull it home before the guardian catches you. The same loop as Pull a Seed, with animals that need more work.",
+   "title": "Pull an Animal",
+   "title_score": 5,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "PULL A TAIL FOR ANIMALS opened today at 18. PULL A POTATO 199 on 20 Dec, 4 today.",
+   "checked_players": 1483
+  },
+  {
+   "game_id": "82285638315213",
+   "call": "watch",
+   "reason": "New, first seen on 27 Dec: 1,309 at best, 84% likes, and it was climbing at midnight. A co-op horror game: go down a cave with friends, mine gems, sell them, buy better gear, beat the boss. Move it up if it passes 2,000.",
+   "title": "Cave Diving Together",
+   "title_score": 6,
+   "fortnite_status": "OPEN",
+   "fortnite_best": "No cave diving game with players.",
+   "checked_players": 1309
+  },
+  {
+   "game_id": "120112692803990",
+   "call": "watch",
+   "reason": "New: you guard the door at a party. Check IDs, search bags, then defend the gate from gangs. 919 at best on its first full day in our readings, 88% likes. A good title, but a bigger game than it sounds. Move it up if it passes 1,500.",
+   "title": "Secure the Party",
+   "title_score": 7,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "No party-door game with players. Airport security roleplay 90 today, a near idea.",
+   "checked_players": 462
+  },
+  {
+   "game_id": "84231733878870",
+   "call": "watch",
+   "reason": "New: roll for buildings, place them, grow a town that pays you. Daily best 275, 520, average 1.66x the day before, 96% likes. A clean tycoon, about doubling every day but tiny. Move it up if it passes 1,000.",
+   "title": "My Billionaire Town!",
+   "title_score": 6,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "Billionaire Yacht Tycoon 31 today. No roll-for-buildings town with players.",
+   "checked_players": 222
+  },
+  {
+   "game_id": "99123016396901",
+   "call": "watch",
+   "reason": "New: start with one instrument, hire musicians, fill a concert hall. Daily best 210, 275, 614, average 2.13x the day before, 93% likes. A clean tycoon with a fresh subject, still tiny. Move it up if it passes 1,000.",
+   "title": "Build an Orchestra",
+   "title_score": 7,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "MAKE A CONCERT opened today at 16. No orchestra game with players.",
+   "checked_players": 424
+  },
+  {
+   "game_id": "103008490973900",
+   "call": "watch",
+   "reason": "New here: dig a secret room under your bedroom. Daily best 349, 423, 1,462, average 3.46x the day before, 79% likes. The smaller of two games with this name. It proves the idea is growing, so use it with the bigger one.",
+   "title": "Build a Secret Room!",
+   "title_score": 7,
+   "fortnite_status": "OPEN",
+   "fortnite_best": "No build-a-secret-room game with players.",
+   "checked_players": 794
+  },
+  {
+   "game_id": "112145541057712",
+   "call": "watch",
+   "reason": "New: mix paint to match a colour, against friends. 633, then 1,335, 89% likes. The same game as Color Mix, half its size but growing. Move it up if it passes 2,000.",
+   "title": "Mix Match",
+   "title_score": 5,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "Color Match! 6 at best. ColorMIX 3 today.",
+   "checked_players": 1056
+  },
+  {
+   "game_id": "93038560630782",
+   "call": "watch",
+   "reason": "New: grill and sell spicy skewers, then open more stalls. 1,167 at best on its first full day in our readings, almost everyone likes it. Thai players: it is almost empty by 22:00 UTC. The same kind of game as Pentolan.",
+   "title": "Sell Mala",
+   "title_score": 5,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "Korean Street Food Tycoon 94 on day one, 2 today.",
+   "checked_players": 103
+  },
+  {
+   "game_id": "97498583623791",
+   "call": "watch",
+   "reason": "New, first seen at 15:28 UTC today: 1,071 at best, 75% likes. Lay roads, place homes and factories. A full city builder is a big build.",
+   "title": "Build your City!",
+   "title_score": 5,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "BUILD YOUR CITY [TYCOON] 191 on 25 Dec, 11 today.",
+   "checked_players": 752
+  },
+  {
+   "game_id": "119192503427411",
+   "call": "watch",
+   "reason": "New: shred stacks of cash until you reach a billion. Daily best 406, 823, average 1.94x the day before, 86% likes. A quick build and a good title, but two copies here have already died.",
+   "title": "Shred a Billion",
+   "title_score": 6,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "SHRED THE CASH 195 on 26 Dec, 12 today. SHRED THE PAPERS is growing, 81 today. SHRED A BILLION, the same name, 72 at best, 2 today.",
+   "checked_players": 334
+  },
+  {
+   "game_id": "81518710138836",
+   "call": "watch",
+   "reason": "New here: go to riding school and raise a foal. Daily best 726, 1,047, 3,200, average 3.16x the day before, 84% likes. The larger of two horse games on its best day, but a story and lessons make it a bigger build. Horse Stable Life is the one to watch.",
+   "title": "Horse University",
+   "title_score": 5,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "No horse-care game with players.",
+   "checked_players": 1349
+  },
+  {
+   "game_id": "98388481532725",
+   "call": "watch",
+   "reason": "New here: run a classic diner, cook, serve and hire. Daily best 661, 899, 1,215, average 1.52x the day before, 84% likes. Growing, but 53 days old and still small. Move it up if it passes 1,500.",
+   "title": "Run A Diner",
+   "title_score": 5,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "OPEN A RESTAURANT 219 on 21 Dec, 6 today. MERGE DINER TYCOON 33 on 23 Dec, 0 today.",
+   "checked_players": 1142
+  },
+  {
+   "game_id": "93761572878742",
+   "call": "watch",
+   "reason": "New here: build a festival with food stalls, games and rides. Daily best 597, 574, 1,138, average 1.79x the day before, 94% likes. Growing, but 43 days old, and nearly empty from about 20:00 UTC. Move it up if it passes 1,500.",
+   "title": "Temple Fair Tycoon",
+   "title_score": 5,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "Theme park tycoons are empty: 8 at best.",
+   "checked_players": 198
+  },
+  {
+   "game_id": "126185325731997",
+   "call": "watch",
+   "reason": "New here: scrub rough stones and roll for the perfect cut. Daily best 575, 1,201, average 1.93x the day before, 98% likes. Doubled, but 60 days old, and nearly empty in the US afternoon. Move it up if it passes 1,500.",
+   "title": "Clean A Gem",
+   "title_score": 5,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "CLEAN THE GEMS 14 on 24 Dec, 2 today.",
+   "checked_players": 107
+  },
+  {
+   "game_id": "117821199824938",
+   "call": "rejected",
+   "reason": "New: build a wedding venue step by step. 2,040 at best on its first full day in our readings, but only 64% likes. A clean tycoon, so look again if the likes reach 70%.",
+   "title": "Organize a Wedding",
+   "title_score": 6,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "My Wedding Venue 18 today.",
+   "checked_players": 1165
+  },
+  {
+   "game_id": "96498028864466",
+   "call": "rejected",
+   "reason": "New, first seen at 15:43 UTC today: 1,997 at best, 75% likes. Work jobs to buy a games console. It leans on real brands, and two console games have died here.",
+   "title": "Buy a Gaming Console",
+   "title_score": 5,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "STEAL A CONSOLE 445 on 23 Dec, 4 today; an older one is back to 80. Steal A Game Console 434 on 25 Dec, 12 today.",
+   "checked_players": 1285
+  },
+  {
+   "game_id": "135912712731724",
+   "call": "rejected",
+   "reason": "New here: dig up seeds and run them home. Daily best 1,919, 2,761, 4,394, average 1.27x the day before, 79% likes. The best was a short peak around 14:00 UTC. Five weeks old, and the dig-for loop has faded here.",
+   "title": "Dig a plant!",
+   "title_score": 4,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "Dig For Dumplings 2,016 on 19 Dec, 98 today. DIG FOR BLOCKS 239 on 25 Dec, 4 today.",
+   "checked_players": 1227
+  },
+  {
+   "game_id": "91546305194132",
+   "call": "rejected",
+   "reason": "New here: throw a key, win the bike where it lands. Daily best 1,496, 2,013, 3,123, average 1.97x the day before, 85% likes. Growing, but throw games are crowded on Fortnite and this exact idea is already there.",
+   "title": "Throw Key for Bike!",
+   "title_score": 4,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "Throw Keys For Cars 3,258 on 4 Dec, 59 today. BIKE FOR EGG 175, then 3.",
+   "checked_players": 2255
   },
   {
    "game_id": "106586140384279",
    "call": "rejected",
-   "reason": "New: 578, then 2,264, 80% likes. A New Year game that will be over before we could ship it.",
+   "reason": "Growing towards New Year: 2,264, then 3,010, 79% likes. It will be over before we could ship it.",
    "title": "Make Custom Fireworks",
    "title_score": 5,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "SHOOT FIREWORKS FOR ANIMALS opened today at 108. Firework Playground 80 at best, 4 today.",
-   "checked_players": 1033
+   "fortnite_status": "WEAK",
+   "fortnite_best": "SHOOT FIREWORKS FOR ANIMALS 108 on day one, 2 today. Firework Playground 4 today.",
+   "checked_players": 1217
+  },
+  {
+   "game_id": "91145445032382",
+   "call": "rejected",
+   "reason": "Growing towards New Year: 2,654, then 6,489, 91% likes. It will be over before we could ship it.",
+   "title": "Firecracker Mayhem",
+   "title_score": 4,
+   "fortnite_status": "WEAK",
+   "fortnite_best": "Firework Playground 4 today. SHOOT FIREWORKS FOR ANIMALS 108 on day one, 2 today.",
+   "checked_players": 2469
   },
   {
    "game_id": "100997278097637",
    "call": "rejected",
-   "reason": "Still low: 1,991, 1,498, 1,491.",
+   "reason": "Still falling: 1,498, 1,491, 970.",
    "title_score": 5,
    "fortnite_status": "CONTESTED",
    "fortnite_best": "From 24 Dec: CHOP TREES TO GROW EGGS, a different loop, still rising: 2,359, 2,815, 2,912.",
    "title": "Slice an Egg",
-   "checked_players": 530
+   "checked_players": 492
   },
   {
    "game_id": "88980472967773",
    "call": "rejected",
-   "reason": "Up a little after a long slide: 9,788, 7,106, 8,049, average 1.10x the day before.",
+   "reason": "Still sliding: 7,106, 8,049, 7,139, average 0.92x the day before.",
    "title_score": 6,
    "fortnite_status": "WEAK",
    "fortnite_best": "From early 23 Dec: No concert tycoon with players: Music Festival Tycoon 2.",
    "title": "Grow A Concert",
-   "checked_players": 4036
+   "checked_players": 4248
   },
   {
    "game_id": "125207366640886",
    "call": "rejected",
-   "reason": "Up a little after a long slide: 8,057, 6,557, 7,485, average 1.20x the day before.",
+   "reason": "Sliding again: 6,557, 7,485, 4,359, average 0.65x the day before.",
    "title_score": 5,
    "fortnite_status": "WEAK",
    "fortnite_best": "From early 23 Dec: Interior Designer Tycoon: 28 at best.",
    "title": "Decorate Rooms",
-   "checked_players": 2918
+   "checked_players": 2983
   },
   {
    "game_id": "104855379524846",
    "title": "Run your Horse Motel!",
    "call": "rejected",
    "title_score": 6,
-   "reason": "Still sliding: 3,857, 2,702, 1,833, 1,673.",
+   "reason": "Recovering, but less than half of its 20 Dec best: 1,833, 1,673, 2,360, average 1.34x the day before, but 63% likes.",
    "fortnite_status": "WEAK",
    "fortnite_best": "From 20 Dec: Pet Hotel Tycoon, best 10. Build A Motel had 201 on launch day (19 Dec) and 18 today. Run a Motel 7. RUN A MOTEL, Motel Empire and Motel Simulator 0. No horse stable or horse-care island at all.",
-   "checked_players": 914
+   "checked_players": 1238
   },
   {
    "game_id": "125707632366118",
    "title": "Bid on Mystery Cars!",
    "call": "rejected",
    "title_score": 6,
-   "reason": "Up a little: 2,305, 2,286, 3,051, average 1.24x the day before, but 60% likes.",
+   "reason": "Slipping: 2,286, 3,051, 2,507, average 0.85x the day before, 61% likes.",
    "fortnite_status": "WEAK",
    "fortnite_best": "From 20 Dec: Auction islands: AUCTION WARS 1V1 95 (PvP), BID AND FIGHT 12, Locker Hunters Auction Tycoon 2. Nearest car-flip tycoon: SUPERCAR GARAGE TYCOON opened 12-19 at 341, 411 today. Unbox Your Dream Car has no Epic data.",
-   "checked_players": 1196
+   "checked_players": 1161
   },
   {
    "game_id": "134443059095307",
    "call": "rejected",
-   "reason": "Level after a slide: 4,468, 2,694, 2,580, 2,553.",
+   "reason": "Level after a slide: 2,694, 2,580, 2,553, 2,595.",
    "title_score": 5,
    "fortnite_status": "WEAK",
    "fortnite_best": "From 21 Dec: Animal Rescue Tycoon 11. The animal hospital islands with players (432) are horror maps.",
    "title": "Build An Animal Shelter",
-   "checked_players": 1925
+   "checked_players": 2206
   },
   {
    "game_id": "96702555636724",
    "call": "rejected",
-   "reason": "Collapsed: 358 at best today.",
+   "reason": "Gone: 200 at best today.",
    "title": "Moon Cleaners",
    "title_score": 5,
    "fortnite_status": "CONTESTED",
-   "fortnite_best": "CLEAN THE MOON! holds 384 today.",
-   "checked_players": 38
+   "fortnite_best": "CLEAN THE MOON! holds 466 today.",
+   "checked_players": 25
   },
   {
    "game_id": "71731359089772",
    "call": "rejected",
-   "reason": "Level at the same time of day: 7,254 by 17:30 UTC on 25 Dec, 7,227 today, when our readings stop. 78% likes. Fortnite already has it.",
+   "reason": "Our readings stop at 11:58 UTC, with 4,690 at best and an average of 1.12x the day before by then. 78% likes. Its copy came and went.",
    "title": "Clean The Ice",
    "title_score": 4,
-   "fortnite_status": "TAKEN",
-   "fortnite_best": "CLEAN THE ICE, the same name: 8,185 on 24 Dec, 1,542 today.",
-   "checked_players": 7227
+   "fortnite_status": "CONTESTED",
+   "fortnite_best": "CLEAN THE ICE, the same name, is fading: 8,185 on 24 Dec, 409 today.",
+   "checked_players": 4677
   },
   {
    "game_id": "123782399582984",
    "call": "rejected",
-   "reason": "Level: 2,451, 2,750, 2,486, 88% likes. The idea has already been and gone on Fortnite.",
+   "reason": "Growing again: 2,750, 2,486, 3,999, average 1.57x the day before, 87% likes. The idea has already been and gone on Fortnite.",
    "title": "Steal a Phone",
    "title_score": 5,
-   "fortnite_status": "TAKEN",
-   "fortnite_best": "STEAL A PHONE EGG: 3,906 at best, 223 today.",
-   "checked_players": 1250
+   "fortnite_status": "CONTESTED",
+   "fortnite_best": "STEAL A PHONE EGG: 3,906 at best, 155 today.",
+   "checked_players": 1727
   },
   {
    "game_id": "104653609720307",
    "call": "rejected",
-   "reason": "Lower: 5,652, then 3,334, 94% likes. Fortnite already has the big snipe-for game.",
+   "reason": "Level: 3,334, then 3,651, 94% likes. Fortnite already has the big snipe-for game.",
    "title": "Animal Snipe Evolution",
    "title_score": 4,
    "fortnite_status": "TAKEN",
-   "fortnite_best": "SNIPE FOR ANIMALS is holding its comeback: 8,063 today.",
-   "checked_players": 2243
+   "fortnite_best": "SNIPE FOR ANIMALS is bigger than ever: 14,143 today.",
+   "checked_players": 2267
   },
   {
    "game_id": "81307032316558",
    "call": "rejected",
-   "reason": "Fell back from its jump: 3,067, 14,916, 9,718, 69% likes. Trucks that crumple are hard to build.",
+   "reason": "Level at the top, a little lower on average: 14,916, 9,718, 10,006, 69% likes. Trucks that crumple are hard to build.",
    "title": "TruckNg [Realistic Crash Physics]",
    "title_score": 4,
    "fortnite_status": "TAKEN",
-   "fortnite_best": "FORTNG ENGINE, the big car-crash game, 8,953 on 22 Dec, 1,295 today. FORT NG (CRASH CARS) 606 at best, 46 today.",
-   "checked_players": 5435
+   "fortnite_best": "FORTNG ENGINE, the big car-crash game, 8,953 on 22 Dec, 1,123 today.",
+   "checked_players": 5256
   },
   {
    "game_id": "70473630801397",
    "call": "rejected",
-   "reason": "1,301, then 1,417 by 13:00 UTC, when our readings stop, 96% likes, but it is built on real players.",
+   "reason": "1,417, then 1,610 by 08:58 UTC, when our readings stop, 96% likes, but it is built on real players.",
    "title": "Hoop For NBA Stars",
    "title_score": 3,
-   "fortnite_status": "TAKEN",
-   "fortnite_best": "Dunk For Animals [HUSS] jumped from 113 to 3,379 today, so the dunk-for loop has arrived on Fortnite.",
-   "checked_players": 1355
-  },
-  {
-   "game_id": "91145445032382",
-   "call": "rejected",
-   "reason": "2,145, then 2,654, 89% likes. A New Year game that will be over before we could ship it.",
-   "title": "Firecracker Mayhem",
-   "title_score": 4,
-   "fortnite_status": "WEAK",
-   "fortnite_best": "Firework Playground 80 at best, 4 today.",
-   "checked_players": 1113
+   "fortnite_status": "CONTESTED",
+   "fortnite_best": "Huss For Animals [DUNK] fell from 3,379 to 815.",
+   "checked_players": 1323
   },
   {
    "game_id": "82057374485703",
    "title": "Pull a Potato",
    "call": "rejected",
    "title_score": 6,
-   "reason": "One spike to 8,063, but level on average: 1.11x the day before.",
+   "reason": "The spike on 26 Dec did not come back: 8,063, then 2,098, average 0.85x the day before.",
    "fortnite_status": "CONTESTED",
    "fortnite_best": "From 21 Dec: PULL A POTATO, the same name, opened 20 Dec and has 199 today.",
-   "checked_players": 1679
+   "checked_players": 1598
+  },
+  {
+   "game_id": "103313511297359",
+   "title": "My Pho Restaurant",
+   "call": "rejected",
+   "title_score": 5,
+   "reason": "Recovering after a long slide: 2,810, 2,937, 3,436, average 1.20x the day before, 98% likes.",
+   "fortnite_status": "WEAK",
+   "fortnite_best": "From 21 Dec: Make Ramen 4 at best, 2 today. The noodle islands with players are horror maps.",
+   "checked_players": 2312
+  },
+  {
+   "game_id": "114846655765468",
+   "call": "rejected",
+   "reason": "A new best: 1,041, 1,173, 1,866, average 1.20x the day before, 90% likes. Opening mystery boxes is everywhere on Fortnite.",
+   "title_score": 4,
+   "fortnite_status": "CONTESTED",
+   "fortnite_best": "From the evening of 23 Dec: Steal A Mystery Box!: 171 on its first day, 3 now.",
+   "title": "Unboxing Blindboxes!",
+   "checked_players": 1258
+  },
+  {
+   "game_id": "92452587835575",
+   "title": "Steal a Dinosaur egg and ride it!",
+   "call": "rejected",
+   "title_score": 7,
+   "reason": "One spike to 10,408, but level on average: 1.02x the day before.",
+   "fortnite_status": "CONTESTED",
+   "fortnite_best": "From 20 Dec: STEAL THE DINO (992 on 19 Dec, 740 today). Steal a Dumpling's 9,780 was on 13 Dec and it is 276 today, so the analyst's figure is stale. Ride a Dino (204, now 31); Steal a Dino-Egg (0-3); Steal A Dino Egg (0).",
+   "checked_players": 3012
   },
   {
    "game_id": "71172679222750",
@@ -1460,7 +1790,7 @@
    "fortnite_status": "WEAK",
    "fortnite_best": "From early 23 Dec: Flip A Car: 12. SUPERCAR GARAGE TYCOON: 411 at best, 31 on 22 Dec.",
    "title": "Buy and Sell Cars!",
-   "checked_players": 835
+   "checked_players": 1259
   },
   {
    "game_id": "133520535075589",
@@ -1470,7 +1800,7 @@
    "fortnite_status": "CONTESTED",
    "fortnite_best": "From the evening of 23 Dec: Flood islands: FLOOD A HOUSE 9,798 on 20 Dec, 372 now. None with the press-for-a-drop loop.",
    "title": "+1 Water Drop Incremental",
-   "checked_players": 575
+   "checked_players": 516
   },
   {
    "game_id": "133055332443291",
@@ -1480,17 +1810,7 @@
    "fortnite_status": "TAKEN",
    "fortnite_best": "From 24 Dec: FLOOD A HOUSE: 9,798 on 20 Dec, 237 on 24 Dec. At least five flood islands this month.",
    "title": "Flood a School",
-   "checked_players": 667
-  },
-  {
-   "game_id": "114846655765468",
-   "call": "rejected",
-   "reason": "From 24 Dec: Dropped: second day was lower, 1,525, 961.",
-   "title_score": 4,
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "From the evening of 23 Dec: Steal A Mystery Box!: 171 on its first day, 3 now.",
-   "title": "Unboxing Blindboxes!",
-   "checked_players": 1171
+   "checked_players": 925
   },
   {
    "game_id": "102561861563923",
@@ -1500,7 +1820,7 @@
    "fortnite_status": "TAKEN",
    "fortnite_best": "From 24 Dec: Barber shops are getting crowded: Build Your Barber Shop 1,071 at best; BARBER TYCOON 483 and BARBER EMPIRE TYCOON 447 both opened 24 Dec.",
    "title": "💅 Own a Salon!",
-   "checked_players": 347
+   "checked_players": 520
   },
   {
    "game_id": "122081590101019",
@@ -1510,7 +1830,7 @@
    "reason": "From 24 Dec: Dropped: sliding every day, 2,258, 2,047, 1,762, 1,084.",
    "fortnite_status": "WEAK",
    "fortnite_best": "From 20 Dec: CHICKEN EMPIRE, 190 on launch (18 Dec) then 6 and 4. Five Chicken Farm Tycoons all 0. Count-to-a-million maps 10-18 (1 MILLION CLICKS TO ESCAPE 18).",
-   "checked_players": 539
+   "checked_players": 412
   },
   {
    "game_id": "82031624409352",
@@ -1520,7 +1840,7 @@
    "reason": "From 24 Dec: Dropped: sliding, 1,610, 1,533, 1,359, 950.",
    "fortnite_status": "WEAK",
    "fortnite_best": "From 21 Dec: No babysitting job game with players. The daycare islands are horror maps (104 at best).",
-   "checked_players": 253
+   "checked_players": 329
   },
   {
    "game_id": "71015772441410",
@@ -1540,7 +1860,7 @@
    "reason": "From 24 Dec: Dropped: sliding, 1,901, 1,716, 1,682, 1,140.",
    "fortnite_status": "WEAK",
    "fortnite_best": "From 20 Dec: SUPER INTERNET CAFE TYCOON, best 4. The analyst missed InternetCafeTycoon (0) and Internet Cafe Tycoon (0). Gamer and PC tycoons are 2-5.",
-   "checked_players": 484
+   "checked_players": 473
   },
   {
    "game_id": "129727760800864",
@@ -1550,17 +1870,7 @@
    "reason": "From 24 Dec: Dropped: sliding, 4,080, 2,371, 1,789.",
    "fortnite_status": "OPEN",
    "fortnite_best": "From 21 Dec: No drift or drive version found. The loop is busy: Throw a Spear For Animals 1,471 today, Football For Animals 355, Kick an Egg For Animals 320.",
-   "checked_players": 1234
-  },
-  {
-   "game_id": "103313511297359",
-   "title": "My Pho Restaurant",
-   "call": "rejected",
-   "title_score": 5,
-   "reason": "From 24 Dec: Dropped: sliding, 4,464, 4,185, 3,671.",
-   "fortnite_status": "WEAK",
-   "fortnite_best": "From 21 Dec: Make Ramen 4 at best, 2 today. The noodle islands with players are horror maps.",
-   "checked_players": 1827
+   "checked_players": 1096
   },
   {
    "game_id": "118698151975176",
@@ -1570,7 +1880,7 @@
    "fortnite_status": "OPEN",
    "fortnite_best": "From early 23 Dec: No burrito or taco shop with players.",
    "title": "Sell Burritos",
-   "checked_players": 1189
+   "checked_players": 1292
   },
   {
    "game_id": "117553291633252",
@@ -1580,7 +1890,7 @@
    "reason": "From 24 Dec: Dropped: sliding, 4,156, 4,205, 2,635.",
    "fortnite_status": "OPEN",
    "fortnite_best": "From 20 Dec: No baby-raising island with players: Clone Baby Care (Anomaly) is a different loop and has 24. Raise-a-thing loops: Raise a Brainrot opened today at 126, Raise an Ant Colony 90 then 34. Steal A Baby Egg (369 then 30) is ",
-   "checked_players": 1021
+   "checked_players": 1088
   },
   {
    "game_id": "135054509157713",
@@ -1590,7 +1900,7 @@
    "fortnite_status": "WEAK",
    "fortnite_best": "From early 23 Dec: GAMEDEV TYCOON 10.",
    "title": "My Game Studio! ",
-   "checked_players": 2090
+   "checked_players": 1790
   },
   {
    "game_id": "70977261448543",
@@ -1600,7 +1910,7 @@
    "reason": "From early 23 Dec: Dropped: the premise is setting fire to a school. It is also falling (5,910 to 5,149).",
    "fortnite_status": "OPEN",
    "fortnite_best": "From 20 Dec: None with the premise. Nearest burn-everything islands: Pixel Burn (206 on 15 Dec, 5 today), Burn every pixel (4 once, 0 now), Fire Tycoon Burn City (0-3). No destroy/smash/burn-school island in 286k catalog plus today's",
-   "checked_players": 2892
+   "checked_players": 2100
   },
   {
    "game_id": "104681632172886",
@@ -1610,7 +1920,7 @@
    "fortnite_status": "CONTESTED",
    "fortnite_best": "From early 23 Dec: At least ten egg-into-space islands this month. Best 255, most under 10 after a day.",
    "title": "Kick an Egg to Space",
-   "checked_players": 616
+   "checked_players": 762
   },
   {
    "game_id": "99732510356666",
@@ -1620,7 +1930,7 @@
    "fortnite_status": "CONTESTED",
    "fortnite_best": "From early 23 Dec: PUT OUT THE SUN: 744 on day one, then 18. WATER THE PLANET: 345, then 13.",
    "title": "Water The Sun",
-   "checked_players": 1864
+   "checked_players": 1222
   },
   {
    "game_id": "100633911729968",
@@ -1630,7 +1940,7 @@
    "reason": "From early 23 Dec: We were wrong about its growth: 2,344 to 13,985. Still rejected to build, because it depends on cars bending and breaking, and Fortnite has a big car island now.",
    "fortnite_status": "TAKEN",
    "fortnite_best": "From early 23 Dec: FORTNG ENGINE, a car island, jumped to 8,953 on 22 Dec. FORT NG (CRASH CARS): 601 at best.",
-   "checked_players": 5627
+   "checked_players": 5644
   },
   {
    "game_id": "101555967733974",
@@ -1640,7 +1950,7 @@
    "reason": "From early 23 Dec: Kept growing after we dropped it: 11,968 to 18,738. Still a free-build sandbox, which Fortnite Creative already covers.",
    "fortnite_status": "WEAK",
    "fortnite_best": "From 20 Dec: Build Your Island [TYCOON] (381 on 17 Dec, 34 today); Skyblock Adventure (77-158); BUILD AN ISLAND TYCOON (0).",
-   "checked_players": 10490
+   "checked_players": 11470
   },
   {
    "game_id": "125071244000989",
@@ -1650,7 +1960,7 @@
    "reason": "From 20 Dec: Dropped after the check: 93 days old, unmaintained, the icon copies a Marvel character, and the loop has 300-470-player copies on Fortnite.",
    "fortnite_status": "CONTESTED",
    "fortnite_best": "From 20 Dec: Same loop (+1 power, destroy walls for wins): +1 STRENGTH TO BREAK WALLS ADVENTURE 469 on 12-15, now 12; BREAK THE WALL [INFINITE] 317, 52 today; +1 BEAM BATTLE EVOLUTION opened today at 350.",
-   "checked_players": 1749
+   "checked_players": 2177
   },
   {
    "game_id": "88406859108552",
@@ -1660,7 +1970,7 @@
    "reason": "From 20 Dec: Dropped after the check: a pirate combat RPG built on One Piece ideas, not a tycoon, and slipping.",
    "fortnite_status": "WEAK",
    "fortnite_best": "From 20 Dec: GROW THE FRUIT (0); Cursed Fruit Battlegrounds (18 best, 8 today); Blox Fruits (Sea 1) (10). Several One Piece-titled islands with no players.",
-   "checked_players": 1871
+   "checked_players": 2248
   },
   {
    "game_id": "140194268685181",
@@ -1670,7 +1980,7 @@
    "reason": "From 20 Dec: Already blew up past 10,000 and is halving; three ant copies opened on Fortnite in three days.",
    "fortnite_status": "WEAK",
    "fortnite_best": "From 20 Dec: Raise an Ant Colony (90 on 18 Dec, 34 today); CRUMB CREW ANT SIMULATOR (opened 19 Dec, 7 then 31); ANT EVOLUTION (18). Three ant copies in 3 days.",
-   "checked_players": 3210
+   "checked_players": 3071
   },
   {
    "game_id": "140006639076424",
@@ -1680,17 +1990,7 @@
    "reason": "From 20 Dec: A one-day seasonal burst, now collapsing.",
    "fortnite_status": "WEAK",
    "fortnite_best": "From 20 Dec: Build a Snow House (4 best, 2 today); IGLOO TYCOON (0); SNOW HOUSE FFA (0).",
-   "checked_players": 369
-  },
-  {
-   "game_id": "92452587835575",
-   "title": "Steal a Dinosaur egg and ride it!",
-   "call": "rejected",
-   "title_score": 7,
-   "reason": "From 20 Dec: Already past 5,000; Steal The Dino holds 740-990 on Fortnite (contested, not taken as first said).",
-   "fortnite_status": "CONTESTED",
-   "fortnite_best": "From 20 Dec: STEAL THE DINO (992 on 19 Dec, 740 today). Steal a Dumpling's 9,780 was on 13 Dec and it is 276 today, so the analyst's figure is stale. Ride a Dino (204, now 31); Steal a Dino-Egg (0-3); Steal A Dino Egg (0).",
-   "checked_players": 2909
+   "checked_players": 243
   },
   {
    "game_id": "124071077336898",
@@ -1700,7 +2000,7 @@
    "reason": "From 20 Dec: Fading four days running, a same-name Fortnite copy opened today, and 'PowerWash' is another game's name.",
    "fortnite_status": "CONTESTED",
    "fortnite_best": "From 20 Dec: POWERWASH EVERYTHING! (opened today, 132); Pressure Washing Simulator (185 on 19 Dec, then 7); PowerWash SPLASHOUT (13). Clean loop: Clean the Ballpit 9,497 today, but Clean a Pool 9,220 to 184 and Clean the Desert 6,305",
-   "checked_players": 986
+   "checked_players": 758
   },
   {
    "game_id": "75133908328551",
@@ -1710,7 +2010,7 @@
    "reason": "From 20 Dec: Best title of the day, but small and flat, and four Fortnite islands already carry it.",
    "fortnite_status": "CONTESTED",
    "fortnite_best": "From 20 Dec: Four copies, not two: PUT OUT THE SUN (744 on 19 Dec, 18 today); [UPDATED] Put Out The Sun (3 rising to 43); FREEZE THE SUN (346 on 13 Dec, 4 now); Cool the Sun (4).",
-   "checked_players": 919
+   "checked_players": 1193
   },
   {
    "game_id": "73625285194875",
@@ -1720,7 +2020,7 @@
    "reason": "From 20 Dec: 66% likes, a one-day jump already easing, crowded clean loop.",
    "fortnite_status": "TAKEN",
    "fortnite_best": "From 20 Dec: No 'restore' island with players (Renovate A House: 0-2; House Renovation Tycoon: 1). Clean loop: 114 clean-the-X islands since 1 Nov; Clean the Ballpit 9,497 today.",
-   "checked_players": 3115
+   "checked_players": 2960
   },
   {
    "game_id": "139539344918255",
@@ -1730,7 +2030,7 @@
    "reason": "From 20 Dec: Old, flat, and a reskin of the most-copied loop on Fortnite, where clean hits spike and die.",
    "fortnite_status": "TAKEN",
    "fortnite_best": "From 20 Dec: No graveyard-clean island (Graveyard Tycoon: 0; Clean The Haunted Mansion: 16 best, 7 today). Loop: Clean the Ballpit 9,497; Clean a Pool 9,220 to 184; Clean the Desert 6,305 to 667; 114 clean islands since 1 Nov.",
-   "checked_players": 1438
+   "checked_players": 1267
   },
   {
    "game_id": "117353132161818",
@@ -1740,7 +2040,7 @@
    "reason": "From 20 Dec: 54% likes and an open-world crime game with police AI.",
    "fortnite_status": "WEAK",
    "fortnite_best": "From 20 Dec: How To Rob A Bank [HEIST] (139 best, 62 today); BE TINY AND ROB GRANDPA (329 best, 57 today). HEIST ESCAPE 2 roguelike at 10,611 is a different (roguelike) game.",
-   "checked_players": 2717
+   "checked_players": 2408
   },
   {
    "game_id": "120792144857599",
@@ -1750,7 +2050,7 @@
    "reason": "From 20 Dec: Tiny, 63% likes, and 'Roll for Players' likely means real footballers.",
    "fortnite_status": "WEAK",
    "fortnite_best": "From 20 Dec: FOOTBALL CARDS TYCOON (21 best, 19 today); Soccer Team Tycoon (4); STEAL A SOCCER TYCOON (3). 44 soccer tycoon or squad islands, none with players.",
-   "checked_players": 621
+   "checked_players": 618
   },
   {
    "game_id": "110299964561316",
@@ -1760,7 +2060,7 @@
    "reason": "From 20 Dec: Falling, 55% likes, 37 days old, hard core mechanic.",
    "fortnite_status": "WEAK",
    "fortnite_best": "From 20 Dec: The teach-someone-to-drive islands (Teach Your Granny, Teach My Little Sister, TEACH MY GRANDPA TO FLY A JET) have 0-4 players. DRIVE AI COPS 4.",
-   "checked_players": 1156
+   "checked_players": 1121
   },
   {
    "game_id": "126957360996358",
@@ -1770,7 +2070,7 @@
    "reason": "From 20 Dec: Not a tycoon; Fortnite's store-survival islands never hold above 45.",
    "fortnite_status": "WEAK",
    "fortnite_best": "From 20 Dec: 100 Days In A Grocery Store [ZOMBIES], best 45 in the past week (40 today). Also Overnight Megastore [HORROR] 22, SURVIVE THE SHOP [SCP 3008] 15, Escape From The Supermarket 153 on launch then 6-10.",
-   "checked_players": 1105
+   "checked_players": 1071
   },
   {
    "game_id": "120915931901996",
@@ -1780,7 +2080,7 @@
    "reason": "From 20 Dec: Small and flat; rags-to-billionaire islands on Fortnite all have 0-5.",
    "fortnite_status": "WEAK",
    "fortnite_best": "From 20 Dec: BILLIONAIRE VILLA TYCOON, best 5 in the past week. Start Poor, Become A Billionaire (same premise) has been removed (Epic returns not found). Broke To Billionaire 0, From Poor To Billionaire 0, Build Your Dream House 2-5",
-   "checked_players": 673
+   "checked_players": 738
   },
   {
    "game_id": "72712072901405",
@@ -1790,7 +2090,7 @@
    "reason": "From 20 Dec: Older than first thought and past its peak.",
    "fortnite_status": "OPEN",
    "fortnite_best": "From 20 Dec: No seed-merge growing island. Watermelon Go - Merge the Fruits 6 (a different puzzle game), MUTATION TYCOON 200 on launch then 6.",
-   "checked_players": 963
+   "checked_players": 971
   }
  ]
 }
