@@ -259,7 +259,7 @@ game_id,name,icon_url,first_seen
 2597632885,🎃 sno day🎃,https://tr.rbxcdn.com/180DAY-3c51130093cb6923b44eba8c2885adc0/150/150/Image/Webp/noFilter,2026-11-08T18:28:20Z
 2628115891,Ant Life [MOBILE CONTROLS],https://tr.rbxcdn.com/180DAY-9c58b79a27bf6676e2ee791f2583beb3/150/150/Image/Webp/noFilter,2026-11-07T18:20:54Z
 2629642516,[❄️] Bitcoin Miner ⛏️,https://tr.rbxcdn.com/180DAY-a6cded1984dce4d067435cb0f3afff1e/150/150/Image/Webp/noFilter,2026-09-22T15:31:34Z
-2637653456,[🎅LIMITEDS] Drift Paradise,https://tr.rbxcdn.com/180DAY-a5075592b3bf64b63a3df71147e00bb5/150/150/Image/Webp/noFilter,2026-11-06T21:08:20Z
+2637653456,Drift Paradise,https://tr.rbxcdn.com/180DAY-a5075592b3bf64b63a3df71147e00bb5/150/150/Image/Webp/noFilter,2026-11-06T21:08:20Z
 2650107380,[🎄] Car Parking Level 7,https://tr.rbxcdn.com/180DAY-723d07378c8ab47e7b63e3e4f89fbbb9/150/150/Image/Webp/noFilter,2026-09-11T18:13:05Z
 2650582631,[AUTO SHOP] Toll Bridge Simulator: Tycoon 🚘🏢,https://tr.rbxcdn.com/180DAY-54622dc8b4e0036e27a9c55907ddfa62/150/150/Image/Webp/noFilter,2026-09-10T16:44:36Z
 2653064683,Word Bomb,https://tr.rbxcdn.com/180DAY-24635c5bfa0499734f3216bc042f61e3/150/150/Image/Webp/noFilter,2026-11-06T21:08:20Z
@@ -853,7 +853,7 @@ game_id,name,icon_url,first_seen
 7239319209,Ohio. [🎄XMAS],https://tr.rbxcdn.com/180DAY-142813094ed0805f78be884dcd8b28c6/150/150/Image/Webp/noFilter,2026-09-10T16:44:36Z
 7241858214,Build to Survive 🛠️ [TESTING],https://tr.rbxcdn.com/180DAY-f12c91ea14ba91cabade070569c45dc5/150/150/Image/Webp/noFilter,2026-09-10T16:44:36Z
 7243409883,Elemental Magic Arena [🎁],https://tr.rbxcdn.com/180DAY-5bca0c13b7ea83df7ccda3f8202cd794/150/150/Image/Webp/noFilter,2026-09-10T16:44:36Z
-7250769796,Build or Else!,https://tr.rbxcdn.com/180DAY-65ddf804d76f4efc66f32926a39b877c/150/150/Image/Webp/noFilter,2026-09-11T15:13:25Z
+7250769796,Base vs Killers!,https://tr.rbxcdn.com/180DAY-65ddf804d76f4efc66f32926a39b877c/150/150/Image/Webp/noFilter,2026-09-11T15:13:25Z
 7253149844,SCP Games and SCP Monsters,https://tr.rbxcdn.com/180DAY-e81f05230cf1e4cadea532083c5b8c05/150/150/Image/Webp/noFilter,2026-09-10T16:44:36Z
 7258395542,Space Exploring Simulator [UPDATE],https://tr.rbxcdn.com/180DAY-5cdea6c955aab913e7c3d97efc6acc20/150/150/Image/Webp/noFilter,2026-12-18T16:30:32Z
 7267631004,✨carry people simulator 3 [🎄🎅],https://tr.rbxcdn.com/180DAY-ed83ae6f4ab26fa055b3b429759cba0c/150/150/Image/Webp/noFilter,2026-11-14T21:58:26Z
@@ -1110,7 +1110,7 @@ game_id,name,icon_url,first_seen
 9484293069,Sesame Street: Mecha Builders The Game,https://tr.rbxcdn.com/180DAY-bf73dd46cb197340797c8bea71ac5d63/150/150/Image/Webp/noFilter,2026-09-13T00:13:04Z
 9484315797,[UPDATE] Decloid Chaos: Overcharged [BETA],https://tr.rbxcdn.com/180DAY-ecf306c9cff5569630a2a8d046c174dc/150/150/Image/Webp/noFilter,2026-09-19T13:58:40Z
 9495369236,Cartoon Network Game On - Tycoon Theme Park,https://tr.rbxcdn.com/180DAY-a00bcb624376e41699fb108e469dc2f2/150/150/Image/Webp/noFilter,2026-09-17T15:18:24Z
-9503261072,[50% XENON❄️] Tower Defense X: BETA,https://tr.rbxcdn.com/180DAY-5c32b94413c378dd68aa273fe87b5f48/150/150/Image/Webp/noFilter,2026-09-10T16:44:36Z
+9503261072,[XENON❄️] Tower Defense X: BETA,https://tr.rbxcdn.com/180DAY-5c32b94413c378dd68aa273fe87b5f48/150/150/Image/Webp/noFilter,2026-09-10T16:44:36Z
 9512938290,Gas Station Tycoon,https://tr.rbxcdn.com/180DAY-bbf26291494898e84e0aa82a158c3589/150/150/Image/Webp/noFilter,2026-09-15T17:00:49Z
 9524634157,TRAVERSAL,https://tr.rbxcdn.com/180DAY-cfcf17a3ed49290de78a19be84c30870/150/150/Image/Webp/noFilter,2026-11-07T21:28:22Z
 9527099245,Build Logic!,https://tr.rbxcdn.com/180DAY-3e1f6b27844b0ba28aed694c7ecc5b22/150/150/Image/Webp/noFilter,2026-11-06T21:08:20Z
@@ -3157,6 +3157,7 @@ game_id,name,icon_url,first_seen
 74716719697996,[🎃HALLOWITY & WITCH]🚪Survive Verity in Area 51🔦,https://tr.rbxcdn.com/180DAY-e5a9da8f4a10df3c330b16147e78528f/150/150/Image/Webp/noFilter,2026-09-10T16:44:36Z
 74729868188364,Fish an Anime RNG 🎲,https://tr.rbxcdn.com/180DAY-79743b34518180f9cccd441016c1938d/150/150/Image/Webp/noFilter,2026-09-10T16:44:36Z
 74736041084381,+1 Squishy Ball Escape,https://tr.rbxcdn.com/180DAY-48f08b42879d09a2e9a2db721c5c188a/150/150/Image/Webp/noFilter,2026-12-22T20:13:44Z
+74737788707515,Soccer Race,https://tr.rbxcdn.com/180DAY-c47ab3c223a0e8c6fa819998453d2f71/150/150/Image/Webp/noFilter,2026-12-28T14:58:47Z
 74740610570204,MWS Eye Salon! [SKINCARE UPDATE!] [BETA!],https://tr.rbxcdn.com/180DAY-0896629de9180795a9ac835dfd037e9e/150/150/Image/Webp/noFilter,2026-12-28T02:28:26Z
 74755763550444,TALESINK: Sr. Sanders [TERROR],https://tr.rbxcdn.com/180DAY-23dddeae80aa4111173d8c01a6d4116b/150/150/Image/Webp/noFilter,2026-12-18T17:21:29Z
 74765289810259,❄️Arachnid One Block [HORROR],https://tr.rbxcdn.com/180DAY-1382f5226f2eb0d87d96ba0eb0fd377b/150/150/Image/Webp/noFilter,2026-12-25T22:58:24Z
@@ -3515,7 +3516,7 @@ game_id,name,icon_url,first_seen
 76838459031868,just an innocent game,https://tr.rbxcdn.com/180DAY-bc704b2914e1ee49b733b5c948bb4581/150/150/Image/Webp/noFilter,2026-09-10T16:44:36Z
 76841016201110,[💎X2] 💭Dream Car Collection,https://tr.rbxcdn.com/180DAY-77dbef37e78233f15b6780df039b2ae2/150/150/Image/Webp/noFilter,2026-09-24T20:28:04Z
 76842920359834,🏢 The Company [LEGACY],https://tr.rbxcdn.com/180DAY-cb629a4e7a4db7efabca743646242018/150/150/Image/Webp/noFilter,2026-09-10T16:44:36Z
-76843112119913,Find the Meme [185],https://tr.rbxcdn.com/180DAY-3ae657ccc5e0b091ac9f1229cca2909f/150/150/Image/Webp/noFilter,2026-12-01T23:34:02Z
+76843112119913,Find the Meme [185],https://tr.rbxcdn.com/180DAY-75ed26fcb93375ca3fb5f551323e2b19/150/150/Image/Webp/noFilter,2026-12-01T23:34:02Z
 76846661660698,Mahjong With Friends [🎄SEASON 2] ,https://tr.rbxcdn.com/180DAY-e05485b3b8bf23d6fc7985aaaa60937c/150/150/Image/Webp/noFilter,2026-12-06T00:35:32Z
 76859578900049,[UPDATE] 💥 Multiverse,https://tr.rbxcdn.com/180DAY-c90d7a7cbc3f5e64b44123adf4360e82/150/150/Image/Webp/noFilter,2026-12-18T14:16:50Z
 76860757595996,Pull the Rug!,https://tr.rbxcdn.com/180DAY-98e96f1ccb2a1dd9d8270a01d0e2f2c7/150/150/Image/Webp/noFilter,2026-12-28T06:58:30Z
@@ -3672,7 +3673,7 @@ game_id,name,icon_url,first_seen
 77843161404023,[🎄] Run a Restaurant!,https://tr.rbxcdn.com/180DAY-8eec0f2f5ac6b77df3642a59dc1d1202/150/150/Image/Webp/noFilter,2026-09-10T16:44:36Z
 77843690602580,WRECKED💥[CRASH PHYSICS],https://tr.rbxcdn.com/180DAY-fa3e605c937fd8e33a82ad1638b526d2/150/150/Image/Webp/noFilter,2026-11-07T00:27:40Z
 77846693869308,SpeedRun!,https://tr.rbxcdn.com/180DAY-a959d967304f561200c888522cc065db/150/150/Image/Webp/noFilter,2026-12-28T14:28:49Z
-77861634807774,[Final Wars] Kaiju Alpha,https://tr.rbxcdn.com/180DAY-94cbdb363201016be9fd833f5820bca0/150/150/Image/Webp/noFilter,2026-12-23T06:58:25Z
+77861634807774,[Cherno & Gipsy] Kaiju Alpha,https://tr.rbxcdn.com/180DAY-94cbdb363201016be9fd833f5820bca0/150/150/Image/Webp/noFilter,2026-12-23T06:58:25Z
 77881572888789,[X4] Robar un huevo de payaso,https://tr.rbxcdn.com/180DAY-e2171e5904067d9602e2c91a1a8336c2/150/150/Image/Webp/noFilter,2026-10-12T17:02:08Z
 77893894479283,Chiikawa Survivor : Monster Survival 🗡️,https://tr.rbxcdn.com/180DAY-8915ce45532e652225fd8bf4e1ef1357/150/150/Image/Webp/noFilter,2026-12-21T13:28:37Z
 77895350136928,Steal a Brazil [🎄],https://tr.rbxcdn.com/180DAY-c5c73dcc65990ed863c815bc04267616/150/150/Image/Webp/noFilter,2026-11-26T20:00:48Z
@@ -5057,7 +5058,7 @@ game_id,name,icon_url,first_seen
 86723118213908,Save One Song (World) ,https://tr.rbxcdn.com/180DAY-085d7e048016304fb07e688111a3c29c/150/150/Image/Webp/noFilter,2026-11-06T21:08:20Z
 86723938894917,Don't Play Alone [HORROR],https://tr.rbxcdn.com/180DAY-0121f36d232f3c32b83593b747dc0e65/150/150/Image/Webp/noFilter,2026-12-28T10:13:29Z
 86736824138279,[🎄] +1 Upgrade Per Kill PVP,https://tr.rbxcdn.com/180DAY-a7ab580c76052a030e73b79cc133ff05/150/150/Image/Webp/noFilter,2026-12-12T18:58:30Z
-86737902124072,Yatzy! [8 Player Lobbies!],https://tr.rbxcdn.com/180DAY-0ff9854cce1dd471cd07def04449bbe5/150/150/Image/Webp/noFilter,2026-12-16T15:30:24Z
+86737902124072,Yatzy! [Dice Heist!],https://tr.rbxcdn.com/180DAY-0ff9854cce1dd471cd07def04449bbe5/150/150/Image/Webp/noFilter,2026-12-16T15:30:24Z
 86753787275456,Desktop '99 [ACT 2],https://tr.rbxcdn.com/180DAY-f66be0b463758af728cd2461d3c535d6/150/150/Image/Webp/noFilter,2026-12-16T05:58:05Z
 86754403332185,Steal a clown,https://tr.rbxcdn.com/180DAY-0a7ebde09cab6ef630395be4c30050a1/150/150/Image/Webp/noFilter,2026-09-10T16:44:36Z
 86757987326668,Killer Stairs,https://tr.rbxcdn.com/180DAY-e42a028fa149c6bd94f8a03068990cca/150/150/Image/Webp/noFilter,2026-09-10T16:44:36Z
@@ -5287,7 +5288,7 @@ game_id,name,icon_url,first_seen
 88293963931786,(Update) Flipbears 3 (BETA),https://tr.rbxcdn.com/180DAY-fe0cc2d2d1f09321732775bda77324e6/150/150/Image/Webp/noFilter,2026-12-16T05:09:58Z
 88300652132387,Celestial Hatchers [Admin Panel 35 RBX],https://tr.rbxcdn.com/180DAY-81fcd3c7b02f2b6acaa0c99e6ef87c6c/150/150/Image/Webp/noFilter,2026-11-08T22:43:22Z
 88316213878295,[🎤] My KPOP Store ,https://tr.rbxcdn.com/180DAY-7538a77769c28e5b18874fab51b5aaa4/150/150/Image/Webp/noFilter,2026-12-02T18:27:21Z
-88320496644501,Run an Airport! ✈️ ,https://tr.rbxcdn.com/180DAY-a80d1f3c35a7efacaee7c3bad40b8fff/150/150/Image/Webp/noFilter,2026-12-25T00:13:32Z
+88320496644501,Run an Airport! ✈️ [HANGAR],https://tr.rbxcdn.com/180DAY-a80d1f3c35a7efacaee7c3bad40b8fff/150/150/Image/Webp/noFilter,2026-12-25T00:13:32Z
 88323040672117,[UPD] Divaz 💄,https://tr.rbxcdn.com/180DAY-742e2cd4c355f077f7b468a359d90e4f/150/150/Image/Webp/noFilter,2026-09-10T16:44:36Z
 88333682244532,ARABSPIN,https://tr.rbxcdn.com/180DAY-cb8b73ef8e2f22935c69453be7f202d0/150/150/Image/Webp/noFilter,2026-12-11T10:48:41Z
 88334721184774,🐑 My Farm Market,https://tr.rbxcdn.com/180DAY-fc6cc8de5c059b12fdb1de0162329de0/150/150/Image/Webp/noFilter,2026-12-17T06:37:04Z
@@ -6049,6 +6050,7 @@ game_id,name,icon_url,first_seen
 93173930300028,[🌈] Color Stack,https://tr.rbxcdn.com/180DAY-6b590f744e4188a4bbc0b6153a493026/150/150/Image/Webp/noFilter,2026-11-07T00:27:40Z
 93177417593067,🥚 Get Secret Admin Eggs!,https://tr.rbxcdn.com/180DAY-2cacd9359c7c5053f4395f698b7d1ae8/150/150/Image/Webp/noFilter,2026-11-23T01:03:55Z
 93193266903296,Become A Sherubhai,https://tr.rbxcdn.com/180DAY-bda5128a7521395776b338910a1e6fe1/150/150/Image/Webp/noFilter,2026-12-04T19:04:58Z
+93201389210694,The Mystery of Mount Dempo,https://tr.rbxcdn.com/180DAY-22556135b7d9feb7972677e528d4cfe0/150/150/Image/Webp/noFilter,2026-12-28T14:58:47Z
 93204829819296,Escape the Prison Walls,https://tr.rbxcdn.com/180DAY-68b2bca98fc0d14742f10984a1a0a0c4/150/150/Image/Webp/noFilter,2026-11-11T04:58:23Z
 93212464164716, [🏢HERO] Steal Anime Cards,https://tr.rbxcdn.com/180DAY-77eafa2f8434c6450cd6809d0b01c247/150/150/Image/Webp/noFilter,2026-12-19T17:58:21Z
 93215887724726,Jurassic Havoc,https://tr.rbxcdn.com/180DAY-3d0d8fa82d0bc4b85313b034d60da894/150/150/Image/Webp/noFilter,2026-12-20T20:00:42Z
@@ -8199,7 +8201,7 @@ game_id,name,icon_url,first_seen
 106404302880623,Himalaya Map,https://tr.rbxcdn.com/180DAY-2920f122de96ae5f1087958156643686/150/150/Image/Webp/noFilter,2026-11-17T06:13:26Z
 106425431775947,Motorcycle Racing 🏍️,https://tr.rbxcdn.com/180DAY-e76dbe954ceed5bc9f82928f816fb3a1/150/150/Image/Webp/noFilter,2026-09-15T12:12:42Z
 106431012459431,Block Tales Battle Simulator,https://tr.rbxcdn.com/180DAY-d66d3a4b4dde5a336541cf14717381ed/150/150/Image/Webp/noFilter,2026-11-06T21:08:20Z
-106431382581460,[🏁] Parking Attendant Simulator,https://tr.rbxcdn.com/180DAY-fc3e3adf0e2a4c84707a7b519b2bea91/150/150/Image/Webp/noFilter,2026-12-11T10:48:41Z
+106431382581460,Tukang Parkir Simulator,https://tr.rbxcdn.com/180DAY-fc3e3adf0e2a4c84707a7b519b2bea91/150/150/Image/Webp/noFilter,2026-12-11T10:48:41Z
 106443830765597,[❄️] +1 Keyboard Sled Escape,https://tr.rbxcdn.com/180DAY-7580d504bbd01dbecef4e49e45b20e0b/150/150/Image/Webp/noFilter,2026-12-22T19:58:30Z
 106450359846560,[🎄CHRISTMAS] ASMR Tower Worlds,https://tr.rbxcdn.com/180DAY-dba655f6397fc1127deb2ca768f3fa4d/150/150/Image/Webp/noFilter,2026-12-21T14:43:21Z
 106459071167274,Build A Rocket,https://tr.rbxcdn.com/180DAY-3f7afda150bd28d5ca9d455547a786e6/150/150/Image/Webp/noFilter,2026-12-21T20:28:45Z
@@ -10385,7 +10387,7 @@ game_id,name,icon_url,first_seen
 119987266683883,Survive LAVA for Brainrots!,https://tr.rbxcdn.com/180DAY-971799fb23d74c365e104de9daf1106f/150/150/Image/Webp/noFilter,2026-09-10T16:44:36Z
 119998088156103,[💀] SWAT VS ZOMBIES SIMULATOR,https://tr.rbxcdn.com/180DAY-16ec53bbf64a5d977370df243cfb8cf1/150/150/Image/Webp/noFilter,2026-12-18T10:15:24Z
 120003242986357,[NEW🛍️] MUSE MALL : Fashion Shopping,https://tr.rbxcdn.com/180DAY-a2ed924fa6625cbef656c88e79a735c2/150/150/Image/Webp/noFilter,2026-12-17T13:45:21Z
-120009540834199,[CHRISTMAS🎄] Symphony Orchestra Simulator,https://tr.rbxcdn.com/180DAY-5344b2d045d11c5114336edf82ad1195/150/150/Image/Webp/noFilter,2026-11-15T04:28:23Z
+120009540834199,Symphony Orchestra Simulator,https://tr.rbxcdn.com/180DAY-5344b2d045d11c5114336edf82ad1195/150/150/Image/Webp/noFilter,2026-11-15T04:28:23Z
 120014184236770,Seal A Driveway [NEW MAP🛢️],https://tr.rbxcdn.com/180DAY-68a5f5ebf8006386039cb57e9116553e/150/150/Image/Webp/noFilter,2026-09-10T16:44:36Z
 120032561932691,🥁 Beat Drummer | Drum performance rhythm game,https://tr.rbxcdn.com/180DAY-e70355ced1ffdcc5bbb82b4a6c61caca/150/150/Image/Webp/noFilter,2026-12-16T10:45:38Z
 120038828993910,Catchy [🎄Pets],https://tr.rbxcdn.com/180DAY-55a1a042dbbf02f23c1714ec176b6c14/150/150/Image/Webp/noFilter,2026-09-26T19:43:08Z
@@ -11771,7 +11773,7 @@ game_id,name,icon_url,first_seen
 128428421445022,IMPOSSIBLE Country Glass Bridge,https://tr.rbxcdn.com/180DAY-048031721e5ba323e3d4035d69a65ca7/150/150/Image/Webp/noFilter,2026-12-10T20:56:53Z
 128447145965727,🤡 Class Clowns,https://tr.rbxcdn.com/180DAY-8a4da387a38b6cc23739b9a81a735e85/150/150/Image/Webp/noFilter,2026-11-12T04:28:21Z
 128448883585036,+1 Skinny Per Step,https://tr.rbxcdn.com/180DAY-7edc3a5aef23632eb6de7181dbaf17e8/150/150/Image/Webp/noFilter,2026-09-10T16:44:36Z
-128451689942376,[⛩️SHRINEV2] Jujutsu: Zero,https://tr.rbxcdn.com/180DAY-5f8213e027017aef95453dcfdc62744c/150/150/Image/Webp/noFilter,2026-09-10T16:44:36Z
+128451689942376,[🎄4H] Jujutsu: Zero,https://tr.rbxcdn.com/180DAY-b0cf90e5803942007a3e1f8d4eb9e81c/150/150/Image/Webp/noFilter,2026-09-10T16:44:36Z
 128462882940593,Punch Button Tower 🥊,https://tr.rbxcdn.com/180DAY-a72da66e4c7bf7523af688e57e71122f/150/150/Image/Webp/noFilter,2026-12-18T11:15:29Z
 128469876423260,Would You Rather: Outfit Tower 💖,https://tr.rbxcdn.com/180DAY-7020be496d02c517f450a7992cec37b7/150/150/Image/Webp/noFilter,2026-10-26T00:28:12Z
 128492769174090,BAD PIGGIES!,https://tr.rbxcdn.com/180DAY-70b7aa214acd8c5c76bc00bdfb283a9d/150/150/Image/Webp/noFilter,2026-12-17T18:46:22Z
@@ -13396,7 +13398,7 @@ game_id,name,icon_url,first_seen
 138651234618145,SNIPESHOT,https://tr.rbxcdn.com/180DAY-2f8475f6e420f2159a85c977391029f7/150/150/Image/Webp/noFilter,2026-11-07T00:27:40Z
 138655000666813,Dino Isles [BETA],https://tr.rbxcdn.com/180DAY-a6f22ca942e2b737f771af71590e3c71/150/150/Image/Webp/noFilter,2026-12-27T05:43:25Z
 138659786209648,Ladder Tower,https://tr.rbxcdn.com/180DAY-7cb6608b89e4296e2fdebd4788cbdb2f/150/150/Image/Webp/noFilter,2026-12-18T10:45:28Z
-138664547327338,[DEVGRU 🇺🇸] Military outfits ideas,https://tr.rbxcdn.com/180DAY-8b9fbec7a8ed2a6cd82b479b843f9496/150/150/Image/Webp/noFilter,2026-11-07T03:13:22Z
+138664547327338,[NEW UGC] Military outfits ideas,https://tr.rbxcdn.com/180DAY-8b9fbec7a8ed2a6cd82b479b843f9496/150/150/Image/Webp/noFilter,2026-11-07T03:13:22Z
 138666683767450,[☃️CRATES] 1M Clicks To Escape,https://tr.rbxcdn.com/180DAY-de77c173de65363c6351459035e957ea/150/150/Image/Webp/noFilter,2026-11-07T00:27:40Z
 138677334637334,ONESCOPE,https://tr.rbxcdn.com/180DAY-9e98c583a4e916d7703f41cbaaed8987/150/150/Image/Webp/noFilter,2026-12-27T09:55:08Z
 138682348616613,[UPD] Ragdoll Streets,https://tr.rbxcdn.com/180DAY-d14d4d6146106fd15787ebde5d8250ae/150/150/Image/Webp/noFilter,2026-12-01T23:34:02Z
