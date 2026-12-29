@@ -18273,3 +18273,5 @@ timestamp,game_id,old,new
 2026-12-29T22:52:28Z,96702555636724,minimal,vng-rating-override
 2026-12-29T23:13:50Z,108533757090220,vng-rating-override,minimal
 2026-12-29T23:13:50Z,121439935748881,vng-rating-override,minimal
+2026-12-29T23:28:28Z,131073412590872,vng-rating-override,mild
+2026-12-29T23:28:28Z,17726852848,mild,minimal
