@@ -18061,3 +18061,12 @@ timestamp,game_id,old,new
 2026-12-29T15:13:33Z,117533937949084,mild,vng-rating-override
 2026-12-29T15:13:33Z,2809202155,vng-rating-override,mild
 2026-12-29T15:13:33Z,124143542106350,mild,vng-rating-override
+2026-12-29T15:28:51Z,5233782396,minimal,vng-rating-override
+2026-12-29T15:28:51Z,74244835465756,vng-rating-override,mild
+2026-12-29T15:28:51Z,16883974868,vng-rating-override,minimal
+2026-12-29T15:28:51Z,96645548064314,minimal,vng-rating-override
+2026-12-29T15:28:51Z,117533937949084,vng-rating-override,mild
+2026-12-29T15:28:51Z,124143542106350,vng-rating-override,mild
+2026-12-29T15:28:51Z,104574592080963,vng-rating-override,mild
+2026-12-29T15:28:51Z,123174014188923,mild,vng-rating-override
+2026-12-29T15:28:51Z,9534337535,moderate,mild
