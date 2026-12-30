@@ -221,6 +221,18 @@
           <div class="tile"><span>PASSED DAY TWO</span><strong id="tile-passed" class="rise">—</strong><small id="tile-passed-note">New games that grew on day 2</small></div>
         </section>
         <div class="picks-bar"><span class="hidden-controls" hidden><span class="hidden-count">0 hidden</span><span aria-hidden="true">·</span><label class="check" title="Show games you hid, dimmed. Untick a game's box to show it again."><input class="show-hidden" type="checkbox"> Show hidden</label><button class="quiet small unhide-all" type="button">Unhide all</button></span></div>
+        <section class="panel" aria-labelledby="breakout-title">
+          <div class="trend-head">
+            <h2 id="breakout-title">Breaking out now</h2>
+            <p id="breakout-note"></p>
+          </div>
+          <div class="table-scroll" data-hide-scope>
+            <table class="trend-table picks-table">
+              <thead><tr><th scope="col" class="hide-col" title="Tick a game to hide it from the game tables. Saved in this browser only.">HIDE</th><th scope="col">GAME</th><th scope="col" class="num">PLAYERS NOW</th><th scope="col" class="num" title="Average over the last 3 hours against the same 3 hours yesterday.">VS SAME HOURS YESTERDAY</th><th scope="col" class="num" title="Its best on any day before yesterday. Yesterday is left out, because its peak is usually part of the same climb.">BEST BEFORE YESTERDAY</th><th scope="col">FLAGGED</th><th scope="col" class="num">LIKES</th><th scope="col">RELEASED</th></tr></thead>
+              <tbody id="breakout-rows"></tbody>
+            </table>
+          </div>
+        </section>
         <section class="panel" aria-labelledby="checked-title">
           <div class="trend-head">
             <h2 id="checked-title">Checked games</h2>
@@ -263,7 +275,7 @@
         <section class="panel" aria-labelledby="score-title">
           <div class="trend-head">
             <h2 id="score-title">How past calls did</h2>
-            <p>Every call and every climbing game is logged the first time it appears, then its best later day is compared with its best on the day it was logged. Only finished days count. If rejected games grow as often as the ones to port, the calls need work.</p>
+            <p>Every call, climbing game and breakout is logged when it first appears, then its best later day is compared with its best on the day it was logged. Only finished days count. If rejected games grow as often as the ones to port, the calls need work.</p>
           </div>
           <div class="table-scroll">
             <table class="trend-table">

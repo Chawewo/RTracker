@@ -32,13 +32,13 @@ const DEFAULTS = {view: 'watchlist', lens: 'fresh', period: 7, released: 'any', 
 const VIEWS = ['watchlist', 'trends', 'picks'];
 /* Early picks: the hand-checked calls in display order, the day-two gates in plain words, and the
    Fortnite status the checker gave each idea. */
-const CALL_GROUPS = [['port', 'Port this week'], ['port_if_cheap', 'Port if cheap'], ['decide', 'Decide tomorrow'], ['watch', 'Watch'], ['rejected', 'Rejected']];
+const CALL_GROUPS = [['port', 'Port this week'], ['port_if_cheap', 'Port if cheap'], ['decide', 'Decide tomorrow'], ['tried', 'Tried on Fortnite and died'], ['watch', 'Watch'], ['rejected', 'Rejected']];
 const GATES = {passed: 'Passed', waiting: 'Waiting for day 2', small_doubled: 'Small, doubled', small: 'Small', thin: 'Too few readings', unknown: 'No day 2 reading'};
 /* The checker's Fortnite status: a short label for the chip and the longer meaning. */
 const FORTNITE_STATUS = {OPEN: ['No copy yet', 'No Fortnite copy with players found'], WEAK: ['Weak copies', 'Fortnite copies exist, but few people play them'],
   CONTESTED: ['Copies have players', 'Fortnite copies already hold real players'], TAKEN: ['Already taken', 'A Fortnite copy already owns this idea']};
 const STALE_DAYS = 2;
-const PICK_ROWS = 50, CLIMB_ROWS = 25;
+const PICK_ROWS = 50, CLIMB_ROWS = 25, BREAK_ROWS = 15;
 const TREND_STATUS = {rising: 'Rising', saturating: 'Saturating', fading: 'Fading', dead: 'Dead for new games', stable: 'Stable', too_few: 'Too few to call'};
 const TREND_FILTERS = [['all', 'All'], ['rising', 'Rising'], ['saturating', 'Saturating'], ['fading', 'Fading'], ['dead', 'Avoid']];
 const FRESH_DAYS = 30, FRESH_PLAYERS = 500, GAP_DAYS = 2;
@@ -47,7 +47,7 @@ let data, peakHistory, backtest, modelReport, sortKey = null, direction = -1, ex
 // undefined until the first fetch finishes, null if trends.json is missing.
 let trends, trendFilter = 'all';
 // The same: undefined while loading, null if picks.json is missing.
-let picks, showRejected = false, showAllCandidates = false, showAllClimbing = false;
+let picks, showRejected = false, showAllCandidates = false, showAllClimbing = false, showAllBreakouts = false;
 let dateIndex = new Map();
 
 const lenses = {
@@ -164,7 +164,7 @@ function refreshAll() {
    returns, but not counted. */
 function hiddenCount() {
   const ids = new Set([...(data?.games ?? []), ...(Array.isArray(picks?.checked) ? picks.checked : []),
-    ...(Array.isArray(picks?.climbing) ? picks.climbing : []), ...(Array.isArray(picks?.candidates) ? picks.candidates : [])].map(game => String(game.game_id)));
+    ...(Array.isArray(picks?.climbing) ? picks.climbing : []), ...(Array.isArray(picks?.breakouts) ? picks.breakouts : []), ...(Array.isArray(picks?.candidates) ? picks.candidates : [])].map(game => String(game.game_id)));
   return [...hidden].filter(id => ids.has(id)).length;
 }
 function renderHiddenControls() {
@@ -1103,11 +1103,13 @@ function renderPicks() {
   $('#tile-passed-note').textContent = `New games at ${pickNumber(rule.shortlist_players ?? 1000)}+ that grew at least ${rule.pass_ratio ?? 1.25}× on day 2`;
   // Said once: the hand-written note usually says it already.
   $('#checked-note').textContent = picks.note || 'Each game was checked by hand. Calls go stale within days, so check a game again before acting on it.';
+  breakoutTable(Array.isArray(picks.breakouts) ? picks.breakouts : []);
   checkedTable(checked);
   climbingTable(climbing);
   candidateTable(candidates);
   scoreTable(Array.isArray(picks.scorecard) ? picks.scorecard : []);
-  $('#climbing-note').textContent = `Young games whose average over the last ${rule.climb_hours ?? 3} hours is at least ${rule.climb_ratio ?? 1.5}× the same hours yesterday, at ${pickNumber(rule.climb_min_players ?? 500)} to ${pickNumber(rule.climb_max_players ?? 10000)} players. It catches games that were first seen small, which the day 2 rule below misses. A quick check on a few days of data found that these games usually kept growing 2 to 3 times as often as other young games, but most still did not. Checked games stay in the list with their call, so a rejected game that climbs shows up here.`;
+  $('#climbing-note').textContent = `Young games whose average over the last ${rule.climb_hours ?? 3} hours is at least ${rule.climb_ratio ?? 1.5}× the same hours yesterday, at ${pickNumber(rule.climb_min_players ?? 500)} players or more. It catches games that were first seen small, which the day 2 rule below misses. A quick check on a few days of data found that these games usually kept growing 2 to 3 times as often as other young games, but most still did not. Checked games stay in the list with their call, so a rejected game that climbs shows up here.`;
+  $('#breakout-note').textContent = `Found automatically on every run, about every 15 minutes, with no upper limit on players. A young game (released in the past ${rule.early_max_released_days ?? 60} days) is flagged when its average over the last ${rule.climb_hours ?? 3} hours is at least ${rule.break_ratio ?? 2}× the same hours yesterday and above its best before yesterday, at ${pickNumber(rule.break_min_players ?? 1000)} players or more and ${rule.break_min_like ?? 75}% likes. A game first seen in the last day needs only the players and the likes. Games stay here for ${rule.break_keep_hours ?? 24} hours while they are still climbing. In a check on past data, about half of these doubled again within three days.`;
   const shortlist = pickNumber(rule.shortlist_players ?? 1000);
   $('#candidates-note').textContent = `Young games the list above has not checked: released in the past ${rule.early_released_days ?? 14} days, or tracked ${rule.early_tracked_days ?? 7} days or less and released in the past ${rule.early_max_released_days ?? 60} days (or with no known release date). The rule: take a game's best player count on the first UTC day it is seen (day 1). With ${shortlist} or more, it passes when the next full day (day 2) reaches at least ${rule.pass_ratio ?? 1.25}× day 1, and ${rule.strong_ratio ?? 2}× is a strong pass. Games under ${shortlist} on day 1 were not part of the test. A day with fewer than ${rule.min_readings ?? 12} readings gives no verdict, since a best of a few readings is not fair against a best of many. Games found in a bulk scan come after real launches with the same result. Title scores are added by hand when a game is checked.`;
   $('#picks-note').textContent = `Fortnite title matches count islands whose title has every main word of the game's title. A match only says the idea's words are taken. It does not check how the island plays or how many people play it.${picks.generated_at ? ` Updated ${new Date(picks.generated_at).toLocaleString()}.` : ''}`;
@@ -1246,6 +1248,36 @@ function candidateTable(rows) {
   $('#candidates-cut').hidden = !cut;
   $('#candidates-cut').textContent = cut ? `${format.format(cut)} more early ${plural(cut, 'game')} are not listed. The list keeps the ${format.format(rows.length)} that rank best by the rule, then by players.` : '';
 }
+function breakoutTable(rows) {
+  const span = 8;
+  const body = $('#breakout-rows');
+  body.replaceChildren();
+  const visibleRows = rows.filter(row => showHidden || !isHidden(row.game_id));
+  if (!visibleRows.length) emptyRow(body, span, rows.length ? 'Every breakout is hidden. Tick "Show hidden" to see them.' : 'No young game is breaking out right now.');
+  const shown = showAllBreakouts ? visibleRows : visibleRows.slice(0, BREAK_ROWS);
+  shown.forEach(row => body.append(breakoutRow(row)));
+  moreRow(body, span, visibleRows.length, BREAK_ROWS, showAllBreakouts, () => { showAllBreakouts = !showAllBreakouts; breakoutTable(picks?.breakouts ?? []); }, 'games');
+}
+function breakoutRow(row) {
+  const tr = element('tr', isHidden(row.game_id) ? 'is-hidden' : '');
+  tr.append(hideCell(row.game_id, row.name));
+  const badges = row.genre ? [[row.genre, 'tag-badge']] : [];
+  const call = CALL_GROUPS.find(([key]) => key === row.call);
+  badges.push(call ? [call[1].toUpperCase(), row.call === 'rejected' ? 'warn' : '', 'The call in the checked list below.'] : ['NOT CHECKED YET', 'warn', 'Not in the checked list below.']);
+  tr.append(pickGame(row, badges));
+  tr.append(element('td', 'num', pickNumber(row.players)));
+  const growth = element('td', 'num');
+  if (row.growth == null) growth.append(element('span', 'delta positive', 'New'), element('small', 'interval', 'first seen in the last day'));
+  else growth.append(element('span', 'delta positive', ratioText(row.growth)), element('small', 'interval', `${pickNumber(row.average_before)} → ${pickNumber(row.average)}`));
+  tr.append(growth);
+  tr.append(element('td', 'num', row.record ? pickNumber(row.record) : '—'));
+  const flagged = element('td', '', agoText(Math.max(0, (Date.now() - new Date(row.flagged_at).getTime()) / DAY)));
+  flagged.title = new Date(row.flagged_at).toLocaleString();
+  tr.append(flagged);
+  tr.append(element('td', 'num', row.like_pct == null ? '—' : `${Math.round(row.like_pct)}%`));
+  tr.append(element('td', row.released_days == null ? 'muted' : '', ageText(row.released_days)));
+  return tr;
+}
 function climbingTable(rows) {
   const span = 7;
   const body = $('#climbing-rows');
@@ -1279,7 +1311,7 @@ function climbingRow(row) {
 function scoreTable(rows) {
   const body = $('#score-rows');
   body.replaceChildren();
-  const labels = new Map([...CALL_GROUPS, ['climbing', 'Climbing now']]);
+  const labels = new Map([...CALL_GROUPS, ['climbing', 'Climbing now'], ['breakout', 'Breaking out now']]);
   const logged = rows.filter(row => row.logged);
   if (!logged.length) { emptyRow(body, 6, 'Nothing logged yet.'); return; }
   const share = (count, total) => total ? `${count} (${Math.round(100 * count / total)}%)` : '—';

@@ -15,6 +15,14 @@ That rule misses games first seen small, since crossing the collection floor giv
 few hundred. The climbing list covers them: young games whose average over the last 3 hours is at
 least CLIMB_RATIO times the same 3 hours a day earlier, whatever their day one was.
 
+A climbing list of a hundred games is easy to read past, and a cap on its players once hid a game
+the moment it took off. So the strongest climbers also go on a short breakout list: at least
+BREAK_RATIO times the same hours yesterday, above its best before yesterday, and liked. Yesterday
+is left out of the record because its peak is usually the start of the same climb, and at 00:00 UTC
+it would block every game that is breaking out. The list has no upper limit on players. A game first
+seen in the last day has no yesterday to compare with, so it needs only the players and the likes.
+A game stays on the list for BREAK_KEEP_HOURS after it was flagged, while it is still climbing.
+
 Every hand-made call and every climbing sighting is logged once in data/picks/log.csv, so the
 scorecard can show later which calls and signals were right.
 
@@ -59,10 +67,15 @@ CLIMB_RATIO = 1.5
 CLIMB_HOURS = 3
 CLIMB_MIN_READINGS = 4
 CLIMB_MIN_PLAYERS = 500
-CLIMB_MAX_PLAYERS = 10_000
 CLIMB_CAP = 100
+# Breaking out: on Dec 10-29 data this flagged about 45 games a day, and 54% of them doubled again
+# within three days, against a third of all young games at 1,000 or more.
+BREAK_RATIO = 2.0
+BREAK_MIN_PLAYERS = 1_000
+BREAK_MIN_LIKE = 75
+BREAK_KEEP_HOURS = 24
 SCORE_BIG = 5_000
-CALLS = ("port", "port_if_cheap", "decide", "watch", "rejected")
+CALLS = ("port", "port_if_cheap", "decide", "tried", "watch", "rejected")
 GATE_ORDER = {"passed_strong": 0, "passed": 1, "waiting_big": 2, "small_doubled": 3}
 
 PICKS_DIR = "picks"
@@ -344,12 +357,13 @@ def snapshot_files(data_dir):
     return sorted((Path(data_dir) / "snapshots").glob("*.csv"), key=order, reverse=True)
 
 
-def same_hour(data_dir, now, valid=None):
+def same_hour(data_dir, now, valid=None, newcomers=None):
     """{game_id: (average now, average a day earlier)}, each over CLIMB_HOURS hours.
 
     The two windows cover the same hours of the day, so the daily rise and fall does not show as
     growth. They end at the newest completed collection. A game needs CLIMB_MIN_READINGS readings
     in both. Files are read newest first and reading stops once one reaches back past the windows.
+    `newcomers`, a dict, is filled with the recent average of games with no reading in the earlier one.
     """
     if not valid:
         return {}
@@ -383,6 +397,9 @@ def same_hour(data_dir, now, valid=None):
                 total[slot + 1] += 1
         if oldest is not None and oldest <= before:
             break
+    if newcomers is not None:
+        newcomers.update({game_id: total[0] / total[1] for game_id, total in totals.items()
+                          if total[1] >= CLIMB_MIN_READINGS and not total[3]})
     return {game_id: (total[0] / total[1], total[2] / total[3]) for game_id, total in totals.items()
             if min(total[1], total[3]) >= CLIMB_MIN_READINGS and total[2]}
 
@@ -580,7 +597,7 @@ def climbing_rows(games, calls, hours):
             continue
         average, before = hours[game["game_id"]]
         ratio = average / before
-        if ratio < CLIMB_RATIO or not CLIMB_MIN_PLAYERS <= average <= CLIMB_MAX_PLAYERS:
+        if ratio < CLIMB_RATIO or average < CLIMB_MIN_PLAYERS:
             continue
         rows.append(dict(game_id=game["game_id"], name=game["name"], players=game["players"],
             average=round(average), average_before=round(before), growth=round(ratio, 2),
@@ -590,15 +607,62 @@ def climbing_rows(games, calls, hours):
     return rows
 
 
+def newcomer_rows(games, calls, newcomers):
+    """Young games first seen in the last day, in the shape of climbing_rows but with no growth."""
+    rows = []
+    for game in games:
+        average, days, tracked = newcomers.get(game["game_id"]), released(game), game.get("tracked_days")
+        if average is None or game.get("frozen") or tracked is None or tracked > 1:
+            continue
+        if days is not None and days > EARLY_MAX_RELEASED_DAYS:
+            continue
+        rows.append(dict(game_id=game["game_id"], name=game["name"], players=game["players"],
+            average=round(average), average_before=None, growth=None,
+            genre=game.get("subgenre") or game.get("genre"), like_pct=game.get("like_pct"),
+            released_days=days, days_tracked=tracked, call=calls.get(game["game_id"])))
+    return rows
+
+
+def breakout_rows(climbing, peaks, today, log, now):
+    """The climbers that broke their own record, new games already big, and recently flagged ones.
+
+    `climbing` holds climbing_rows and newcomer_rows. A climber is flagged when its 3-hour average is
+    BREAK_RATIO times the same hours yesterday and above its best before yesterday. `log` is the
+    log's rows, so a game keeps the time it was flagged; one still breaking out BREAK_KEEP_HOURS
+    later is flagged and logged again. Biggest first: these must not be easy to miss.
+    """
+    yesterday = (date.fromisoformat(today) - timedelta(days=1)).isoformat()
+    since = utc_text(now - timedelta(hours=BREAK_KEEP_HOURS))
+    flagged = {}
+    for row in log:
+        if row["kind"] == "breakout" and row["logged_at"] >= since:
+            flagged[row["game_id"]] = min(row["logged_at"], flagged.get(row["game_id"], row["logged_at"]))
+    rows = []
+    for row in climbing:
+        record = max((value for day, value in peaks(row["game_id"]).items() if day < yesterday), default=0)
+        fresh = ((row["growth"] is None or row["growth"] >= BREAK_RATIO) and row["average"] >= BREAK_MIN_PLAYERS
+                 and (row["like_pct"] or 0) >= BREAK_MIN_LIKE and row["average"] > record)
+        if fresh or row["game_id"] in flagged:
+            rows.append(dict(row, record=record, fresh=fresh, flagged_at=flagged.get(row["game_id"], utc_text(now))))
+    rows.sort(key=lambda row: (-row["players"], row["game_id"]))
+    return rows
+
+
 # Scorecard ----------------------------------------------------------------------------------
 
-def update_log(data_dir, now, checked_at, entries, climbing):
-    """Add each new call and each first climbing sighting to the log. Returns every row.
+def read_log(data_dir):
+    path = Path(data_dir) / PICKS_DIR / LOG_FILE
+    return [{field: row.get(field) or "" for field in LOG_FIELDS} for row in (read_csv(path) if path.exists() else [])]
 
-    A call is logged once per check, so replacing curated.json does not lose the old calls.
+
+def update_log(data_dir, now, checked_at, entries, climbing, breakouts=()):
+    """Add each new call, each first climbing sighting and each new breakout. Returns every row.
+
+    A call is logged once per check, so replacing curated.json does not lose the old calls. A game
+    that keeps breaking out is logged again after BREAK_KEEP_HOURS, so about once a day at most.
     """
     path = Path(data_dir) / PICKS_DIR / LOG_FILE
-    rows = [{field: row.get(field) or "" for field in LOG_FIELDS} for row in (read_csv(path) if path.exists() else [])]
+    rows = read_log(data_dir)
     known = {(row["game_id"], row["kind"], row["logged_at"]) for row in rows}
     climbed = {row["game_id"] for row in rows if row["kind"] == "climbing"}
     added = []
@@ -613,6 +677,10 @@ def update_log(data_dir, now, checked_at, entries, climbing):
         if row["game_id"] not in climbed:
             added.append(dict(logged_at=utc_text(now), game_id=row["game_id"], kind="climbing", name=row["name"],
                               players=row["players"], ratio=row["growth"]))
+    for row in breakouts:
+        if row["fresh"] and row["flagged_at"] == utc_text(now) and (row["game_id"], "breakout", utc_text(now)) not in known:
+            added.append(dict(logged_at=utc_text(now), game_id=row["game_id"], kind="breakout", name=row["name"],
+                              players=row["players"], ratio="" if row["growth"] is None else row["growth"]))
     if added:
         rows += [{field: str(row[field]) for field in LOG_FIELDS} for row in added]
         atomic_write(path, csv_text(list(LOG_FIELDS), rows))
@@ -626,7 +694,7 @@ def scorecard(rows, peaks, today):
     with no reading on a finished day fell under the floor, or was missed; it counts as no growth.
     """
     result = []
-    for kind in (*CALLS, "climbing"):
+    for kind in (*CALLS, "climbing", "breakout"):
         members = [row for row in rows if row["kind"] == kind]
         ratios, big = [], 0
         for row in members:
@@ -686,14 +754,20 @@ def build(data_dir=config.DATA_DIR, now=None, games=(), fetch=None):
         print(f"early candidates skipped: {type(error).__name__}: {error}")
         candidates = []
     shown = candidates[:CANDIDATE_CAP]
+    calls, newcomers = {entry["game_id"]: entry.get("call") for entry in entries}, {}
     try:
-        hours = same_hour(data_dir, now, valid)
-        climbing = climbing_rows(games, {entry["game_id"]: entry.get("call") for entry in entries}, hours)
+        hours = same_hour(data_dir, now, valid, newcomers)
+        climbing = climbing_rows(games, calls, hours)
     except Exception as error:
         print(f"climbing games skipped: {type(error).__name__}: {error}")
         hours, climbing = {}, []
     try:
-        scores = scorecard(update_log(data_dir, now, checked_at, entries, climbing), peaks, today)
+        breakouts = breakout_rows(climbing + newcomer_rows(games, calls, newcomers), peaks, today, read_log(data_dir), now)
+    except Exception as error:
+        print(f"breakouts skipped: {type(error).__name__}: {error}")
+        breakouts = []
+    try:
+        scores = scorecard(update_log(data_dir, now, checked_at, entries, climbing, breakouts), peaks, today)
     except Exception as error:
         print(f"scorecard skipped: {type(error).__name__}: {error}")
         scores = []
@@ -717,7 +791,7 @@ def build(data_dir=config.DATA_DIR, now=None, games=(), fetch=None):
                            if isinstance(found, dict) and not needs_match(row, matches) else None)
 
     passed = ("passed", "passed_strong")
-    counts = dict(checked=len(checked), climbing=len(climbing) + climbing_cut, not_tracked=sum(row["not_tracked"] for row in checked),
+    counts = dict(checked=len(checked), climbing=len(climbing) + climbing_cut, breakouts=len(breakouts), not_tracked=sum(row["not_tracked"] for row in checked),
                   candidates=len(candidates), candidates_passed=sum(row["gate"] in passed for row in candidates),
                   candidates_waiting=sum(row["gate"] == "waiting" for row in candidates),
                   candidates_thin=sum(row["gate"] == "thin" for row in candidates),
@@ -729,6 +803,7 @@ def build(data_dir=config.DATA_DIR, now=None, games=(), fetch=None):
                           early_max_released_days=EARLY_MAX_RELEASED_DAYS, min_readings=MIN_READINGS,
                           min_players=MIN_PLAYERS, max_players=MAX_PLAYERS, cap=CANDIDATE_CAP, climb_ratio=CLIMB_RATIO,
                           climb_hours=CLIMB_HOURS, climb_min_players=CLIMB_MIN_PLAYERS,
-                          climb_max_players=CLIMB_MAX_PLAYERS, score_big=SCORE_BIG),
-                checked=checked, climbing=climbing, climbing_cut=climbing_cut, scorecard=scores,
+                          break_ratio=BREAK_RATIO, break_min_players=BREAK_MIN_PLAYERS, break_min_like=BREAK_MIN_LIKE,
+                          break_keep_hours=BREAK_KEEP_HOURS, score_big=SCORE_BIG),
+                checked=checked, breakouts=breakouts, climbing=climbing, climbing_cut=climbing_cut, scorecard=scores,
                 candidates=shown, candidates_cut=len(candidates) - len(shown), counts=counts)

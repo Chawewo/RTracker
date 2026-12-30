@@ -425,9 +425,50 @@ class ClimbingTests(Fixture):
                  for game_id, pair in values.items()]
         report = self.build(games)
         self.assertEqual([(row["game_id"], row["growth"], row["call"]) for row in report["climbing"]],
-                         [("fast", 3.0, None), ("rejected", 2.0, "rejected"), ("unknown", 2.0, None)])
-        self.assertEqual(report["counts"]["climbing"], 3)
+                         [("fast", 3.0, None), ("big", 2.0, None), ("rejected", 2.0, "rejected"), ("unknown", 2.0, None)])
+        self.assertEqual(report["counts"]["climbing"], 4)
         self.assertEqual(report["checked"][0]["growth"], 2.0)
+
+
+    def test_breakouts(self):
+        def climber(game_id, average, growth, like=90, players=None):
+            return dict(game_id=game_id, average=average, growth=growth, like_pct=like, players=players or average, name=game_id)
+        best = {"new": {"2026-12-19": 2000}, "giant": {"2026-12-19": 30000}, "record": {"2026-12-19": 9000}, "first": {},
+                "kept": {"2026-12-19": 5000}, "stale": {"2026-12-19": 5000}, "disliked": {}, "small": {}, "slow": {}}
+        today, now = "2026-12-21", datetime(2026, 12, 21, 12, tzinfo=timezone.utc)
+        climbing = [climber("new", 2500, 3.0), climber("giant", 60000, 2.0), climber("record", 8000, 4.0), climber("kept", 4000, 1.6),
+                    climber("stale", 4000, 1.6), climber("disliked", 5000, 5.0, like=60), climber("small", 900, 9.0), climber("slow", 5000, 1.9), climber("first", 3000, None)]
+        log = [dict(kind="breakout", game_id="kept", logged_at="2026-12-20T20:00:00Z"),
+               dict(kind="breakout", game_id="stale", logged_at="2026-12-20T10:00:00Z"),
+               dict(kind="climbing", game_id="slow", logged_at="2026-12-21T10:00:00Z")]
+        rows = picks.breakout_rows(climbing, lambda game_id: best[game_id], today, log, now)
+        # No ceiling: the biggest game is first. A game under its old best is not a breakout.
+        self.assertEqual([(row["game_id"], row["fresh"], row["flagged_at"]) for row in rows],
+                         [("giant", True, "2026-12-21T12:00:00Z"), ("kept", False, "2026-12-20T20:00:00Z"),
+                          ("first", True, "2026-12-21T12:00:00Z"), ("new", True, "2026-12-21T12:00:00Z")])
+        # Just after midnight, yesterday's peak belongs to the same climb and must not block the game.
+        best["new"]["2026-12-20"] = 4000
+        rows = picks.breakout_rows([climber("new", 2500, 3.0)], lambda game_id: best[game_id], today, [], datetime(2026, 12, 21, 0, 5, tzinfo=timezone.utc))
+        self.assertEqual([row["game_id"] for row in rows], ["new"])
+
+    def test_new_game_with_no_yesterday_breaks_out(self):
+        self.save()
+        self.snapshots({"brand": (0, 7000), "old": (0, 7000)}, {(game_id, 1, step) for game_id in ("brand", "old") for step in range(6)})
+        games = [dict(game("brand", 7000, "2026-12-20T20:00:00Z", age=5), like_pct=90, tracked_days=0),
+                 dict(game("old", 7000, "2026-12-20T20:00:00Z", age=200), like_pct=90, tracked_days=0)]
+        report = self.build(games)
+        self.assertEqual([(row["game_id"], row["growth"]) for row in report["breakouts"]], [("brand", None)])
+        self.assertEqual(report["climbing"], [])
+
+    def test_breakout_is_logged_once_and_shown(self):
+        self.save()
+        self.snapshots({"up": (1000, 4000)})
+        games = [dict(game("up", 4000, "2026-12-18T10:00:00Z", age=5), like_pct=90)]
+        report = self.build(games)
+        self.assertEqual([row["game_id"] for row in report["breakouts"]], ["up"])
+        self.assertEqual(report["counts"]["breakouts"], 1)
+        self.build(games)
+        self.assertEqual([row["kind"] for row in picks.read_log(self.root)].count("breakout"), 1)
 
 
 class ScorecardTests(Fixture):
